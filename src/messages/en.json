@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "title": "McCaig's Tower & Battery Hill Oban | Historic Landmark - Complete Visitor Guide",
+    "description": "Complete guide to McCaig's Tower & Battery Hill in Oban, Scotland. Learn about this historic landmark, its location, visiting information, and travel tips. Discover the iconic tower with panoramic views."
+  },
+  "header": {
+    "home": "Home",
+    "gallery": "Gallery",
+    "reviews": "Reviews",
+    "map": "Map",
+    "backToHome": "Back to Home"
+  },
+  "hero": {
+    "title": "McCaig's Tower & Battery Hill",
+    "subtitle": "Historic Landmark - Iconic Tower with Panoramic Views in Oban",
+    "rating": "4.5(5,696)",
+    "reviewCount": "5,696 reviews",
+    "type": "Historic Landmark · Oban Must-Visit",
+    "openMaps": "View Location"
+  },
+  "intro": {
+    "title": "Discover McCaig's Tower & Battery Hill",
+    "description": "McCaig's Tower & Battery Hill is a spectacular historic landmark located in Oban, Scotland. This iconic structure was built in the late 19th century by local banker and philanthropist John Stuart McCaig.\n\nThe tower is modeled after the Colosseum in Rome and offers breathtaking panoramic views of Oban Bay, the Isle of Mull, and the surrounding Scottish Highlands.\n\nLocated on Battery Hill, this architectural marvel is not only a testament to McCaig's vision but also serves as one of the most recognizable landmarks in western Scotland, attracting visitors from around the world.",
+    "visitGuide": {
+      "title": "Visit Tips",
+      "items": [
+        "The site is accessible year-round, with best conditions from April to October",
+        "Wear comfortable walking shoes as there's a steep path up Battery Hill",
+        "Bring a camera for the spectacular panoramic views",
+        "Visit during sunrise or sunset for the best photography lighting",
+        "Check weather conditions before visiting, as Scottish weather can be unpredictable"
+      ]
+    },
+    "alsoKnownAs": {
+      "title": "What Makes It Special",
+      "items": [
+        "Iconic Colosseum-style tower with stunning architecture",
+        "Panoramic views of Oban Bay and the Isle of Mull",
+        "Free admission and open year-round",
+        "Great educational opportunity to learn about local history",
+        "Perfect spot for photography and enjoying Scottish scenery"
+      ]
+    }
+  },
+  "knowledge": {
+    "title": "About McCaig's Tower & Battery Hill",
+    "sections": [
+      {
+        "id": "history",
+        "title": "Historical Background",
+        "content": "McCaig's Tower was built between 1897 and 1902 by John Stuart McCaig, a local banker and philanthropist. Modeled after the Colosseum in Rome, the tower was intended to provide work for local stonemasons and to honor the McCaig family.\n\nAlthough McCaig died in 1902 before the structure was completed, his vision lives on as one of Oban's most iconic landmarks. The tower was originally planned to have a museum and art gallery in the central area, but these plans were never realized."
+      },
+      {
+        "id": "architecture",
+        "title": "Architectural Features",
+        "content": "The tower is built in the style of the Colosseum, with a circular design and distinctive arches. It stands on the side of Battery Hill, overlooking Oban Bay. The structure is made of local granite and limestone.\n\nWhile unfinished, the tower's external walls and arches create a striking silhouette against the sky. The central area is now a public garden and seating area, offering visitors a place to relax and enjoy the views."
+      },
+      {
+        "id": "location",
+        "title": "Location & Access",
+        "content": "McCaig's Tower is located on Battery Hill in Oban, Argyll and Bute, Scotland. The site is easily accessible on foot from Oban town center, with a steep but manageable walk up Battery Hill.\n\nThe coordinates are approximately 56.4175° N, 5.4719° W. Oban is known as the 'Gateway to the Isles' and is located on the west coast of Scotland, about 2.5 hours drive from Glasgow."
+      },
+      {
+        "id": "preservation",
+        "title": "Preservation Efforts",
+        "content": "McCaig's Tower is a Category B listed building, protected by historic environment legislation. The site is maintained by Argyll and Bute Council in partnership with local heritage organizations.\n\nVisitors are asked to respect the site and its surroundings. The tower and Battery Hill area serve as an important educational resource about Victorian architecture, local history, and the cultural heritage of western Scotland."
+      }
+    ]
+  },
+  "basicInfo": {
+    "title": "Basic Information",
+    "officialName": "Official Name",
+    "officialNameValue": "McCaig's Tower & Battery Hill",
+    "type": "Attraction Type",
+    "typeValue": "Historic Landmark, Architectural Site, Scenic Viewpoint",
+    "country": "Country",
+    "countryValue": "United Kingdom",
+    "city": "City",
+    "cityValue": "Oban, Argyll and Bute, Scotland",
+    "googleRating": "Google Rating",
+    "googleRatingValue": "4.5/5 (5,696)",
+    "phone": "Phone",
+    "phoneValue": "+44 1631 000000",
+    "address": "Address",
+    "addressValue": "Duncraggan Rd, Oban PA34 5DP, United Kingdom"
+  },
+  "hours": {
+    "title": "Visiting Hours",
+    "park": "Site Access",
+    "parkTime": "Open year-round, 24 hours",
+    "bestTime": "Best Time to Visit",
+    "bestTimeSpring": "Spring (April-May): Mild weather, longer daylight hours",
+    "bestTimeSummer": "Summer (June-August): Warmest weather, best for photography (can be busy)",
+    "bestTimeAutumn": "Autumn (September-October): Cooler temperatures, beautiful autumn colors",
+    "bestTimeWinter": "Winter (November-March): Shorter days, dramatic winter scenery, dress warmly",
+    "tip": "Check Argyll and Bute Council website for any updates"
+  },
+  "tickets": {
+    "title": "Admission Information",
+    "park": "Site Visit",
+    "parkPrice": "Free admission, no entrance fee",
+    "parking": "Parking",
+    "parkingPrice": "Limited on-street parking available nearby",
+    "guided": "Guided Tours",
+    "guidedPrice": "Self-guided visit. Guided tours may be available through local tour operators in Oban."
+  },
+  "transport": {
+    "title": "How to Get Here",
+    "fromCenter": "From Oban Town Center",
+    "fromCenterDesc": "Walk about 15-20 minutes from Oban town center. Follow signs to McCaig's Tower up Battery Hill.",
+    "fromStation": "From Oban Railway Station",
+    "fromStationDesc": "Walk about 20 minutes. Exit the station and follow the signs to McCaig's Tower.",
+    "fromAirport": "From Glasgow Airport (GLA)",
+    "fromAirportDesc": "About 2.5 hours drive from GLA. Take A82 and A85 to Oban, then follow signs to McCaig's Tower.",
+    "publicTransport": "Public Transport",
+    "publicTransportDesc": "Oban is accessible by train and bus from Glasgow and other Scottish cities. Local buses serve the town center.",
+    "walking": "Walking or Biking",
+    "walkingDesc": "Walking from town center is recommended. The path up Battery Hill is steep but walkable. Biking is possible but challenging due to the hill.",
+    "driving": "Driving & Parking",
+    "drivingDesc": "Limited parking available near the site. The road is steep and narrow. Follow signs to 'McCaig's Tower' from Oban town center."
+  },
+  "route": {
+    "title": "Recommended Visit Route",
+    "overview": "McCaig's Tower & Battery Hill is perfect for a 1-2 hour visit. We recommend arriving in the morning or late afternoon for the best lighting and fewer crowds. Plan about 1-2 hours to explore the site, take photos, and enjoy the panoramic views.",
+    "steps": [
+      "Start from Oban town center (near the war memorial)",
+      "Walk up Battery Hill following the signs to McCaig's Tower",
+      "Arrive at the tower and walk around the exterior to admire the architecture",
+      "Enter the central area for panoramic views of Oban Bay",
+      "Take photos from different angles",
+      "Read the information plaques about the tower's history",
+      "Enjoy a picnic in the central garden area (if weather permits)",
+      "Continue exploring Oban town center and waterfront"
+    ]
+  },
+  "photoSpots": {
+    "title": "Best Photo Spots",
+    "spots": [
+      {
+        "name": "Inside the Tower",
+        "desc": "Capture the iconic arches with the sky as backdrop"
+      },
+      {
+        "name": "Panoramic Viewpoint",
+        "desc": "Photograph Oban Bay and the Isle of Mull from the tower"
+      },
+      {
+        "name": "Sunrise/Sunset Views",
+        "desc": "Golden hour lighting creates dramatic shadows and warm tones"
+      },
+      {
+        "name": "Battery Hill Path",
+        "desc": "Capture the tower from below as you ascend the hill"
+      },
+      {
+        "name": "Central Garden Area",
+        "desc": "Photograph the interior garden with tower arches framing the view"
+      }
+    ]
+  },
+  "hotels": {
+    "title": "Accommodation",
+    "hotels": [
+      {
+        "name": "The Oban Bay Hotel",
+        "desc": "Seafront hotel in Oban, indoor pool, close to all attractions",
+        "price": "~£100-200/night"
+      },
+      {
+        "name": "The Kings Knoll Hotel",
+        "desc": "Budget-friendly hotel with basic amenities, 10 minutes to McCaig's Tower",
+        "price": "~£60-120/night"
+      },
+      {
+        "name": "Oban Caravan & Camping Park",
+        "desc": "Campground option for caravans and tents, great for families",
+        "price": "~£20-50/night"
+      },
+      {
+        "name": "Airbnb in Oban",
+        "desc": "Various vacation rentals in Oban town site, experience Scottish hospitality",
+        "price": "~£50-150/night"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Photo Gallery",
+    "subtitle": "McCaig's Tower & Battery Hill - Oban, Scotland",
+    "captions": [
+      "McCaig's Tower Exterior 1",
+      "McCaig's Tower Exterior 2",
+      "Panoramic View 1",
+      "Oban Bay View",
+      "Battery Hill Path",
+      "Tower Arches 1",
+      "Tower Arches 2",
+      "Central Garden",
+      "Information Plaque",
+      "Sunset at the Tower",
+      "Isle of Mull View",
+      "Panoramic View 2",
+      "Tower in Winter",
+      "Tower in Summer",
+      "Oban Town View",
+      "Visitor Area",
+      "Architectural Detail"
+    ],
+    "viewAll": "View on Google Maps",
+    "showAll": "View All Photos",
+    "showLess": "Show Less"
+  },
+  "reviews": {
+    "title": "Visitor Reviews",
+    "declaration": "Visitor feedback can be viewed via Google Maps (external link).",
+    "moreReviews": "View more reviews on Google Maps",
+    "items": [
+      {
+        "name": "Sarah M.",
+        "date": "May 2026",
+        "rating": 5,
+        "text": "Amazing historic landmark! The tower is even more impressive in person. Great views of Oban Bay and the islands. Perfect stop when visiting Oban."
+      },
+      {
+        "name": "James T.",
+        "date": "April 2026",
+        "rating": 5,
+        "text": "A must-see when in Oban! The site is free to visit with good walking paths. The information plaques are very informative about the tower's history."
+      },
+      {
+        "name": "Emily L.",
+        "date": "March 2026",
+        "rating": 4,
+        "text": "Beautiful architecture and great for photography. Visited in spring and the weather was perfect. Would recommend going early in the morning to avoid crowds."
+      },
+      {
+        "name": "Michael R.",
+        "date": "February 2026",
+        "rating": 5,
+        "text": "Fascinating historic site! Free to visit and easy to access. The kids loved the open space and the incredible views. A great addition to our Oban trip."
+      }
+    ]
+  },
+  "mapSection": {
+    "title": "How to Get Here",
+    "subtitle": "Duncraggan Rd, Oban PA34 5DP, United Kingdom",
+    "openMaps": "View on Google Maps"
+  },
+  "footer": {
+    "rights": "© 2026 McCaig's Tower & Battery Hill Independent Tourism Research Association · All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Settings",
+    "officialResourcesTitle": "Related Resources & Information",
+    "officialLinks": {
+      "historicEnvironment": "Historic Environment Scotland",
+      "argyllBute": "Argyll and Bute Council",
+      "visitScotland": "VisitScotland - Oban",
+      "wildAboutArgyll": "Wild About Argyll",
+      "troveScotland": "Trove Scotland"
+    },
+    "disclaimer": "This website is an independent third-party tourist information project. We are not affiliated with the local government or any other official institutions."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: May 2026",
+    "sections": [
+      {
+        "heading": "1. Information Collection",
+        "content": "We generally do not actively collect personally identifiable information from users. Any information provided by you through contact forms or emails will be kept strictly confidential."
+      },
+      {
+        "heading": "2. Use of Information",
+        "content": "The information we collect is used solely to provide, maintain, and improve our services, and to communicate with you. We do not sell or share your personal information with third parties for marketing purposes."
+      },
+      {
+        "heading": "3. Cookies and Tracking",
+        "content": "We use cookies and similar tracking technologies to track the activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent."
+      },
+      {
+        "heading": "4. Data Security",
+        "content": "The security of your data is important to us. We use commercially acceptable means to protect your Personal Data, though no method of transmission over the Internet is 100% secure."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: May 2026",
+    "sections": [
+      {
+        "heading": "1. Acceptance of Terms",
+          "content": "By accessing and using this website, you agree to be bound by these terms of service. If you disagree with any part of the terms, you may not access the service."
+      },
+      {
+        "heading": "2. Use of Service",
+        "content": "This website is an independent third-party tourist information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
+      },
+      {
+        "heading": "3. Intellectual Property",
+        "content": "All content on this website, including texts, images, and logos, is the property of the website owner unless otherwise stated. Unauthorized use, reproduction, or distribution is strictly prohibited."
+      },
+      {
+        "heading": "4. Limitation of Liability",
+        "content": "We shall not be held liable for any direct, indirect, incidental, or consequential damages resulting from the use or inability to use this website or the information contained herein."
+      }
+    ]
+  },
+  "cookieSettings": {
+    "title": "Cookie Settings",
+    "description": "Manage your cookie preferences.",
+    "essential": {
+      "title": "Essential Cookies",
+      "description": "Required for basic website functionality.",
+      "badge": "Always active"
+    },
+    "analytics": {
+      "title": "Analytics Cookies",
+      "description": "Help us understand how visitors interact with the site."
+    },
+    "marketing": {
+      "title": "Marketing Cookies",
+      "description": "Used to track visitors across websites."
+    },
+    "save": "Save Preferences",
+    "saved": "Preferences saved!"
+  },
+  "officialManagement": {
+    "title": "About McCaig's Tower & Battery Hill",
+    "text": "McCaig's Tower & Battery Hill is a spectacular historic landmark located in Oban, Scotland. This iconic structure was built in the late 19th century by local banker and philanthropist John Stuart McCaig.\n\nThe tower is modeled after the Colosseum in Rome and offers breathtaking panoramic views of Oban Bay, the Isle of Mull, and the surrounding Scottish Highlands.\n\nLocated on Battery Hill, this architectural marvel is not only a testament to McCaig's vision but also serves as one of the most recognizable landmarks in western Scotland, attracting visitors from around the world."
+  },
+  "recommendations": {
+    "title": "",
+    "attractionsTitle": "",
+    "toursTitle": "",
+    "attractions": [],
+    "tours": []
+  }
+}

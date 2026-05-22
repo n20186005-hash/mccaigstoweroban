@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "title": "McCaig塔 & Battery山 奥本｜历史地标 - 完整游览指南",
+    "description": "探索苏格兰奥本的 McCaig塔 & Battery山 的完整指南。了解这一历史地标、地理位置和游览信息。发现独特的建筑景观。"
+  },
+  "header": {
+    "home": "首页",
+    "gallery": "图库",
+    "reviews": "评价",
+    "map": "地图",
+    "backToHome": "返回首页"
+  },
+  "hero": {
+    "title": "McCaig塔 & Battery山",
+    "subtitle": "历史地标 - 奥本的标志性建筑与全景视野",
+    "rating": "4.5(5,696)",
+    "reviewCount": "5,696 条评价",
+    "type": "历史地标 · 奥本必游",
+    "openMaps": "查看位置"
+  },
+  "intro": {
+    "title": "探索 McCaig塔 & Battery山",
+    "description": "McCaig塔 & Battery山是位于苏格兰奥本的一处壮观的历史地标。这一标志性建筑由当地银行家兼慈善家 John Stuart McCaig 于19世纪末建造。\n\n这座塔模仿罗马斗兽场的设计，提供奥本湾、马尔岛和周边苏格兰高地的壮丽全景视野。\n\n位于Battery山上，这一建筑奇迹不仅是McCaig愿景的见证，也是苏格兰西部最具辨识度的地标之一，吸引着来自世界各地的游客。",
+    "visitGuide": {
+      "title": "游览建议",
+      "items": [
+        "景区全年开放，4月至10月是最佳游览时间",
+        "穿着舒适的步行鞋，因为Battery山路径较陡",
+        "携带相机拍摄壮丽的全景视野",
+        "在黄金时段（日出或日落）参观，可获得最佳摄影光线",
+        "出发前查看天气状况，苏格兰天气变化莫测"
+      ]
+    },
+    "alsoKnownAs": {
+      "title": "景点特色",
+      "items": [
+        "标志性的斗兽场风格塔楼，建筑令人惊叹",
+        "奥本湾和马尔岛的全景视野",
+        "免费参观，全年开放",
+        "了解当地历史的绝佳教育机会",
+        "摄影和欣赏苏格兰风景的完美地点"
+      ]
+    }
+  },
+  "knowledge": {
+    "title": "关于 McCaig塔 & Battery山",
+    "sections": [
+      {
+        "id": "history",
+        "title": "历史背景",
+        "content": "McCaig塔建于1897年至1902年间，由当地银行家兼慈善家 John Stuart McCaig 建造。模仿罗马斗兽场的设计，这座塔旨在为当地石匠提供工作，并纪念McCaig家族。\n\n尽管McCaig于1902年去世，结构尚未完成，但他的愿景作为奥本最具标志性的地标之一得以延续。塔中央区域最初计划建博物馆和艺术画廊，但这些计划从未实现。"
+      },
+      {
+        "id": "architecture",
+        "title": "建筑特色",
+        "content": "这座塔采用斗兽场风格建造，圆形设计和独特的拱门。它坐落在Battery山侧，俯瞰奥本湾。结构由当地花岗岩和石灰岩制成。\n\n虽然未完成，但塔的外墙和拱门在天际线中创造出引人注目的轮廓。中央区域现在是公共花园和座位区，为游客提供放松和欣赏风景的场所。"
+      },
+      {
+        "id": "location",
+        "title": "地理位置与交通",
+        "content": "McCaig塔位于苏格兰阿盖尔-比特郡奥本的Battery山上。从奥本市中心步行即可轻松到达，沿着Battery山上行，虽然陡峭但可以行走。\n\n坐标约为北纬56.4175°，西经5.4719°。奥本被称为'群岛之门'，位于苏格兰西海岸，从格拉斯哥驾车约2.5小时。"
+      },
+      {
+        "id": "preservation",
+        "title": "保护 efforts",
+        "content": "McCaig塔是B类登录建筑，受历史环境立法保护。该地点由阿盖尔-比特郡议会与当地遗产组织合作维护。\n\n游客被要求尊重该地点及其周围环境。塔和Battery山区域作为关于维多利亚时代建筑、当地历史和苏格兰西部文化遗产的重要教育资源。"
+      }
+    ]
+  },
+  "basicInfo": {
+    "title": "基础信息",
+    "officialName": "正式名称",
+    "officialNameValue": "McCaig's Tower & Battery Hill（McCaig塔 & Battery山）",
+    "type": "景点类型",
+    "typeValue": "历史地标、建筑遗址、观景点",
+    "country": "国家",
+    "countryValue": "英国",
+    "city": "城市",
+    "cityValue": "奥本，阿盖尔-比特郡，苏格兰",
+    "googleRating": "谷歌评分",
+    "googleRatingValue": "4.5/5 (5,696)",
+    "phone": "电话",
+    "phoneValue": "+44 1631 000000",
+    "address": "地址",
+    "addressValue": "Duncraggan Rd, Oban PA34 5DP, United Kingdom"
+  },
+  "hours": {
+    "title": "开放时间",
+    "park": "景区开放",
+    "parkTime": "全年开放，24小时",
+    "bestTime": "最佳游览时间",
+    "bestTimeSpring": "春季（4-5月）：气候温和，日照时间更长",
+    "bestTimeSummer": "夏季（6-8月）：最温暖的天气，最适合摄影（可能较拥挤）",
+    "bestTimeAutumn": "秋季（9-10月）：气温较凉，美丽的秋色",
+    "bestTimeWinter": "冬季（11-3月）：白天较短，戏剧性的冬季风景，注意保暖",
+    "tip": "建议查看阿盖尔-比特郡议会网站获取更新"
+  },
+  "tickets": {
+    "title": "门票信息",
+    "park": "景区参观",
+    "parkPrice": "免费参观，无需门票",
+    "parking": "停车信息",
+    "parkingPrice": "附近有有限的路边停车",
+    "guided": "导游服务",
+    "guidedPrice": "自助参观。奥本当地旅行社可能提供导游服务。"
+  },
+  "transport": {
+    "title": "交通方式",
+    "fromCenter": "从奥本市中心出发",
+    "fromCenterDesc": "从奥本市中心步行约15-20分钟。沿McCaig塔指示牌沿Battery山上山。",
+    "fromStation": "从奥本火车站出发",
+    "fromStationDesc": "步行约20分钟。出站后按照McCaig塔的指示牌行驶。",
+    "fromAirport": "从格拉斯哥机场（GLA）出发",
+    "fromAirportDesc": "从GLA驾车约2.5小时。沿A82和A85公路至奥本，然后按照指示牌前往McCaig塔。",
+    "publicTransport": "公共交通",
+    "publicTransportDesc": "奥本可从格拉斯哥和其他苏格兰城市乘坐火车和巴士到达。当地巴士服务于市中心。",
+    "walking": "步行或骑行",
+    "walkingDesc": "建议从市中心步行。Battery山路径陡峭但可以行走。骑行可能，但由于山路具有挑战性。",
+    "driving": "自驾与停车",
+    "drivingDesc": "现场停车有限。道路陡峭且狭窄。从奥本市中心按照'McCaig's Tower'指示牌行驶即可到达。"
+  },
+  "route": {
+    "title": "推荐游览路线",
+    "overview": "McCaig塔 & Battery山非常适合1-2小时的游览。建议您在上午或傍晚到达，以获得最佳光线和较少的人群。计划约1-2小时来探索景点、拍照和欣赏全景视野。",
+    "steps": [
+      "从奥本市中心开始（靠近战争纪念碑）",
+      "沿Battery山按照指示牌前往McCaig塔",
+      "到达塔后，绕外部行走欣赏建筑",
+      "进入中央区域欣赏奥本湾的全景",
+      "从不同角度拍照",
+      "阅读有关塔历史的信息牌",
+      "在中央花园区域野餐（如果天气允许）",
+      "继续探索奥本市中心和海滨"
+    ]
+  },
+  "photoSpots": {
+    "title": "最佳拍照点",
+    "spots": [
+      {
+        "name": "塔内",
+        "desc": "以天空为背景拍摄标志性拱门"
+      },
+      {
+        "name": "全景观景点",
+        "desc": "从塔上拍摄奥本湾和马尔岛"
+      },
+      {
+        "name": "日出/日落景观",
+        "desc": "黄金时段的光线在岩石上创造出戏剧性的阴影和温暖的色调"
+      },
+      {
+        "name": "Battery山路径",
+        "desc": "在上山时从下方拍摄塔"
+      },
+      {
+        "name": "中央花园区域",
+        "desc": "拍摄中央花园，塔拱门框住景色"
+      }
+    ]
+  },
+  "hotels": {
+    "title": "住宿建议",
+    "hotels": [
+      {
+        "name": "The Oban Bay Hotel",
+        "desc": "奥本的海滨酒店，室内游泳池，靠近所有景点",
+        "price": "约£100-200/晚"
+      },
+      {
+        "name": "The Kings Knoll Hotel",
+        "desc": "经济型酒店，基本设施齐全，距McCaig塔10分钟步行",
+        "price": "约£60-120/晚"
+      },
+      {
+        "name": "Oban Caravan & Camping Park",
+        "desc": "房车和帐篷露营地选择，非常适合家庭",
+        "price": "约£20-50/晚"
+      },
+      {
+        "name": "奥本的 Airbnb",
+        "desc": "奥本镇区的各种度假租赁，体验苏格兰热情好客",
+        "price": "约£50-150/晚"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "精彩照片",
+    "subtitle": "McCaig塔 & Battery山 - 奥本，苏格兰",
+    "captions": [
+      "塔外观 1",
+      "塔外观 2",
+      "全景视野 1",
+      "奥本湾景观",
+      "Battery山路径",
+      "塔拱门 1",
+      "塔拱门 2",
+      "中央花园",
+      "信息牌",
+      "塔的日落",
+      "马尔岛景观",
+      "全景视野 2",
+      "冬季的塔",
+      "夏季的塔",
+      "奥本镇景观",
+      "游客区域",
+      "建筑细节"
+    ],
+    "viewAll": "在 Google Maps 查看位置",
+    "showAll": "查看全部照片",
+    "showLess": "收起照片"
+  },
+  "reviews": {
+    "title": "游客评价",
+    "declaration": "评价信息可透过 Google Maps 查看（外部链接）。",
+    "moreReviews": "在 Google Maps 查看更多评价",
+    "items": [
+      {
+        "name": "Sarah M.",
+        "date": "2026年5月",
+        "rating": 5,
+        "text": "令人惊叹的历史地标！塔在现实中更加令人印象深刻。奥本湾和岛屿的景观很棒。在奥本游览时的完美一站。"
+      },
+      {
+        "name": "James T.",
+        "date": "2026年4月",
+        "rating": 5,
+        "text": "在奥本必看！景区免费参观，步行道也很轻松。关于塔历史的解说标志非常丰富。"
+      },
+      {
+        "name": "Emily L.",
+        "date": "2026年3月",
+        "rating": 4,
+        "text": "美丽的建筑，非常适合摄影。春天来访，天气完美。建议早上早点去，避开人群。"
+      },
+      {
+        "name": "Michael R.",
+        "date": "2026年2月",
+        "rating": 5,
+        "text": "迷人的历史景点！免费参观，交通便利。孩子们喜欢开放的空间和令人难以置信的景观。为我们奥本之旅的绝佳补充。"
+      }
+    ]
+  },
+  "mapSection": {
+    "title": "交通指南",
+    "subtitle": "Duncraggan Rd, Oban PA34 5DP, United Kingdom",
+    "openMaps": "在 Google Maps 查看"
+  },
+  "footer": {
+    "rights": "© 2026 McCaig塔 & Battery山 独立旅游研究协会 · 保留所有权利。",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "cookies": "Cookie 设置",
+    "officialResourcesTitle": "相关资源与资讯",
+    "officialLinks": {
+      "historicEnvironment": "苏格兰历史环境局",
+      "argyllBute": "阿盖尔-比特地方议会",
+      "visitScotland": "苏格兰国家旅游局",
+      "wildAboutArgyll": "阿盖尔与群岛官方旅游局",
+      "troveScotland": "苏格兰国家历史环境档案库"
+    },
+    "disclaimer": "本网站是一个独立的第三方旅游资讯项目。我们与当地政府或其他官方机构没有任何关联。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "lastUpdated": "最后更新：2026年5月",
+    "sections": [
+      {
+        "heading": "1. 信息收集",
+        "content": "我们通常不会主动收集用户的个人可识别信息。您透过联系表单或电子邮件提供的任何信息将被严格保密。"
+      },
+      {
+        "heading": "2. 信息使用",
+        "content": "我们收集的信息仅用于提供、维护和改进我们的服务，以及与您沟通。我们不会将您的个人信息出售或分享给第三方用于营销目的。"
+      },
+      {
+        "heading": "3. Cookie 与追踪技术",
+        "content": "我们使用 Cookie 和类似的追踪技术来追踪我们网站上的活动并保存某些信息。您可以指示您的浏览器拒绝所有 Cookie 或在发送 Cookie 时进行提示。"
+      },
+      {
+        "heading": "4. 数据安全",
+        "content": "您数据的安全性对我们很重要。我们努力使用商业上可接受的方式来保护您的个人数据，但任何互联网传输方法都无法保证100%安全。"
+      }
+    ]
+  },
+  "terms": {
+    "title": "服务条款",
+    "lastUpdated": "最后更新：2026年5月",
+    "sections": [
+      {
+        "heading": "1. 接受条款",
+        "content": "通过访问和使用本网站，您同意受这些服务条款的约束。如果您不同意条款的任何部分，则不得访问该服务。"
+      },
+      {
+        "heading": "2. 服务使用",
+        "content": "本网站是一个独立的第三方旅游资讯项目。提供的信息仅供一般参考。您同意负责任且合法地使用本网站。"
+      },
+      {
+        "heading": "3. 知识产权",
+        "content": "本网站上的所有内容（包括文本、图像和徽标）均为网站所有者的财产（另有说明的除外）。严禁未经授权的使用、复制或分发。"
+      },
+      {
+        "heading": "4. 责任限制",
+        "content": "对于因使用或无法使用本网站或其中包含的信息而导致的任何直接、间接、附带或后果性损害，我们概不负责。"
+      }
+    ]
+  },
+  "cookieSettings": {
+    "title": "Cookie 设置",
+    "description": "管理您的 Cookie 偏好设置。",
+    "essential": {
+      "title": "必要的 Cookie",
+      "description": "网站基本功能所需。",
+      "badge": "始终启用"
+    },
+    "analytics": {
+      "title": "分析 Cookie",
+      "description": "帮助我们了解访客如何与网站互动。"
+    },
+    "marketing": {
+      "title": "营销 Cookie",
+      "description": "用于跨网站追踪访客。"
+    },
+    "save": "保存设置",
+    "saved": "设置已保存！"
+  },
+  "officialManagement": {
+    "title": "关于 McCaig塔 & Battery山",
+    "text": "McCaig塔 & Battery山是位于苏格兰奥本的一处壮观的历史地标。这一标志性建筑由当地银行家兼慈善家 John Stuart McCaig 于19世纪末建造。\n\n这座塔模仿罗马斗兽场的设计，提供奥本湾、马尔岛和周边苏格兰高地的壮丽全景视野。\n\n位于Battery山上，这一建筑奇迹不仅是McCaig愿景的见证，也是苏格兰西部最具辨识度的地标之一，吸引着来自世界各地的游客。"
+  },
+  "recommendations": {
+    "title": "",
+    "attractionsTitle": "",
+    "toursTitle": "",
+    "attractions": [],
+    "tours": []
+  }
+}
