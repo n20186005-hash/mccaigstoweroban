@@ -1,5 +1,6 @@
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
+import { SITE_URL } from '@/lib/site';
 import CookieSettingsClient from './CookieSettingsClient';
 
 export async function generateMetadata({
@@ -7,17 +8,19 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
-  const baseUrl = 'https://willowcreekhoodoos.com';
-  const zhUrl = `${baseUrl}/cookie-settings`;
-  const enUrl = `${baseUrl}/en/cookie-settings`;
+  const zhUrl = `${SITE_URL}/zh/cookie-settings`;
+  const enUrl = `${SITE_URL}/en/cookie-settings`;
 
   return {
+    metadataBase: new URL(SITE_URL),
+    // No search value — keep out of the index.
+    robots: { index: false, follow: true },
     alternates: {
-      canonical: zhUrl,
+      canonical: enUrl,
       languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'x-default': zhUrl,
+        zh: zhUrl,
+        en: enUrl,
+        'x-default': enUrl,
       },
     },
   };

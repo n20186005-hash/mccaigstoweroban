@@ -1,8 +1,19 @@
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
-import { routing } from '@/i18n/routing';
+import { routing, type Locale } from '@/i18n/routing';
 import type { Metadata } from 'next';
+import {
+  ATTRACTION,
+  HREFLANG,
+  OG_LOCALE,
+  SITE_NAME,
+  SITE_URL,
+  buildAlternates,
+  localizedUrl,
+  webpageJsonLd,
+  websiteJsonLd,
+} from '@/lib/site';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -15,30 +26,30 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const messages = (await import(`@/messages/${locale}.json`)).default;
-  const baseUrl = 'https://willowcreekhoodoos.com';
-
-  const zhUrl = `${baseUrl}/zh`;
-  const enUrl = `${baseUrl}/en`;
-  const selfUrl = locale === 'zh' ? zhUrl : enUrl;
+  const selfUrl = localizedUrl(locale as Locale, '/');
 
   return {
-    title: messages.meta.title,
-    description: messages.meta.description,
-    alternates: {
-      canonical: selfUrl,
-      languages: {
-        'zh': zhUrl,
-        'en': enUrl,
-        'x-default': zhUrl,
-      },
+    metadataBase: new URL(SITE_URL),
+    title: {
+      default: messages.meta.title,
+      template: `%s | ${SITE_NAME}`,
     },
+    description: messages.meta.description,
+    alternates: buildAlternates(locale as Locale, '/'),
     openGraph: {
       title: messages.meta.title,
       description: messages.meta.description,
       url: selfUrl,
-      siteName: "Willow Creek Hoodoos",
-      locale: locale === 'zh' ? 'zh_CN' : 'en_US',
+      siteName: `${SITE_NAME} — Oban Visitor Guide`,
+      locale: OG_LOCALE[locale as Locale],
       type: 'website',
+      images: [{ url: ATTRACTION.image, width: 1200, height: 630, alt: SITE_NAME }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: messages.meta.title,
+      description: messages.meta.description,
+      images: [ATTRACTION.image],
     },
   };
 }
@@ -56,14 +67,13 @@ export default async function LocaleLayout({
     notFound();
   }
 
-  setRequestLocale(locale);
+  const typedLocale = locale as Locale;
+  setRequestLocale(typedLocale);
   const messages = await getMessages();
 
   return (
-    <html lang={locale === 'zh' ? 'zh-CN' : 'en'} suppressHydrationWarning>
+    <html lang={HREFLANG[typedLocale]} suppressHydrationWarning>
       <head>
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossOrigin="anonymous" />
-        <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -77,6 +87,14 @@ export default async function LocaleLayout({
               })();
             `,
           }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: websiteJsonLd() }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: webpageJsonLd(typedLocale, '/') }}
         />
       </head>
       <body className="min-h-screen">

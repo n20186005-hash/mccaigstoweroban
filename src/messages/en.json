@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "McCaig's Tower & Battery Hill Oban | Historic Landmark - Complete Visitor Guide",
-    "description": "Complete guide to McCaig's Tower & Battery Hill in Oban, Scotland. Learn about this historic landmark, its location, visiting information, and travel tips. Discover the iconic tower with panoramic views."
+    "title": "McCaig's Tower Oban | Free Entry, Walk, Parking & Views",
+    "description": "Explore McCaig’s Tower on Battery Hill in Oban. Plan your visit with free entry details, walking directions, parking tips, history and views across Oban Bay."
   },
   "header": {
     "home": "Home",
@@ -13,14 +13,14 @@
   "hero": {
     "title": "McCaig's Tower & Battery Hill",
     "subtitle": "Historic Landmark - Iconic Tower with Panoramic Views in Oban",
-    "rating": "4.5(5,696)",
-    "reviewCount": "5,696 reviews",
+    "rating": "4.5",
+    "reviewCount": "6,033 Google reviews",
     "type": "Historic Landmark · Oban Must-Visit",
     "openMaps": "View Location"
   },
   "intro": {
     "title": "Discover McCaig's Tower & Battery Hill",
-    "description": "McCaig's Tower & Battery Hill is a spectacular historic landmark located in Oban, Scotland. This iconic structure was built in the late 19th century by local banker and philanthropist John Stuart McCaig.\n\nThe tower is modeled after the Colosseum in Rome and offers breathtaking panoramic views of Oban Bay, the Isle of Mull, and the surrounding Scottish Highlands.\n\nLocated on Battery Hill, this architectural marvel is not only a testament to McCaig's vision but also serves as one of the most recognizable landmarks in western Scotland, attracting visitors from around the world.",
+    "description": "McCaig's Tower is an open granite folly on Battery Hill above Oban Bay, built between 1897 and 1902 by banker John Stuart McCaig. Entry is free and the hill is open at all hours, with panoramic views across Oban, the Isle of Mull, Kerrera and Lismore. It takes about 10–20 minutes to walk up from the seafront.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
@@ -32,13 +32,13 @@
       ]
     },
     "alsoKnownAs": {
-      "title": "What Makes It Special",
+      "title": "Also Known As",
       "items": [
-        "Iconic Colosseum-style tower with stunning architecture",
-        "Panoramic views of Oban Bay and the Isle of Mull",
-        "Free admission and open year-round",
-        "Great educational opportunity to learn about local history",
-        "Perfect spot for photography and enjoying Scottish scenery"
+        "McCaig's Tower",
+        "McCaig's Folly",
+        "The Colosseum of Oban",
+        "Battery Hill, Oban",
+        "A Category B listed building (Historic Environment Scotland)"
       ]
     }
   },
@@ -78,9 +78,7 @@
     "city": "City",
     "cityValue": "Oban, Argyll and Bute, Scotland",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.5/5 (5,696)",
-    "phone": "Phone",
-    "phoneValue": "+44 1631 000000",
+    "googleRatingValue": "4.5/5 (6,033)",
     "address": "Address",
     "addressValue": "Duncraggan Rd, Oban PA34 5DP, United Kingdom"
   },
@@ -89,8 +87,10 @@
     "park": "Site Access",
     "parkTime": "Open year-round, 24 hours",
     "bestTime": "Best Time to Visit",
+    "bestTimeSpringTitle": "Spring & summer",
     "bestTimeSpring": "Spring (April-May): Mild weather, longer daylight hours",
     "bestTimeSummer": "Summer (June-August): Warmest weather, best for photography (can be busy)",
+    "bestTimeAutumnTitle": "Autumn & winter",
     "bestTimeAutumn": "Autumn (September-October): Cooler temperatures, beautiful autumn colors",
     "bestTimeWinter": "Winter (November-March): Shorter days, dramatic winter scenery, dress warmly",
     "tip": "Check Argyll and Bute Council website for any updates"
@@ -210,35 +210,10 @@
     "showLess": "Show Less"
   },
   "reviews": {
-    "title": "Visitor Reviews",
-    "declaration": "Visitor feedback can be viewed via Google Maps (external link).",
-    "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "Sarah M.",
-        "date": "May 2026",
-        "rating": 5,
-        "text": "Amazing historic landmark! The tower is even more impressive in person. Great views of Oban Bay and the islands. Perfect stop when visiting Oban."
-      },
-      {
-        "name": "James T.",
-        "date": "April 2026",
-        "rating": 5,
-        "text": "A must-see when in Oban! The site is free to visit with good walking paths. The information plaques are very informative about the tower's history."
-      },
-      {
-        "name": "Emily L.",
-        "date": "March 2026",
-        "rating": 4,
-        "text": "Beautiful architecture and great for photography. Visited in spring and the weather was perfect. Would recommend going early in the morning to avoid crowds."
-      },
-      {
-        "name": "Michael R.",
-        "date": "February 2026",
-        "rating": 5,
-        "text": "Fascinating historic site! Free to visit and easy to access. The kids loved the open space and the incredible views. A great addition to our Oban trip."
-      }
-    ]
+    "title": "Visitor Ratings",
+    "count": "{count} Google reviews",
+    "note": "This rating is taken from Google Maps and checked in October 2026. We don't publish individual visitor reviews — open Google Maps for first-hand accounts.",
+    "moreReviews": "Read reviews on Google Maps"
   },
   "mapSection": {
     "title": "How to Get Here",
@@ -323,9 +298,27 @@
     "save": "Save Preferences",
     "saved": "Preferences saved!"
   },
-  "officialManagement": {
-    "title": "About McCaig's Tower & Battery Hill",
-    "text": "McCaig's Tower & Battery Hill is a spectacular historic landmark located in Oban, Scotland. This iconic structure was built in the late 19th century by local banker and philanthropist John Stuart McCaig.\n\nThe tower is modeled after the Colosseum in Rome and offers breathtaking panoramic views of Oban Bay, the Isle of Mull, and the surrounding Scottish Highlands.\n\nLocated on Battery Hill, this architectural marvel is not only a testament to McCaig's vision but also serves as one of the most recognizable landmarks in western Scotland, attracting visitors from around the world."
+  "colosseum": {
+    "title": "Why Is McCaig's Tower Called the Colosseum of Oban?",
+    "one": {
+      "title": "The shape is the clue",
+      "body": "The ring of arched openings and the curved, tiered outline were a deliberate nod to a Roman amphitheatre. John Stuart McCaig wanted a landmark Oban would be remembered by, and the Colosseum silhouette reads clearly against the sky."
+    },
+    "two": {
+      "title": "A banker's monument, not a stadium",
+      "body": "McCaig commissioned the tower between 1897 and 1902 to give local stonemasons winter work and to create a family memorial. The central space was meant to hold a museum, an art gallery and statues — never seats or a venue for events."
+    },
+    "three": {
+      "title": "A nickname that stuck",
+      "body": "Locals and visitors started calling it the Colosseum of Oban because of the resemblance. The name is a useful shorthand for the viewpoint, but it has always been a folly rather than a working arena."
+    },
+    "diff": {
+      "1": "Rome's Colosseum (completed around AD 80) was a working arena with tiered seating for tens of thousands.",
+      "2": "McCaig's Tower is a Victorian folly from 1897 with an open, unfinished shell and no seating.",
+      "3": "Both share a ring of arches, but Rome's held crowds; Oban's frames the view across the bay.",
+      "4": "Today the name points to the same free, open-access viewpoint above Battery Hill."
+    },
+    "readMore": "Read the full history"
   },
   "recommendations": {
     "title": "",

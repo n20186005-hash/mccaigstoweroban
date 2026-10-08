@@ -1,8 +1,7 @@
-import { redirect } from 'next/navigation';
+import { permanentRedirect } from 'next/navigation';
 
-// This page only renders when the app is built statically (output: 'export')
-// For dynamic deployments, the middleware will intercept requests to `/`
-// and redirect to the default locale (e.g. `/zh`).
+// `/` is excluded from the middleware matcher so that this permanent redirect
+// is served instead of a temporary one, keeping SEO signals on `/en`.
 export default function RootPage() {
-  redirect('/zh');
+  permanentRedirect('/en');
 }

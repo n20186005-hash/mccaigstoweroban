@@ -12,6 +12,9 @@ import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
 import MapEmbed from '@/components/MapEmbed';
 import Footer from '@/components/Footer';
+import ColosseumSection from '@/components/ColosseumSection';
+import TopicLinks from '@/components/TopicLinks';
+import { touristAttractionJsonLd } from '@/lib/site';
 
 export default async function HomePage({
   params,
@@ -23,6 +26,10 @@ export default async function HomePage({
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: touristAttractionJsonLd() }}
+      />
       <Header />
       <main>
         <Hero />
@@ -32,9 +39,11 @@ export default async function HomePage({
         <TicketsSection />
         <TransportSection />
         <InfoSection />
+        <ColosseumSection />
         <RouteSection />
         <Gallery />
         <Reviews />
+        <TopicLinks />
         <MapEmbed />
       </main>
       <Footer />
