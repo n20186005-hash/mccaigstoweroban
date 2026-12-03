@@ -2,6 +2,7 @@ import records from './nearby.json';
 
 export type NearbyPlace = {
   slug: string;
+  companion: string;
   mapQuery: string;
   source: string;
   managementSource?: string;
@@ -27,6 +28,10 @@ type PlaceCopy = {
   type: string;
   highlight: string;
   finish: string;
+  onsite: string;
+  pairing: string;
+  practicalQuestion: string;
+  practicalAnswer: string;
   hours: string;
   price: string;
   notice: string;
@@ -53,6 +58,8 @@ export const nearbyUi = {
     stay: 'Where to stay',
     history: 'History and setting',
     core: 'What to experience',
+    onsite: 'What to look for on site',
+    pairing: 'How to fit it into your day',
     noticeQuestion: 'What should I prepare before heading out?',
     stayQuestion: 'Where is a convenient place to stay?',
     features: 'Discover the site',
@@ -89,6 +96,8 @@ export const nearbyUi = {
     stay: '住宿建议',
     history: '历史与地点背景',
     core: '核心体验',
+    onsite: '到场后怎么看',
+    pairing: '当天怎么串游',
     noticeQuestion: '出发前需要准备什么？',
     stayQuestion: '这次行程住哪里方便？',
     features: '发现魅力',

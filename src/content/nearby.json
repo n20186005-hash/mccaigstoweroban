@@ -28,7 +28,11 @@
       "stay": "Stay between George Street and the railway pier to visit on foot and keep the ferry within easy reach.",
       "type": "Whisky distillery",
       "highlight": "The 1794 works share a short town-centre street with the modern visitor entrance.",
-      "finish": "At George Street, turn towards the railway pier if your next stop is the train or ferry."
+      "finish": "At George Street, turn towards the railway pier if your next stop is the train or ferry.",
+      "onsite": "At the junction of George Street and Stafford Street, turn inland and look back towards the harbour before going in. The distance between the water and the hillside makes the scale of this town distillery clear. Inside, follow the liquid through the production rooms in the order the guide uses. Compare the warm working equipment and copper stills with the compact stone frontage you saw outside.",
+      "pairing": "Keep the booked distillery slot as the fixed point. Walk back to the waterfront afterwards for the museum, or look around North Pier first if your tour starts later in the day.",
+      "practicalQuestion": "Where should I wait if I arrive early?",
+      "practicalAnswer": "Find the correct entrance and check your slot first. If you still have time, stay on the nearby town streets or take a short look at the harbour within walking distance."
     },
     "zh": {
       "name": "奥本威士忌酒厂",
@@ -53,8 +57,13 @@
       "stay": "住在乔治街至铁路码头之间，到酒厂可步行，也方便搭船。",
       "type": "威士忌酒厂",
       "highlight": "1794年的厂址与现代接待入口同在镇中心的一条短街上。",
-      "finish": "到乔治街后，下一程若是火车或渡轮，朝铁路码头方向走。"
-    }
+      "finish": "到乔治街后，下一程若是火车或渡轮，朝铁路码头方向走。",
+      "onsite": "从乔治街拐进斯塔福德街，进门前先回头看向港湾。海滨到山脚只有短短一段街道，厂房为何如此紧凑，到这里就看得明白。进厂后按导览顺序看酒液从糖化、发酵走到蒸馏，再回想街上的石砌门面，两种视角能拼出酒厂全貌。",
+      "pairing": "把预约场次当作当天的固定时间。导览后可走回海滨看博物馆；场次较晚时先逛北码头也顺路。",
+      "practicalQuestion": "早到酒厂在哪里等比较合适？",
+      "practicalAnswer": "先认准入口并核对场次。如果仍有空挡，可在附近街区稍作停留，或步行到港湾短逛。"
+    },
+    "companion": "oban-war-peace-museum"
   },
   {
     "slug": "dunollie-castle",
@@ -85,7 +94,11 @@
       "stay": "Northern Oban or Corran Esplanade is convenient for a walk along the bay to the entrance.",
       "type": "Castle and house museum",
       "highlight": "The lower house, gardens and ruined hill tower are three distinct parts of one visit.",
-      "finish": "Exit onto the seafront route and choose between returning towards Oban or continuing north towards Ganavan."
+      "finish": "Exit onto the seafront route and choose between returning towards Oban or continuing north towards Ganavan.",
+      "onsite": "Start in the house for the story of the family’s move downhill, then leave it behind as you climb. On the approach to the tower, stop on level sections and turn towards the narrow entrance to the bay. From below, the tower reads as a dark silhouette on rock. From the top of the permitted route, look for boats passing between Kerrera and the mainland.",
+      "pairing": "If the castle climb was enough for your group, return towards Oban by the seafront. For a longer coastal outing, leave enough daylight to continue north to Ganavan and still get back into town comfortably.",
+      "practicalQuestion": "Does the house reward a visit on a rainy day?",
+      "practicalAnswer": "Yes. The 1745 House gives the clan and household context before any outdoor walking. Watch the rain and footing before adding the castle hill."
     },
     "zh": {
       "name": "邓奥利博物馆、城堡与园地",
@@ -110,8 +123,13 @@
       "stay": "住奥本镇北或科兰海滨路一带，可沿湾步行到入口。",
       "type": "城堡与宅邸博物馆",
       "highlight": "坡下宅邸、花园和坡上的塔楼遗址各有不同看点。",
-      "finish": "离开园地后接回海滨路线，可返回奥本，也可继续向北去加纳文。"
-    }
+      "finish": "离开园地后接回海滨路线，可返回奥本，也可继续向北去加纳文。",
+      "onsite": "先看坡下宅邸，了解家族为何把生活空间迁下山，再沿步道登堡。途中有平缓停步处时，转身看向湾口水道。坡下看古堡，塔楼和岩台几乎连成一体；到了开放高处，再看船只怎样从凯雷拉岛与大陆之间驶过。",
+      "pairing": "同行者登堡后想休息，可沿海滨回镇。想继续走海岸线，就留足日照时间往北去加纳文，也把回镇时间一起算上。",
+      "practicalQuestion": "下雨时只看宅邸值得吗？",
+      "practicalAnswer": "值得。1745年宅邸能先交代家族和家庭生活背景。雨势转小、坡道脚下条件合适时，再考虑登堡。"
+    },
+    "companion": "ganavan-sands"
   },
   {
     "slug": "dunstaffnage-castle",
@@ -142,7 +160,11 @@
       "stay": "Base yourself in Oban for town services or in Dunbeg or Connel to shorten the drive to the castle.",
       "type": "Medieval castle and woodland chapel",
       "highlight": "The massive rock plinth is visible even before the historic buildings come into full view.",
-      "finish": "Walk back via the signed visitor approach. If you are driving, use the car park at the end of the castle road."
+      "finish": "Walk back via the signed visitor approach. If you are driving, use the car park at the end of the castle road.",
+      "onsite": "Walk far enough away from the rock to see where natural stone ends and defensive wall begins. Once closer, follow the accessible perimeter so you can compare the walls facing the water with those beside the landward approach. If the chapel route is open, take it afterwards: its carved window openings and woodland setting make a useful contrast to the garrison architecture.",
+      "pairing": "Keep enough time for the castle and chapel before driving towards Taynuilt. Pair the fortress with Bonawe Furnace if you want two very different ways Loch Etive shaped local life, and check each property’s entry times separately.",
+      "practicalQuestion": "What should I photograph first with only a short stop?",
+      "practicalAnswer": "Start from below the wall where the rock platform and curtain wall fit in one view. Save the woodland chapel for a visit with time for a separate walk."
     },
     "zh": {
       "name": "邓斯塔夫纳奇城堡",
@@ -167,8 +189,13 @@
       "stay": "想靠近市镇服务可住奥本，想缩短车程可考虑邓贝格或康奈尔。",
       "type": "中世纪城堡与林间礼拜堂",
       "highlight": "还没看到建筑全貌时，便能先辨认出城堡底下厚重的岩台。",
-      "finish": "循标示的访客路线返回，自驾从城堡路尽头的停车场离开。"
-    }
+      "finish": "循标示的访客路线返回，自驾从城堡路尽头的停车场离开。",
+      "onsite": "先站到能看见整片岩台的位置，找出天然岩面与砌筑城墙的交界。走近后沿开放外围观察，把朝水的一侧和面向陆路的一侧作对照。礼拜堂步道开放时最后再去，林中的雕花窗洞和眼前的防御工事恰好形成反差。",
+      "pairing": "先给城堡与礼拜堂留足时间，再往泰努尔特开。加游博纳韦炼铁炉，就能对照埃蒂夫湖如何影响防御与工业，两处开放时间要分开对。",
+      "practicalQuestion": "停留时间短，先拍哪个角度？",
+      "practicalAnswer": "先在墙下找能把岩台与外围城墙一同收入画面的位置。礼拜堂需另走一段林路，可留给时间更宽松的行程。"
+    },
+    "companion": "bonawe-iron-furnace"
   },
   {
     "slug": "ganavan-sands",
@@ -199,7 +226,11 @@
       "stay": "Stay on the north side of Oban if you want to walk the waterfront to Dunollie and Ganavan in one outing.",
       "type": "Public beach and coastal walk",
       "highlight": "The island horizon is easy to see from the beach without climbing the town’s steep hills.",
-      "finish": "Before leaving the bay, take a final view along the upper beach from the car-park approach."
+      "finish": "Before leaving the bay, take a final view along the upper beach from the car-park approach.",
+      "onsite": "Start above the sand and look across the complete arc before walking closer to the water. On a falling tide the wet strip is useful for reflections, but the upper beach is the better route when the shore is squeezed by high water. From different points along the curve, the island horizon seems to shift against the headlands.",
+      "pairing": "Pair the beach with Dunollie for a coastline-and-castle outing. Do the castle first if you’re working around ticket hours, or keep the beach short and return towards town when the wind picks up.",
+      "practicalQuestion": "Where can a mixed-mobility group stop together?",
+      "practicalAnswer": "Use the upper-beach approach by the car park as your meeting point. Anyone who wants to go down onto the sand can rejoin the others there."
     },
     "zh": {
       "name": "加纳文沙滩",
@@ -224,8 +255,13 @@
       "stay": "打算把邓奥利与加纳文串成一段步行，可住奥本镇北。",
       "type": "公共沙滩与海岸步道",
       "highlight": "无需爬奥本市区的陡坡，从沙滩上便能望见离岛天际线。",
-      "finish": "离开海湾前，从停车场进路回望上沿沙滩和整片湾弧。"
-    }
+      "finish": "离开海湾前，从停车场进路回望上沿沙滩和整片湾弧。",
+      "onsite": "先站在沙滩上沿看完整湾弧，再往水边走。退潮时湿沙可拍倒影；水位高、岸带变窄时，就留在上沿行走。沿湾弧换几个位置，远处岛屿与岬角在画面中的叠合也会变化。",
+      "pairing": "可把沙滩和邓奥利古堡串成海岸半日行。需要配合古堡开馆时间，就先去城堡；海风增强时缩短沙滩散步，再回镇上。",
+      "practicalQuestion": "同行者走路能力不同，在哪里会合方便？",
+      "practicalAnswer": "可把停车场通往沙滩上沿的进路设为会合点，想下沙面的人走完后回到入口汇合。"
+    },
+    "companion": "dunollie-castle"
   },
   {
     "slug": "oban-war-peace-museum",
@@ -256,7 +292,11 @@
       "stay": "Stay by the harbour or George Street for the museum, North Pier and the evening restaurant area.",
       "type": "Local history museum",
       "highlight": "The former newspaper building gives the harbour photographs a local setting of their own.",
-      "finish": "Continue towards the station along the waterfront if you want to see the harbour in the same order as the historic photographs."
+      "finish": "Continue towards the station along the waterfront if you want to see the harbour in the same order as the historic photographs.",
+      "onsite": "Pick one old waterfront image first and identify a fixed landmark: a pier, a building or the shape of the shore. Follow the wartime displays and then look for everyday objects connected with boats and work. After stepping back onto the esplanade, compare the photo with the present bay rather than trying to remember every display.",
+      "pairing": "This is a useful flexible stop before a timed distillery tour. On a ferry day, keep it to the waterfront displays and leave the North Pier area in time to reach the terminal and check in.",
+      "practicalQuestion": "What can children look for during a short visit?",
+      "practicalAnswer": "Pick a boat, a uniform or an old photograph and ask them to find one feature they can recognise outside on the harbour walk."
     },
     "zh": {
       "name": "奥本战争与和平博物馆",
@@ -281,8 +321,13 @@
       "stay": "住港湾或乔治街一带，去博物馆、北码头和晚餐街区都方便。",
       "type": "地方历史博物馆",
       "highlight": "旧报社馆舍让展览的港湾照片与街上建筑有了现场对照。",
-      "finish": "若想对照旧照片看港湾，可出馆沿海滨继续走向火车站一侧。"
-    }
+      "finish": "若想对照旧照片看港湾，可出馆沿海滨继续走向火车站一侧。",
+      "onsite": "先挑一张老港湾照片，找到一个固定参照，比如码头、某栋建筑或岸线形状。看过战时展品后，再找与船只和日常工作有关的物件。出馆回到海滨，用同一个参照对照今天的港湾，比逐件记展品更能看出变化。",
+      "pairing": "预约酒厂导览前有空挡，可先来博物馆。搭船当天可重点看港湾展品，并提前离开北码头区域，到渡轮码头办理登船。",
+      "practicalQuestion": "带孩子短看时可以找什么？",
+      "practicalAnswer": "选一艘船、一套制服或一张老照片，让孩子找一个细节，出馆走海滨时再试着认出来。"
+    },
+    "companion": "oban-distillery"
   },
   {
     "slug": "st-columbas-cathedral",
@@ -313,7 +358,11 @@
       "stay": "Corran Esplanade puts the cathedral and the northbound coastal walk within easy reach.",
       "type": "Catholic cathedral",
       "highlight": "The bell tower completes the long granite outline seen from the bay and northern esplanade.",
-      "finish": "On the way out, cross only at a suitable crossing and continue towards the war memorial or back to North Pier."
+      "finish": "On the way out, cross only at a suitable crossing and continue towards the war memorial or back to North Pier.",
+      "onsite": "Approach from the harbour so the tower appears above the seafront in stages. View it from the public pavement before looking more closely at the granite blocks and pointed openings. During visitor access, give your eyes a moment to adjust indoors before looking up at the taller windows and the relationship between the nave and tower.",
+      "pairing": "Make the cathedral a pause on the way to Dunollie, rather than doubling back into town. If a service is in progress, take the exterior view and continue north along the esplanade.",
+      "practicalQuestion": "Which side gives the easiest full-building view?",
+      "practicalAnswer": "Use a safe position on Corran Esplanade with enough distance to fit the tower and nave together. Avoid backing out into the road to widen your frame."
     },
     "zh": {
       "name": "圣科伦巴主教座堂",
@@ -338,8 +387,13 @@
       "stay": "住科兰海滨路一带，步行可到教堂，也方便继续向北走海岸线。",
       "type": "天主教主教座堂",
       "highlight": "从海湾和北海滨都能看出花岗岩堂身与钟塔连成的轮廓。",
-      "finish": "离开后由合适的过街点通行，再往战争纪念碑方向走或折返回北码头。"
-    }
+      "finish": "离开后由合适的过街点通行，再往战争纪念碑方向走或折返回北码头。",
+      "onsite": "从港湾沿海滨走来，塔楼会逐渐从沿岸建筑上方显出来。先从公共人行道看全貌，再靠近看花岗岩砌块与尖拱。开放入内时，让眼睛先适应室内光线，再抬头看高窗和堂身与塔楼的关系。",
+      "pairing": "把主教座堂作为步行去邓奥利的中途停靠。遇到礼拜仪式，就从街上看外观，然后继续沿海滨往北。",
+      "practicalQuestion": "从哪里最方便看全貌？",
+      "practicalAnswer": "在科兰海滨路找距离合适的安全人行道，可把钟塔和堂身放在一起。取景需要后退时请留在人行区。"
+    },
+    "companion": "dunollie-castle"
   },
   {
     "slug": "st-johns-cathedral",
@@ -370,7 +424,11 @@
       "stay": "A room close to George Street makes both cathedrals an easy on-foot outing.",
       "type": "Scottish Episcopal cathedral",
       "highlight": "The unfinished enlargement preserves a visible join between two scales of church building.",
-      "finish": "Finish on George Street and head towards the waterfront if linking this stop to St Columba’s."
+      "finish": "Finish on George Street and head towards the waterfront if linking this stop to St Columba’s.",
+      "onsite": "Walk along the George Street frontage before deciding where to stop. Compare the wall height and window rhythm of the earlier church with the larger work next to it. If the interior is receiving visitors, look back towards the join after entering; the unfinished project is easier to understand from two different angles.",
+      "pairing": "For a two-cathedral walk, follow the harbour north to St Columba’s and compare the two buildings’ scale and stonework. Allow a flexible window for each interior because their services follow separate schedules.",
+      "practicalQuestion": "What is the quickest way to distinguish the two cathedrals?",
+      "practicalAnswer": "Use the streets: St John’s belongs to George Street in the town centre, while St Columba’s faces the northern waterfront on Corran Esplanade."
     },
     "zh": {
       "name": "圣约翰主教座堂",
@@ -395,9 +453,14 @@
       "stay": "住乔治街附近，可把两座主教座堂安排成一次步行游览。",
       "type": "苏格兰圣公会主教座堂",
       "highlight": "未完扩建留下清楚的接合处，两段建筑的体量差别一眼可见。",
-      "finish": "从乔治街离开，若续访圣科伦巴主教座堂，可转向港湾后沿海滨北走。"
+      "finish": "从乔治街离开，若续访圣科伦巴主教座堂，可转向港湾后沿海滨北走。",
+      "onsite": "沿乔治街的立面走一小段再停。把早期教堂与扩建部分的墙高和窗洞排列作对照。开放入内时，从室内再回头看交接处，内外两个角度合起来，更容易读懂这次未完成的扩建。",
+      "pairing": "若计划步行看两座主教座堂，可沿港湾北走去圣科伦巴，对照堂体尺度与石砌细节。两边礼拜日程各自安排，入内时间留些余量。",
+      "practicalQuestion": "怎样最快区分奥本这两座主教座堂？",
+      "practicalAnswer": "按街道定位最简单：圣约翰在镇中心乔治街，圣科伦巴则面朝科兰海滨路北段的海湾。"
     },
-    "managementSource": "https://www.stjohnsoban.org.uk/"
+    "managementSource": "https://www.stjohnsoban.org.uk/",
+    "companion": "st-columbas-cathedral"
   },
   {
     "slug": "gylen-castle",
@@ -428,7 +491,11 @@
       "stay": "Use Oban as a base and plan a separate transfer to the Gallanach slipway in the morning.",
       "type": "Tower-house ruin",
       "highlight": "The last stretch of the path reveals the tower and headland together.",
-      "finish": "Once back on the main island route, go straight towards the slipway if your ferry window is tight."
+      "finish": "Once back on the main island route, go straight towards the slipway if your ferry window is tight.",
+      "onsite": "On the southern tracks, watch how sheltered bays give way to exposed rock. Pause before the roughest part of the headland: this is where the castle starts to separate clearly from its rocky background. The inland approach shows how narrow the defensive site is. Keep the shore and tower in one frame without moving onto wet or steep rock.",
+      "pairing": "Treat Gylen as the destination of your Kerrera south walk. Visit the coastal bays on that route and save the north side of the island for a separate trip if the ferry window is short.",
+      "practicalQuestion": "Do I need to enter the ruin for a worthwhile visit?",
+      "practicalAnswer": "The headland approach is the main experience. You can see the tower profile and dramatic position clearly from stable ground outside."
     },
     "zh": {
       "name": "吉伦城堡",
@@ -453,9 +520,14 @@
       "stay": "以奥本为住宿基地，早上另行安排到加拉纳赫渡口的接驳。",
       "type": "塔楼式城堡遗址",
       "highlight": "步道末段逐渐展开，塔楼与岬角会同时进入视野。",
-      "finish": "回到岛上主路后，如距离船班时间不多，直接走回渡口。"
+      "finish": "回到岛上主路后，如距离船班时间不多，直接走回渡口。",
+      "onsite": "走岛南步道时，留意避风小湾渐渐让位给开阔岩岸。到岬角最崎岖的路段前先停下，从这里塔楼开始从岩石背景里显出轮廓。陆侧进路可看出堡垒地基有多窄。拍塔楼和海岸同框，无需踩上湿滑陡岩。",
+      "pairing": "把吉伦城堡当作凯雷拉南线的终点，沿途兼顾几个小湾。若回船时间紧，岛北可留给另一趟行程。",
+      "practicalQuestion": "一定要进入古堡内部才值得走过来吗？",
+      "practicalAnswer": "岬角进路本身就是主要看点。在外围稳固地面便能看清塔楼轮廓和选址。"
     },
-    "managementSource": "https://www.oban.org.uk/attraction-listings/gylen-castle-kerrera/"
+    "managementSource": "https://www.oban.org.uk/attraction-listings/gylen-castle-kerrera/",
+    "companion": "kerrera"
   },
   {
     "slug": "kerrera",
@@ -486,7 +558,11 @@
       "stay": "A stay in Oban makes transport and meals easier. Allow for the onward transfer to Gallanach rather than counting on the main ferry terminal.",
       "type": "Island and coastal walking",
       "highlight": "You get a clear view of the water separating Kerrera from the mainland before following any trail.",
-      "finish": "On the return, give yourself time to wait at the slipway before boarding, then account for the transfer back to Oban."
+      "finish": "On the return, give yourself time to wait at the slipway before boarding, then account for the transfer back to Oban.",
+      "onsite": "At the island slipway, face the sound and note the landing you will return to. Choose one direction before walking away. The northward plan is useful for views back towards Oban, while the southern plan takes longer as it goes past a series of bays towards Gylen. A bay makes a good turnaround if the path is wet or your crossing back is early.",
+      "pairing": "On a full south outing, walk to Gylen and return by the route you know. With a short ferry window, stay closer to the landing and use the rest of the day for Oban waterfront sights.",
+      "practicalQuestion": "Can I plan my day around the shortest marked route alone?",
+      "practicalAnswer": "Allow separately for reaching Gallanach, ferry waiting, uneven island paths and the return crossing. Decide your turn-back time from the ferry timetable."
     },
     "zh": {
       "name": "凯雷拉岛",
@@ -511,9 +587,14 @@
       "stay": "住奥本方便用餐与接驳，注意从镇中心到加拉纳赫需另走一段。",
       "type": "离岛与海岸步行",
       "highlight": "还未踏上岛内步道，就能从渡口看清隔开凯雷拉与大陆的水道。",
-      "finish": "回程提前到渡口候船。上大陆后，还要算上回奥本的接驳。"
+      "finish": "回程提前到渡口候船。上大陆后，还要算上回奥本的接驳。",
+      "onsite": "抵达岛上渡口时，先面对水道记住回程登船的位置，再选定步行方向。北走适合回望奥本，南走会经过几个湾再到吉伦古堡，时间更长。路面湿滑或返船较早时，可在其中一个湾折返。",
+      "pairing": "南线时间宽裕可走到吉伦，再沿熟悉的进路回船。窗口较短时留在渡口附近散步，把其余时间留给奥本海滨。",
+      "practicalQuestion": "只看步道长度就能排好岛上行程吗？",
+      "practicalAnswer": "还要分别算上到加拉纳赫的接驳、候船、岛上不平路面和返船。折返时间以船班倒推。"
     },
-    "managementSource": "https://www.calmac.co.uk/route-information/gallanach-kerrera/"
+    "managementSource": "https://www.calmac.co.uk/route-information/gallanach-kerrera/",
+    "companion": "gylen-castle"
   },
   {
     "slug": "lismore",
@@ -544,7 +625,11 @@
       "stay": "Base yourself in Oban for the Achnacroish route or around Port Appin for the short passenger crossing to Point.",
       "type": "Island heritage and walking",
       "highlight": "Two ferry landings make the direction of travel part of the island itinerary.",
-      "finish": "Return to your selected pier before the sailing time rather than crossing the island late for a different departure."
+      "finish": "Return to your selected pier before the sailing time rather than crossing the island late for a different departure.",
+      "onsite": "On arrival, put your landing on the map first and watch how the road follows the narrow ridge between the channels. Stop at safe points to see the low field walls and check which direction the shoreline lies. Historic stops are scattered: a short visit works best when you choose one side of the island instead of chasing both coasts.",
+      "pairing": "From Clachan, use Castle Coeffin as a west-shore focus. If arriving in the east and planning Tirefour, build a different route around your actual pier and keep one longer monument walk as the goal.",
+      "practicalQuestion": "What should I confirm before bringing a bicycle?",
+      "practicalAnswer": "Check the bike rules for your exact ferry, both landing points and the distance to the monument you want to see. Leave time for any stretches you need to push the bike."
     },
     "zh": {
       "name": "利斯莫尔岛",
@@ -569,9 +654,14 @@
       "stay": "走阿赫纳克罗伊什线可住奥本，走波因特短程客渡可住阿平港一带。",
       "type": "离岛文化遗迹与步行",
       "highlight": "岛上有两处渡口，入岛方向会直接影响当天路线。",
-      "finish": "按船班提前回到选定码头，临近末班时避免再横穿岛内去换另一条船线。"
+      "finish": "按船班提前回到选定码头，临近末班时避免再横穿岛内去换另一条船线。",
+      "onsite": "登岛先在地图上标记自己的码头，再看岛路怎样沿两条水道之间的细长山脊展开。在可安全停留的位置观察低矮田墙，也顺手判断海岸方向。遗址分布较散，时间短时先选一侧，比来回横穿岛屿更从容。",
+      "pairing": "从克拉汉出发，可把西岸科芬城堡作为重点。如果由东侧抵达并准备看蒂尔福尔石塔，就从实际码头另排路线，一天优先走完一段较长的遗址步道。",
+      "practicalQuestion": "准备带自行车上岛，先查什么？",
+      "practicalAnswer": "先核对所搭航线的单车规则、两端码头和目标遗址距离，并给需要推车的路段留时间。"
     },
-    "managementSource": "https://www.argyll-bute.gov.uk/roads-and-travel/ferries"
+    "managementSource": "https://www.argyll-bute.gov.uk/roads-and-travel/ferries",
+    "companion": "castle-coeffin"
   },
   {
     "slug": "castle-coeffin",
@@ -602,7 +692,11 @@
       "stay": "Stay near your chosen mainland ferry if making a day trip. For an island stay, check the distance from the accommodation to Clachan.",
       "type": "Medieval coastal ruin",
       "highlight": "The remains sit on a ridge between the open channel and a small inlet.",
-      "finish": "From Clachan, follow the island road back in the direction of your original ferry landing."
+      "finish": "From Clachan, follow the island road back in the direction of your original ferry landing.",
+      "onsite": "Stay on the approach high enough to read the small bay and the projecting ridge together. The ruin occupies the tip rather than the most sheltered part of the shoreline. From firm ground, pick out the remaining masonry against the irregular rock and look at how the ridge narrows towards the water. This angle shows more of the site than a scramble directly below the wall.",
+      "pairing": "Pair the castle with the village area around Clachan. With only part of a day, allow time back to the ferry rather than adding an east-shore monument on a tightly timed crossing.",
+      "practicalQuestion": "What should I look for if the water is high?",
+      "practicalAnswer": "Use the higher approach to see the ruined wall and follow the shape of the bay from above. The shore-level detour adds little when the ground is wet."
     },
     "zh": {
       "name": "科芬城堡",
@@ -627,9 +721,14 @@
       "stay": "当天往返可住在所选大陆码头附近。住岛上时，先查住处到克拉汉的距离。",
       "type": "中世纪海滨遗址",
       "highlight": "残墙立在岩脊上，一侧是外海水道，一侧是小海湾。",
-      "finish": "回到克拉汉后，循岛路走向来时使用的渡口。"
+      "finish": "回到克拉汉后，循岛路走向来时使用的渡口。",
+      "onsite": "在较高的进路上停步，把小湾与伸向海水的岩脊一同看清。遗址占据的是突出的一角，而非岸边最避风的位置。站在稳固地面辨认乱岩间的人工砌石，再看岩脊如何朝水边收窄。这个角度比钻到墙下更容易看懂选址。",
+      "pairing": "可把古堡与克拉汉一带安排在一起。若只有半天，优先留足回船时间，不把东岸遗址硬塞进紧凑的渡船行程。",
+      "practicalQuestion": "水位较高时还能看什么？",
+      "practicalAnswer": "从高一点的进路看残墙与湾形。地面潮湿时，沿水线绕一圈并不会增加多少有效视角。"
     },
-    "managementSource": "https://portal.historicenvironment.scot/apex/f?p=1505:300::::VIEWTYPE,VIEWREF:designation,SM2433"
+    "managementSource": "https://portal.historicenvironment.scot/apex/f?p=1505:300::::VIEWTYPE,VIEWREF:designation,SM2433",
+    "companion": "lismore"
   },
   {
     "slug": "tirefour-broch",
@@ -660,7 +759,11 @@
       "stay": "An island stay gives more walking time, while a mainland base near the Oban ferry suits a focused day trip.",
       "type": "Iron Age dry-stone monument",
       "highlight": "The thickness of the wall is visible at ground level without climbing the masonry.",
-      "finish": "Use the island road for the final leg back to your ferry or continue only if you have an agreed pickup."
+      "finish": "Use the island road for the final leg back to your ferry or continue only if you have an agreed pickup.",
+      "onsite": "As the circular stonework appears, stop outside it and trace the curve from a couple of positions at ground level. The breadth of the wall gives a sense of how substantial the broch was even where its upper courses are missing. Turn outward towards Loch Linnhe to see how much of the approach and surrounding land is visible from the hill.",
+      "pairing": "Make this the main monument of an east-island walk. Leave room for the return to Achnacroish or the other landing you booked instead of assuming both ferry routes can be interchanged.",
+      "practicalQuestion": "Is it better to photograph the wall up close or step back?",
+      "practicalAnswer": "Take one view from back along the approach for the circle and setting, then take a detail from ground level to show the stone courses. Keep off the wall itself."
     },
     "zh": {
       "name": "蒂尔福尔圆形石塔遗址",
@@ -685,9 +788,14 @@
       "stay": "住岛上可多留步行时间。若当天只走一个重点，可住奥本渡口附近。",
       "type": "铁器时代干砌石遗迹",
       "highlight": "在地面就能观察石墙厚度，无需攀爬墙体。",
-      "finish": "最后沿岛路回码头，若要继续走远，先确认接车安排。"
+      "finish": "最后沿岛路回码头，若要继续走远，先确认接车安排。",
+      "onsite": "圆形石墙出现后，先在外侧从两个地面角度沿弧线观察。即使失去上部，厚实墙体仍能让人想象原有石塔的体量。再转向林尼湖，看看从高处能看见多少进路与周围土地。",
+      "pairing": "可把它当作岛东步行的主要古迹。按预定的阿赫纳克罗伊什或其他码头留出返程时间，两条渡船线路需按各自班次衔接。",
+      "practicalQuestion": "拍石墙用近景还是退远一点？",
+      "practicalAnswer": "先在进路后方拍圆形外缘和地形，再从地面取一张石层细节。全程留在墙体之外。"
     },
-    "managementSource": "https://portal.historicenvironment.scot/apex/f?p=1505:300::::VIEWTYPE,VIEWREF:designation,SM246"
+    "managementSource": "https://portal.historicenvironment.scot/apex/f?p=1505:300::::VIEWTYPE,VIEWREF:designation,SM246",
+    "companion": "lismore"
   },
   {
     "slug": "clachan-bridge",
@@ -718,7 +826,11 @@
       "stay": "Stay on Seil for several slate-island stops or use Oban if the bridge is one part of a longer day drive.",
       "type": "Historic stone road bridge",
       "highlight": "A single high arch spans the narrow tidal sound between Seil and the mainland.",
-      "finish": "Once across the bridge, choose Ellenabeich for the village or use its separate passenger ferry for Easdale."
+      "finish": "Once across the bridge, choose Ellenabeich for the village or use its separate passenger ferry for Easdale.",
+      "onsite": "From a safe view beside the sound, compare the high central arch with the low near ends of the road. Look along the channel to see why the bridge feels tall despite the short crossing. The most useful photo shows the stone opening and both banks; the scene from the traffic lane mostly hides the shape below.",
+      "pairing": "Make this a short stop on the drive to Ellenabeich. If the road is busy or there is nowhere lawful to stop, continue to the village and leave the bridge for a later pass.",
+      "practicalQuestion": "Is the side view better than crossing twice?",
+      "practicalAnswer": "One legal parking stop and a public side viewpoint are enough for the arch. Avoid using a bridge approach as a turnaround."
     },
     "zh": {
       "name": "克拉汉桥",
@@ -743,9 +855,14 @@
       "stay": "安排多个石板群岛景点可住塞尔岛；只把桥作为自驾一站则可住奥本。",
       "type": "历史石拱公路桥",
       "highlight": "单道高拱横跨塞尔岛与大陆之间的狭窄潮汐水道。",
-      "finish": "过桥后可去埃伦纳贝赫村；想去伊斯代尔岛，再在村内换乘客渡。"
+      "finish": "过桥后可去埃伦纳贝赫村；想去伊斯代尔岛，再在村内换乘客渡。",
+      "onsite": "从水道旁安全位置看，高拱与两端较低的桥头形成鲜明对照。顺着水道望一眼，短短一次过桥为何会有这么高的拱，就更直观了。可把拱洞与两侧岸边放在同一张照片里，车道视角反而常看不见桥下形状。",
+      "pairing": "可把桥作为开车去埃伦纳贝赫的短停。车流多或找不到合规停车处时，先去村里，回程再选机位。",
+      "practicalQuestion": "拍桥时需要来回过桥找角度吗？",
+      "practicalAnswer": "从一处合法停车点步行到公共侧面观景位置，就足以看清桥拱。不要在桥头进路调头找角度。"
     },
-    "managementSource": "https://www.argyll-bute.gov.uk/news/2026/apr/clachan-bridge"
+    "managementSource": "https://www.argyll-bute.gov.uk/news/2026/apr/clachan-bridge",
+    "companion": "ellenabeich"
   },
   {
     "slug": "easdale",
@@ -776,7 +893,11 @@
       "stay": "Stay in or near Ellenabeich for easy access to the ferry, or in Oban if you are visiting the island for just half a day.",
       "type": "Slate-quarry island and harbour",
       "highlight": "The quarry pools, cottages and small harbour are all within walking distance of the ferry landing.",
-      "finish": "Wait at the public ferry point for the return to Ellenabeich, leaving the slipway clear."
+      "finish": "Wait at the public ferry point for the return to Ellenabeich, leaving the slipway clear.",
+      "onsite": "Walk from the landing towards the village before turning to the quarry pools. Look at the thin plates of slate underfoot and then the dark edges of the larger flooded cuts. The cottages and harbour give the pools their industrial context; the best way to see all three is a loop on established paths without descending to the water.",
+      "pairing": "Give the two sides of the crossing separate time: Ellenabeich for its cottage rows, Easdale for quarry pools and island paths. Check the last return before you start the loop.",
+      "practicalQuestion": "Which part still works with a short ferry window?",
+      "practicalAnswer": "Stay close to the harbour and village and choose one quarry view. Save the far side of the island for a visit with a bigger buffer."
     },
     "zh": {
       "name": "伊斯代尔岛",
@@ -801,9 +922,14 @@
       "stay": "住埃伦纳贝赫附近方便搭船；只安排半日上岛也可住奥本。",
       "type": "石板采石岛与小港",
       "highlight": "矿坑水池、成排小屋和小港都在渡口步行范围内。",
-      "finish": "回到公共客渡候船处等船返回埃伦纳贝赫，留出坡道通行空间。"
+      "finish": "回到公共客渡候船处等船返回埃伦纳贝赫，留出坡道通行空间。",
+      "onsite": "从渡口先走向村屋，再转去看矿坑水池。留意脚下成片的薄石板，再对照积水矿坑黑色的边缘。民居和港口补足了矿坑的产业背景，循现成步道绕一小圈即可串起三处，无需走下水边。",
+      "pairing": "给渡口两边各留一段时间：埃伦纳贝赫看成排村屋，伊斯代尔走矿坑和岛内小路。开始绕行前先确认末班回船。",
+      "practicalQuestion": "回船时间较早，先走哪一段？",
+      "practicalAnswer": "先看港边和村屋，再选一个矿坑观景点。岛屿另一侧留给回船余量更充足的行程。"
     },
-    "managementSource": "https://www.argyll-bute.gov.uk/roads-and-travel/ferries"
+    "managementSource": "https://www.argyll-bute.gov.uk/roads-and-travel/ferries",
+    "companion": "ellenabeich"
   },
   {
     "slug": "ellenabeich",
@@ -834,7 +960,11 @@
       "stay": "Use Ellenabeich as a base if visiting Easdale early, or stay around Oban for more evening dining options.",
       "type": "Slate village and ferry landing",
       "highlight": "The whole setting reads clearly from the last row of houses to the harbour landing.",
-      "finish": "At the harbour, either finish the village walk or check the board before joining the Easdale ferry queue."
+      "finish": "At the harbour, either finish the village walk or check the board before joining the Easdale ferry queue.",
+      "onsite": "Walk towards the landing from the village lanes and watch where rows of cottages give way to harbour infrastructure. The compact distance shows how quarry workers’ housing and transport once fitted together. Go back a little along the public lane for an overall view, then move closer for the low walls and the slate details by the shore.",
+      "pairing": "A short stop can focus on the village alone. With a matching return sailing, add Easdale Island as a distinct second stop and leave time to walk back through Ellenabeich to the car or bus.",
+      "practicalQuestion": "If I skip the ferry, is there a clear place to end the walk?",
+      "practicalAnswer": "Finish at a public spot overlooking the landing. It gives a view across the channel to Easdale without entering the ferry’s working area."
     },
     "zh": {
       "name": "埃伦纳贝赫村",
@@ -859,9 +989,14 @@
       "stay": "想早一点登伊斯代尔岛可住埃伦纳贝赫；想有更多晚餐选择可住奥本。",
       "type": "石板采石村与渡口",
       "highlight": "从最后一排房屋走到码头，便能看清村庄与船运的连接。",
-      "finish": "走到港口即可结束村内散步，也可看船班告示后加入伊斯代尔岛的候船队。"
+      "finish": "走到港口即可结束村内散步，也可看船班告示后加入伊斯代尔岛的候船队。",
+      "onsite": "从村巷走到渡口，观察成排小屋在哪里转入港口设施。民居与运输点隔得很近，能看出昔日采石村的生活和工作如何衔接。沿公共街巷退后一点拍全景，再到岸边看矮墙和石板细节。",
+      "pairing": "短停只逛村庄也完整。来回船班衔接合适时，再把伊斯代尔岛作为下一站，并给返航后走回车上或巴士站留时间。",
+      "practicalQuestion": "不搭船的话，村里走到哪里折返合适？",
+      "practicalAnswer": "走到能俯看渡口的公共位置就可折返。从那里能隔水看伊斯代尔岛，也不会挡住渡船作业。"
     },
-    "managementSource": "https://www.argyll-bute.gov.uk/planning-and-building/conservation-area-maps"
+    "managementSource": "https://www.argyll-bute.gov.uk/planning-and-building/conservation-area-maps",
+    "companion": "easdale"
   },
   {
     "slug": "luing",
@@ -892,7 +1027,11 @@
       "stay": "Stay on Luing for a slower village visit, or on Seil to combine Luing with Ellenabeich without returning to Oban between stops.",
       "type": "Island slate villages",
       "highlight": "Cullipool’s surviving cottages and shoreline show the slate trade at village scale.",
-      "finish": "Return to the Cuan ferry staging area in time for the vehicle or passenger lineup that applies to you."
+      "finish": "Return to the Cuan ferry staging area in time for the vehicle or passenger lineup that applies to you.",
+      "onsite": "Make Cullipool the first village stop and walk its public lanes before looking out from the shore. Compare the low cottages with the rough textures of the slate underfoot. The quay explains why the houses and workings face the water: shipping linked a small village directly with the wider slate trade.",
+      "pairing": "Clachan Bridge makes a quick mainland-to-Seil stop on the drive towards Cuan. Leave the longer island time for Luing and confirm your vehicle or passenger sailing in both directions.",
+      "practicalQuestion": "How should I plan around the ferry with a car?",
+      "practicalAnswer": "Check vehicle service and queue arrangements on the council ferry page. Build the return queue into your day instead of timing only the final village walk."
     },
     "zh": {
       "name": "卢因岛",
@@ -917,9 +1056,14 @@
       "stay": "想慢逛可住卢因岛；想串游卢因岛与埃伦纳贝赫，可住塞尔岛，省去中途回奥本。",
       "type": "石板群岛采石村",
       "highlight": "卡利普尔现存民居和海岸遗迹，展示了石板贸易对一个村庄的影响。",
-      "finish": "按车辆或步行乘客的候船方式，提前回到库安渡口。"
+      "finish": "按车辆或步行乘客的候船方式，提前回到库安渡口。",
+      "onsite": "先去卡利普尔，从公共村巷走到岸边。对照低矮的民居和脚下粗粝的石板。再看看码头的位置，就能理解房屋和采石作业区为何朝向水面：水运把小村直接接入了更大的石板贸易。",
+      "pairing": "去库安渡口的途中，可在大陆到塞尔岛之间的克拉汉桥短停。较长的游览时间留给卢因岛，往返车渡或客渡都先确认好。",
+      "practicalQuestion": "自驾怎样围绕轮渡规划时间？",
+      "practicalAnswer": "先查议会公布的载车班次和排队安排，预估回程时把车辆候船也算进去，而非只算村内步行。"
     },
-    "managementSource": "https://www.argyll-bute.gov.uk/roads-and-travel/ferries"
+    "managementSource": "https://www.argyll-bute.gov.uk/roads-and-travel/ferries",
+    "companion": "clachan-bridge"
   },
   {
     "slug": "castle-stalker",
@@ -950,7 +1094,11 @@
       "stay": "Stay in Appin or Port Appin to give yourself a flexible window for shore light or a booked crossing.",
       "type": "Tidal-island castle and mainland viewpoint",
       "highlight": "The tower stands alone just offshore, with the hills across the water as its backdrop.",
-      "finish": "From the mainland viewpoint, continue towards Port Appin only after returning to the public travel route."
+      "finish": "From the mainland viewpoint, continue towards Port Appin only after returning to the public travel route.",
+      "onsite": "Start with the mainland angle that keeps the tower clear of the foreground trees. Look at the line of the water around the low island rather than trying to get closer: the separation between tower and mainland is the point of the view. A longer lens brings out the compact walls, while a wider frame explains the setting among the channels.",
+      "pairing": "Combine the shore view with a forest walk at Sutherland’s Grove on the A828 corridor. If you booked the castle boat, put the tour first and fit the forest around it.",
+      "practicalQuestion": "What changes most between two mainland viewpoints?",
+      "practicalAnswer": "The background shifts from open water to headlands and hills. Keep the same distance from the shore and change angle from an established public place."
     },
     "zh": {
       "name": "斯托克城堡",
@@ -975,8 +1123,13 @@
       "stay": "住阿平或阿平港一带，等岸边光线和衔接预约船程都更灵活。",
       "type": "潮汐岛古堡与大陆观景点",
       "highlight": "塔楼独立于近岸小岛，海峡对面的远山构成背景。",
-      "finish": "结束大陆观景后，先回到公共通行路线，再继续往阿平港。"
-    }
+      "finish": "结束大陆观景后，先回到公共通行路线，再继续往阿平港。",
+      "onsite": "先在大陆找能避开前景树枝的角度。与其往水边靠，不如看水面如何围住低矮小岛：塔楼与大陆之间那段水域正是景观的一部分。长焦适合拍紧凑城墙，广角则更能交代周围水道。",
+      "pairing": "可把岸上观堡与同一段A828沿线的萨瑟兰林地串起来。预约了登岛船程时，先固定导览，再排林间行走。",
+      "practicalQuestion": "换一个大陆观景角度，变化最大的是哪里？",
+      "practicalAnswer": "背景会在水面、岬角和山脊之间变化。换机位时在现成公共位置移动，与潮滩保持距离。"
+    },
+    "companion": "sutherlands-grove"
   },
   {
     "slug": "falls-of-lora",
@@ -1007,7 +1160,11 @@
       "stay": "Connel is useful if you want to return around the best tide instead of fitting the rapids into a fixed drive from Oban.",
       "type": "Tidal rapids",
       "highlight": "The moving foam shows the current direction against the fixed outline of the bridge.",
-      "finish": "If the flow eases, finish with a bridge view from the same dry public position."
+      "finish": "If the flow eases, finish with a bridge view from the same dry public position.",
+      "onsite": "Watch one patch of foam as it moves through the narrows. If the wave appears to stand still while the foam travels, you can see the difference between the shape of the surface and the actual current. Use a second look at a different distance downstream to pick out the calmer and rougher portions of water.",
+      "pairing": "Use the bridge as the fixed landscape feature and the tide as the variable. Arrive early enough to get set up on shore and photograph the bridge while waiting for the flow to build or drop.",
+      "practicalQuestion": "Can the same spot look calm on another visit?",
+      "practicalAnswer": "Yes, the flow changes with the tidal cycle. Use the Falls of Lora’s local prediction for each visit and allow time to watch from the shore as it develops."
     },
     "zh": {
       "name": "洛拉潮汐急流",
@@ -1032,9 +1189,14 @@
       "stay": "想按潮汐自由返回观看，可住康奈尔，避免被从奥本往返的固定车程限制。",
       "type": "潮汐急流",
       "highlight": "漂动的白沫与固定的桥身形成对照，一眼可辨水流方向。",
-      "finish": "水流减弱后，可从原来的干燥公共位置抬头看桥，为这一站收尾。"
+      "finish": "水流减弱后，可从原来的干燥公共位置抬头看桥，为这一站收尾。",
+      "onsite": "盯住一团白沫看它穿过狭口。驻波像停在原处、白沫却向前移动时，水面形状和实际流向的区别就出来了。再从岸上观察不同距离的下游水面，辨认较平缓与较湍急的区域。",
+      "pairing": "把大桥当作固定的取景参照，潮汐决定水面变化。可早点到岸上找好安全位置，在等急流增强或减弱时先拍桥。",
+      "practicalQuestion": "同一位置另一天去可能很平静吗？",
+      "practicalAnswer": "会，流势随潮汐周期改变。每次出发前查洛拉急流本地预报，到岸边后留些时间看水势变化。"
     },
-    "managementSource": "https://www.fallsoflora.info/location-of-the-falls-of-lora/"
+    "managementSource": "https://www.fallsoflora.info/location-of-the-falls-of-lora/",
+    "companion": "connel-bridge"
   },
   {
     "slug": "connel-bridge",
@@ -1065,7 +1227,11 @@
       "stay": "Connel or North Connel works well for a walk or a tide-timed bridge view.",
       "type": "Railway-era steel cantilever bridge",
       "highlight": "From the bank, the steel arms and the tidal narrows fit into one view.",
-      "finish": "Return on the public pavement before driving towards Benderloch or back to Oban."
+      "finish": "Return on the public pavement before driving towards Benderloch or back to Oban.",
+      "onsite": "Look across the gap from the bank until the two cantilever arms can be distinguished from the middle section of the steelwork. The large framework makes more sense when you see it as two projecting sides supporting a section in between. Lower your camera to include the channel, then lift it again for a frame of the steel alone.",
+      "pairing": "If you have only a few minutes, the bridge shape is worth seeing at any daylight tide. If the visit is built around the Falls of Lora, set the time by the current forecast and look at the steelwork while you wait.",
+      "practicalQuestion": "Do I need to cross by car to see the bridge?",
+      "practicalAnswer": "An off-road position on the shore gives the full profile without driving across. If you use the bridge to continue north, save your next stop for a permitted parking area."
     },
     "zh": {
       "name": "康奈尔桥",
@@ -1090,9 +1256,14 @@
       "stay": "住康奈尔或北康奈尔，便于步行观桥，也方便按潮汐出门。",
       "type": "铁路时代钢制悬臂桥",
       "highlight": "站在岸边可以同时看见钢制悬臂与桥下的潮汐狭口。",
-      "finish": "观桥后沿公共人行道返回，再驾车去本德洛赫或回奥本。"
+      "finish": "观桥后沿公共人行道返回，再驾车去本德洛赫或回奥本。",
+      "onsite": "从岸边横看桥跨，辨认两侧伸出的悬臂与中间钢跨。把它看成两侧向外伸出、托住中段的结构，更容易理解钢架搭法。拍摄时可先压低机位收进水道，再抬高一点拍纯钢架轮廓。",
+      "pairing": "只有短短几分钟时，白天任何潮段都可看桥的结构。专程看洛拉急流时，按流况预报选时，等水势变化期间再观察钢架。",
+      "practicalQuestion": "观桥需要开车过桥吗？",
+      "practicalAnswer": "从岸边不占车道的位置能看全桥。若之后开车过桥往北，再到下一处允许停靠点停车。"
     },
-    "managementSource": "https://www.transport.gov.scot/"
+    "managementSource": "https://www.transport.gov.scot/",
+    "companion": "falls-of-lora"
   },
   {
     "slug": "bonawe-iron-furnace",
@@ -1123,7 +1294,11 @@
       "stay": "Taynuilt makes the furnace and Glen Nant easy to combine. Oban is convenient for wider dining and transfer options.",
       "type": "Industrial heritage site",
       "highlight": "The furnace and fuel stores tell the story of one production line from fuel to iron.",
-      "finish": "Rejoin the signed road towards Taynuilt if continuing to Glen Nant or the station."
+      "finish": "Rejoin the signed road towards Taynuilt if continuing to Glen Nant or the station.",
+      "onsite": "At the complex, look for the spaces that would have stored bulky charcoal before focusing on the furnace stack. Their scale explains how much storage an ironworks needed to keep production going. Trace in your mind how material moved from the shore side towards the work areas. The most revealing view usually includes more than one building.",
+      "pairing": "Add Glen Nant after the furnace if you want to see where wood and charcoal enter the wider story. Keep time for the site’s opening hours before setting out on the forest circuit.",
+      "practicalQuestion": "Is the site quicker to read with a child if we choose two buildings?",
+      "practicalAnswer": "Compare a charcoal store with the furnace itself. One held the bulky fuel and the other concentrated heat, a simple contrast you can see in the layouts."
     },
     "zh": {
       "name": "博纳韦历史炼铁炉",
@@ -1148,8 +1323,13 @@
       "stay": "住泰努尔特方便串起炼铁炉与格伦南特；想多些用餐与接驳选择可住奥本。",
       "type": "工业遗产",
       "highlight": "炼炉和燃料库把木炭入场到炼铁的工序串在同一处。",
-      "finish": "去格伦南特或火车站时，从标示道路返回泰努尔特。"
-    }
+      "finish": "去格伦南特或火车站时，从标示道路返回泰努尔特。",
+      "onsite": "到炼铁场先找曾经存放大量木炭的空间，再把目光转向炼炉。库房的规模说明生产要持续进行，背后需要多少储料空间。试着沿岸侧到作业区想象物料移动的线路，取景时把相邻建筑放在一起，比单拍炉墙更能看出关系。",
+      "pairing": "想继续追木材与木炭的来历，可从炼铁炉去格伦南特。先把需要配合开放时间的炼铁场游完，再走森林环线。",
+      "practicalQuestion": "带孩子参观时选两栋建筑看，怎样安排？",
+      "practicalAnswer": "选一处木炭库和炼炉本体对照。一个存放大量燃料，另一个集中高温作业，从空间尺度便能看出不同。"
+    },
+    "companion": "glen-nant"
   },
   {
     "slug": "ardchattan-priory",
@@ -1180,7 +1360,11 @@
       "stay": "Connel or North Connel is a convenient base for this quiet stretch of the north loch road.",
       "type": "Medieval priory ruin",
       "highlight": "The sheltered church outline and carved stones make a compact historical stop.",
-      "finish": "After returning to the loch road, follow it back to North Connel unless another stop is planned farther along the shore."
+      "finish": "After returning to the loch road, follow it back to North Connel unless another stop is planned farther along the shore.",
+      "onsite": "Begin by locating the outline of the church before looking for the individual carvings. That gives the stones a place in the building rather than leaving them as isolated fragments. Turn towards the loch when you finish: the sheltered north shore explains part of the priory’s character that is lost in a close-up photograph.",
+      "pairing": "Pair the priory with Dunstaffnage for two perspectives on the MacDougalls and Loch Etive. Treat the south and north shore stops separately on the map; the road connection goes via Connel.",
+      "practicalQuestion": "What can I see if I am only visiting the priory grounds?",
+      "practicalAnswer": "Focus on the church outline and surviving carved stone in the permitted area, then look back at the lochside setting. The neighbouring garden can be scheduled separately."
     },
     "zh": {
       "name": "阿德哈坦修道院遗址",
@@ -1205,8 +1389,13 @@
       "stay": "住康奈尔或北康奈尔，较方便走这一段安静的湖北岸道路。",
       "type": "中世纪修道院遗址",
       "highlight": "林木掩映下的教堂平面与石刻适合安排为一站短游。",
-      "finish": "回到湖岸道路后，可沿原路回北康奈尔；如已规划下一站，再继续沿湖北岸走。"
-    }
+      "finish": "回到湖岸道路后，可沿原路回北康奈尔；如已规划下一站，再继续沿湖北岸走。",
+      "onsite": "先看清教堂遗址的平面再找石刻，这样能把雕石放回建筑的空间关系里理解。看完转身望向湖面，较避风的湖北岸环境正是修道院特色的一部分，单拍一块石刻往往看不出来。",
+      "pairing": "修道院可与邓斯塔夫纳奇城堡搭配，看麦克杜格尔家族和埃蒂夫湖的两面。地图上把南北岸停靠分开排，陆路经康奈尔相连。",
+      "practicalQuestion": "只想走修道院遗址，现场有什么可看？",
+      "practicalAnswer": "在开放区观察教堂轮廓和留存雕石，再回望湖岸位置。旁边的花园可另排时间。"
+    },
+    "companion": "dunstaffnage-castle"
   },
   {
     "slug": "st-conans-kirk",
@@ -1237,7 +1426,11 @@
       "stay": "Lochawe is useful for a kirk-and-castle itinerary; stay in Oban for more train and bus options.",
       "type": "Lochside church",
       "highlight": "Different church styles meet in the same cloister and lochside terrace setting.",
-      "finish": "Return towards Lochawe village on the pedestrian route if connecting to the train or bus."
+      "finish": "Return towards Lochawe village on the pedestrian route if connecting to the train or bus.",
+      "onsite": "Begin by looking at the church as a whole rather than deciding its style from one window. Inside, move from the broad central space to the smaller cloister and notice the changes in scale and light. Finish at the loch-facing terrace if open; the scene explains why the building is as much about its lakeside setting as its stone details.",
+      "pairing": "See the kirk during its admission hours, then choose the separate Kilchurn approach or a shore viewpoint according to current access and daylight. Keep both entrances pinned before driving.",
+      "practicalQuestion": "Is the terrace essential for a short visit?",
+      "practicalAnswer": "The church interior and cloister give the architectural contrast first. Add the terrace when it is open and the stone steps suit your group."
     },
     "zh": {
       "name": "圣科南教堂",
@@ -1262,9 +1455,14 @@
       "stay": "住奥湖村方便串游教堂与城堡；住奥本则有更多火车和巴士接驳选择。",
       "type": "湖畔教堂",
       "highlight": "不同时期的教堂建筑语言汇聚在回廊与湖边露台。",
-      "finish": "接驳火车或巴士时，可沿人行路线返回奥湖村。"
+      "finish": "接驳火车或巴士时，可沿人行路线返回奥湖村。",
+      "onsite": "先看教堂整体，别急着从一扇窗判断建筑风格。入内后从宽阔的堂内走向较紧凑的回廊，注意尺度和光线怎样变化。露台开放时最后去看湖，便能理解这座教堂的吸引力既来自石砌细节，也来自它与奥湖的关系。",
+      "pairing": "先在开放时段走教堂，再依日照和通行安排，选基尔亨古堡进路或对岸观景点。自驾前可把两个入口分别标在地图上。",
+      "practicalQuestion": "时间短，一定要走到露台吗？",
+      "practicalAnswer": "教堂室内和回廊已能看出建筑空间的反差。露台开放、同行者适合走石阶时再加上即可。"
     },
-    "managementSource": "https://stconanskirk.org.uk/support-us/"
+    "managementSource": "https://stconanskirk.org.uk/support-us/",
+    "companion": "kilchurn-castle"
   },
   {
     "slug": "kilchurn-castle",
@@ -1295,7 +1493,11 @@
       "stay": "Use Lochawe or Dalmally as your base if you want time to try more than one permitted lakeside viewpoint.",
       "type": "Lochside castle ruin",
       "highlight": "Low walls, a tall tower and the mountain skyline form three distinct layers across the water.",
-      "finish": "Allow extra driving time if swapping between the ruin’s approach and the view across the water."
+      "finish": "Allow extra driving time if swapping between the ruin’s approach and the view across the water.",
+      "onsite": "From the far side of the loch, read the ruins as a larger rectangle of low buildings set beside a taller tower. The long outline is easier to recognise from across the water than at close range. On an open approach, notice how little height there is between the path and loch: the flat ground is part of the castle’s setting and also explains why access is sensitive to water levels.",
+      "pairing": "A morning kirk visit and an afternoon shore view of Kilchurn make a manageable Loch Awe outing. If the approach is closed, change the viewing point and keep the castle in the itinerary.",
+      "practicalQuestion": "Which view is better for a photograph of the whole site?",
+      "practicalAnswer": "Choose a permitted shore view across the loch to include the water and hills. A closer approach is better for inspecting the masonry, when it is open."
     },
     "zh": {
       "name": "基尔亨城堡",
@@ -1320,8 +1522,13 @@
       "stay": "想从多个开放角度拍奥湖和城堡，可住奥湖村或达尔马利。",
       "type": "湖畔古堡遗址",
       "highlight": "隔湖望去，低墙、高塔和山脊构成三重层次。",
-      "finish": "想把靠近遗址与对岸观景都看一遍，需另为两处之间的车程留时间。"
-    }
+      "finish": "想把靠近遗址与对岸观景都看一遍，需另为两处之间的车程留时间。",
+      "onsite": "从湖对岸看，较低建筑连成一片宽阔轮廓，一端竖起更高的塔楼。隔水远看比贴着墙更容易认出整体。进路开放时，注意步道与湖面的高差很小：低地是古堡选址的一部分，也解释了为什么水位会影响通行。",
+      "pairing": "上午看圣科南教堂，下午在湖岸看基尔亨城堡，是比较从容的奥湖行程。进路关闭时，可换去对岸观景，古堡仍能保留在当天路线里。",
+      "practicalQuestion": "想拍完整古堡，哪一侧更好？",
+      "practicalAnswer": "想拍全貌选湖对岸开放的观景位置，把湖面和群山一起拍进来。入口开放时走近更适合看砌石细节。"
+    },
+    "companion": "st-conans-kirk"
   },
   {
     "slug": "cruachan-power-station",
@@ -1352,7 +1559,11 @@
       "stay": "Stay around Lochawe or Taynuilt for several loch stops. Choose Oban for evening dining if your road trip starts there.",
       "type": "Pumped-storage power station",
       "highlight": "The height between the loch and mountain reservoir explains the power station’s design.",
-      "finish": "Continue to Lochawe for a separate lochside visit rather than making any unsignposted stop along the fast road."
+      "finish": "Continue to Lochawe for a separate lochside visit rather than making any unsignposted stop along the fast road.",
+      "onsite": "Start with the geography: the loch lies below a much higher reservoir. During generation, water moves down through the system; when power is available for pumping, it can be sent back uphill. Seen from a permitted lochside stop, the low water level and high ridge turn that process from an abstract diagram into a landscape you can read.",
+      "pairing": "During the underground tour suspension, use Cruachan as a short engineering-and-landscape stop and anchor the visit around another open lochside attraction such as St Conan’s Kirk.",
+      "practicalQuestion": "Does seeing the lochside site include access to the upper reservoir?",
+      "practicalAnswer": "Treat the upper reservoir as a separate walking objective with its own route and conditions. The roadside visitor-centre stop provides a different experience at loch level."
     },
     "zh": {
       "name": "克鲁亨抽水蓄能电站游客中心",
@@ -1377,8 +1588,13 @@
       "stay": "打算多停几处湖岸景点，可住奥湖村或泰努尔特。若行程从奥本出发，住镇上也方便晚餐。",
       "type": "抽水蓄能电站",
       "highlight": "湖面和山顶水库之间的高差，是读懂电站设计的切入点。",
-      "finish": "想继续看湖景可到奥湖村另作一站，不在车速快且无停靠标示的路段停留。"
-    }
+      "finish": "想继续看湖景可到奥湖村另作一站，不在车速快且无停靠标示的路段停留。",
+      "onsite": "先看地形：湖面上方还有一座高得多的水库。发电时水流下行，需要储能时再利用电力把水抽回高处。从允许停留的湖边同时看低水面与高山脊，抽水蓄能就从一张抽象图变成眼前看得懂的地景。",
+      "pairing": "地下导览暂停期间，可把克鲁亨作为认识工程与地形的短停，并把主要游览时间放在圣科南教堂等开放的湖畔景点。",
+      "practicalQuestion": "看湖岸电站也包含上山看水库吗？",
+      "practicalAnswer": "山上水库属于独立步行目的地，需单独安排路线和路况。公路旁的游客中心在湖岸，体验和上山不同。"
+    },
+    "companion": "st-conans-kirk"
   },
   {
     "slug": "kilmartin-museum",
@@ -1409,7 +1625,11 @@
       "stay": "Stay in Kilmartin for an early start on the monuments, or in nearby Lochgilphead for more town services.",
       "type": "Archaeology museum",
       "highlight": "Make this your first stop if you want to connect small objects with the much larger landscape outdoors.",
-      "finish": "Before leaving, choose one or two outdoor sites within your daylight window and note their separate approaches."
+      "finish": "Before leaving, choose one or two outdoor sites within your daylight window and note their separate approaches.",
+      "onsite": "Read the collection with one outdoor location in mind. For each object you stop at, look at what it was made from, what marks show its use and where it was found. Once you have a sense of the valley map, choose a nearby cairn to see outside. This gives the displays a connection to real ground rather than leaving them as a list of dates.",
+      "pairing": "Go to the linear cemetery on the same day if there is enough daylight. On a winter afternoon, prioritise the museum entry slot and select one outdoor stop instead of trying to see every monument.",
+      "practicalQuestion": "What should I write down before leaving the museum?",
+      "practicalAnswer": "Note the exact monument name and its approach, especially for stops that share the Kilmartin Glen name. That makes the right walking or driving turn much easier to identify."
     },
     "zh": {
       "name": "基尔马丁博物馆",
@@ -1434,8 +1654,13 @@
       "stay": "想早点逛遗址可住基尔马丁；需要更多城镇服务可住附近的洛赫吉尔普黑德。",
       "type": "考古博物馆",
       "highlight": "想理解小件展品与户外大尺度遗迹的联系，适合先来这一站。",
-      "finish": "离馆前按当天剩余日照选一两处露天遗迹，并记下各自的入口。"
-    }
+      "finish": "离馆前按当天剩余日照选一两处露天遗迹，并记下各自的入口。",
+      "onsite": "看展时可先选一个待会儿想去的户外地点。每停在一件展品前，看看它用什么材料、有哪些使用痕迹、在哪里出土。读懂馆里的谷地地图后，再选一座墓冢走到现场。这样能把展览与实地联系起来，不会只记住一串年代。",
+      "pairing": "日照充足时，当天可接着去成列墓冢。冬日下午先保证博物馆入场时间，再选一处露天遗迹，没必要把所有地点都排满。",
+      "practicalQuestion": "离馆前值得顺手记下什么？",
+      "practicalAnswer": "记下遗址的准确名字和进路，尤其是几个同时叫基尔马丁谷附近的地点。之后步行或驾车时才容易找准分岔。"
+    },
+    "companion": "kilmartin-glen"
   },
   {
     "slug": "kilmartin-glen",
@@ -1466,7 +1691,11 @@
       "stay": "Kilmartin suits a walking-focused stay; Lochgilphead works for linking the valley and nearby coast by car.",
       "type": "Prehistoric monument landscape",
       "highlight": "Seeing the cairns in sequence gives a better sense of the valley than seeing a single mound alone.",
-      "finish": "Return to the village before driving to more distant sites such as Dunadd."
+      "finish": "Return to the village before driving to more distant sites such as Dunadd.",
+      "onsite": "Start with the valley itself: look along the line that links several burial cairns before looking closely at one mound. Historic Scotland describes five monuments spread along about two kilometres, with Nether Largie Mid Cairn around the middle. Keep rock art, standing stones and more remote sites as separate branches of the day rather than assuming the same path connects everything.",
+      "pairing": "Use the museum to get oriented if you are new to the glen. Then choose a portion of the cairn line that fits the available daylight and save the outlying stops for their own signed approaches.",
+      "practicalQuestion": "Is Nether Largie Mid Cairn a good single stop?",
+      "practicalAnswer": "It is a good point for understanding the linear cemetery because of its middle position. Allow another stop if you want to see a different kind of prehistoric monument rather than another cairn."
     },
     "zh": {
       "name": "基尔马丁谷史前遗址群",
@@ -1491,9 +1720,14 @@
       "stay": "以步行为主可住基尔马丁；想自驾串起谷地和邻近海岸，可住洛赫吉尔普黑德。",
       "type": "史前遗迹景观",
       "highlight": "沿路线依次看几座墓冢，比只看一座更容易理解谷地格局。",
-      "finish": "先步行回村，再另行驾车前往杜纳德等较远景点。"
+      "finish": "先步行回村，再另行驾车前往杜纳德等较远景点。",
+      "onsite": "先看整条谷线，找到几座墓冢相互对齐的方向，再走近观察一座。苏格兰历史环境局介绍，这条约两公里的线上有五处墓冢，尼瑟拉吉中墓冢大致在中间。岩刻、立石和较远遗址另排支线，并非都在同一条小路上。",
+      "pairing": "第一次来可先在博物馆辨认地形和遗址名称。再按当日剩余日照挑墓冢群的一段，较远景点留到下一段行程走各自的标示入口。",
+      "practicalQuestion": "只看一处，尼瑟拉吉中墓冢合适吗？",
+      "practicalAnswer": "合适，它位于队列中段，可帮助理解成列墓冢。若想接着看不同类型的史前遗迹，可另排一处立石或岩刻，而非再看同类墓冢。"
     },
-    "managementSource": "https://www.historicenvironment.scot/visit/all/kilmartin-glen-nether-largie-mid-cairn/plan-your-visit/"
+    "managementSource": "https://www.historicenvironment.scot/visit/all/kilmartin-glen-nether-largie-mid-cairn/plan-your-visit/",
+    "companion": "kilmartin-museum"
   },
   {
     "slug": "dunadd",
@@ -1524,7 +1758,11 @@
       "stay": "Stay in Kilmartin or Lochgilphead to visit in daylight and add nearby prehistoric stops without a late return to Oban.",
       "type": "Hill fort and rock carvings",
       "highlight": "The carved footprint and the broad view over the moss are both near the crest.",
-      "finish": "Retrace the rocky path to the same foot-of-hill approach. Allow more time downhill if the rock is damp."
+      "finish": "Retrace the rocky path to the same foot-of-hill approach. Allow more time downhill if the rock is damp.",
+      "onsite": "On the way up, notice the gaps where the rock channels people onto a narrow approach. Pause on a secure part of the path to look back over the broad wetland and see why the hill was a useful place to watch movement. Near the upper area, read the carving in the context of the rock surface around it rather than treating the footprint as the only thing to see.",
+      "pairing": "Use Dunadd as the climb in a Kilmartin Glen day rather than adding another summit. On a wet day, choose a lower viewpoint at the fort or devote longer to the valley’s accessible monuments.",
+      "practicalQuestion": "What is worth seeing below the upper rocks?",
+      "practicalAnswer": "Look back across Moine Mhòr from a firm point on the lower route. The relationship between the outcrop and surrounding flat land is already visible there."
     },
     "zh": {
       "name": "杜纳德山堡",
@@ -1549,8 +1787,13 @@
       "stay": "住基尔马丁或洛赫吉尔普黑德，可白天走山堡，再串附近史前遗址，免去晚间返回奥本的车程。",
       "type": "山堡与岩刻",
       "highlight": "足印石刻和俯瞰湿地的开阔视角都集中在高处。",
-      "finish": "沿岩路回到原来的山脚入口。岩石潮湿时，给下坡多留时间。"
-    }
+      "finish": "沿岩路回到原来的山脚入口。岩石潮湿时，给下坡多留时间。",
+      "onsite": "上坡时留意岩石怎样把步行者引进变窄的进路。站在脚下稳固的位置回望广阔湿地，便能理解为什么这里适合观察人和物的移动。到高处后把足印放在周围岩面里一起看，别忽略石刻所在的位置和周围地形。",
+      "pairing": "把杜纳德作为基尔马丁谷当天的主要爬坡项目，无需再叠加其他登高。下雨时可只到山堡下段观景处，或多留时间游览谷地中可通行的遗迹。",
+      "practicalQuestion": "同行者不上最后石坡，下方有什么可看？",
+      "practicalAnswer": "从下段路线脚下稳固的位置回望莫因莫尔湿地。岩丘与周围平地的关系，在那里就看得出来。"
+    },
+    "companion": "kilmartin-glen"
   },
   {
     "slug": "carnasserie-castle",
@@ -1581,7 +1824,11 @@
       "stay": "Stay near Kilmartin to pair this uphill stop with the museum and valley monuments.",
       "type": "Historic fortified residence",
       "highlight": "A tall tower and lower domestic range still show the shape of one late sixteenth-century home.",
-      "finish": "After descending, use the A816 towards Kilmartin for the museum and linear cemetery."
+      "finish": "After descending, use the A816 towards Kilmartin for the museum and linear cemetery.",
+      "onsite": "Pause as the castle first clears the slope and compare the taller tower with the broad range attached to it. The low side shows this was a residence as well as a defensible structure. Once closer, look for surviving stone joins and details at the permitted perimeter, then take the wider uphill view again for context.",
+      "pairing": "Use Carnasserie as an outdoor stop north of the village. It combines with the museum because the two places tell different periods of Kilmartin’s story; allow for the uphill approach between parking and castle.",
+      "practicalQuestion": "If the interior is restricted, is the walk still worthwhile?",
+      "practicalAnswer": "The approach gives the outline of the tower and attached residence in one view. Keep to the permitted exterior and use that angle as the main stop."
     },
     "zh": {
       "name": "卡纳萨里城堡",
@@ -1606,8 +1853,13 @@
       "stay": "住基尔马丁一带，方便把上坡看城堡与博物馆、谷地遗址排在一起。",
       "type": "历史设防宅堡",
       "highlight": "高塔与较低的住宅翼仍能勾勒出十六世纪末宅堡的格局。",
-      "finish": "下坡回停车处后，可沿A816前往基尔马丁博物馆和成列墓冢。"
-    }
+      "finish": "下坡回停车处后，可沿A816前往基尔马丁博物馆和成列墓冢。",
+      "onsite": "古堡从坡上显出来时先停一下，把高塔与相连的宽阔住宅翼作对照。较低建筑说明这里同时承担居住用途。走近后在允许范围内看砌石连接和残存细节，离开时再回到坡路远看整体。",
+      "pairing": "卡纳萨里可作为村北的户外一站。它和博物馆讲的是基尔马丁不同阶段的历史，组合起来更立体，古堡停车区到遗址仍要另留上坡时间。",
+      "practicalQuestion": "古堡内部限制通行时，还值得上坡吗？",
+      "practicalAnswer": "值得。上坡进路能一次看清塔楼与住宅翼的组合。走到允许通行的外围，把这个角度作为主要观察点即可。"
+    },
+    "companion": "kilmartin-museum"
   },
   {
     "slug": "arduaine-garden",
@@ -1638,7 +1890,11 @@
       "stay": "Stay near Arduaine if the coast is your main stop, or use Oban if adding the garden to a longer A816 drive.",
       "type": "Coastal garden",
       "highlight": "The transition from dense sheltered planting to open sea views is the heart of the visit.",
-      "finish": "Check the exit signs from the coastal viewpoint and return through the garden before the last admission period ends."
+      "finish": "Check the exit signs from the coastal viewpoint and return through the garden before the last admission period ends.",
+      "onsite": "Start inside the sheltered planting, where the canopy and taller shrubs take the edge off the coastal wind. As the paths open toward the headland, compare the foliage and light with what you saw inside the garden. The sea view works best as a final contrast rather than a rush straight to the far end.",
+      "pairing": "Give Arduaine a daylight window of its own on an A816 drive. If adding Kilmartin Museum, put its last admission in the timetable before deciding how long to spend on the garden loop.",
+      "practicalQuestion": "Should I choose foliage details or sea panoramas in poor light?",
+      "practicalAnswer": "Try textured leaves and sheltered paths first. Use the coastal viewpoint when the horizon is clear enough to see across the Sound of Jura."
     },
     "zh": {
       "name": "阿杜安花园",
@@ -1663,8 +1919,13 @@
       "stay": "以海岸花园为主要行程可住阿杜安附近；若只是A816沿线自驾一站，奥本住宿也方便。",
       "type": "海岸花园",
       "highlight": "从密实避风的植栽区步入开阔海景，是这里最值得体验的转换。",
-      "finish": "在海岸观景点看清返回路标，按园内路线及时回到出入口。"
-    }
+      "finish": "在海岸观景点看清返回路标，按园内路线及时回到出入口。",
+      "onsite": "先从有遮蔽的植栽区走起，较高的树木和灌木挡住部分海风。步道转出岬角时，把两边的叶色、光线和受风情况作对照。海景适合作为最后的开阔收尾，不必进门就赶最远的观景点。",
+      "pairing": "走A816自驾时给阿杜安花园留出单独的白天时段。若再去基尔马丁博物馆，先把最晚入馆时间记下来，再决定花园环线走多长。",
+      "practicalQuestion": "光线偏暗时拍植栽细节还是海景？",
+      "practicalAnswer": "先拍有纹理的叶片和避风步道。地平线清晰、能望过朱拉海峡时，再到海边拍广景。"
+    },
+    "companion": "kilmartin-museum"
   },
   {
     "slug": "crarae-garden",
@@ -1695,7 +1956,11 @@
       "stay": "Use Minard or Inveraray as a Loch Fyne base if you want time for the garden and the shoreline.",
       "type": "Woodland garden and gorge",
       "highlight": "The stream and footbridges make the planting feel like a sequence of small woodland rooms.",
-      "finish": "Return by the garden’s marked route to the same A83 entrance, keeping an open bridge crossing in your plan."
+      "finish": "Return by the garden’s marked route to the same A83 entrance, keeping an open bridge crossing in your plan.",
+      "onsite": "Follow the burn into the garden before choosing which crossing to use. From a marked bridge, watch how the gorge shoulders change the angle and light of the planting on each bank. On the return, take a wider viewpoint from higher ground if the open path suits your group. This shows how the garden is arranged vertically as well as along the stream.",
+      "pairing": "Crarae and Arduaine are two separate gardens on different approaches. Choose Crarae for a shaded gorge and Arduaine for a coastal hillside. If seeing both, arrange the individual opening windows before driving between them.",
+      "practicalQuestion": "Can I enjoy the garden without taking the longer circuit?",
+      "practicalAnswer": "Yes. Use the first open streamside section and stop at a signed crossing that suits your group. The bridge and planting already show the gorge character."
     },
     "zh": {
       "name": "克拉雷花园",
@@ -1720,8 +1985,13 @@
       "stay": "想兼顾花园与法恩湖畔，可住米纳德或因弗雷里一带。",
       "type": "林地花园与溪谷",
       "highlight": "溪流和小桥把植栽区分成层层相接的林地小景。",
-      "finish": "沿园内标示回到A83同一入口，环线中记得选择开放的小桥过溪。"
-    }
+      "finish": "沿园内标示回到A83同一入口，环线中记得选择开放的小桥过溪。",
+      "onsite": "先循溪流入园，再看从哪座桥过溪。在有标示的小桥上，留意峡谷两侧怎样改变两岸植物的朝向与受光。回程若有适合同行者的开放高路，可从高一点的位置看全景，理解花园不仅沿溪展开，也分布在不同高度。",
+      "pairing": "克拉雷与阿杜安是两座入口分开的花园。想走阴凉溪谷选克拉雷，想看海岸山坡选阿杜安；两座都去时先对好各自开放时段，再排自驾路程。",
+      "practicalQuestion": "不走长环线也能看到花园特色吗？",
+      "practicalAnswer": "可以。先走开放的近段溪边路，到同行者适合走的标示过溪点停留。溪桥与植栽已能体现峡谷花园的特色。"
+    },
+    "companion": "arduaine-garden"
   },
   {
     "slug": "glasdrum-wood",
@@ -1752,7 +2022,11 @@
       "stay": "Stay around Barcaldine or Appin to give the quieter north-shore road its own morning or afternoon.",
       "type": "National nature reserve",
       "highlight": "The Atlantic woodland is at its most distinctive in the moss and lichen on bark and rock.",
-      "finish": "Follow the reserve signs back to the road; if adding Sutherland’s Grove, drive to its distinct A828 entrance."
+      "finish": "Follow the reserve signs back to the road; if adding Sutherland’s Grove, drive to its distinct A828 entrance.",
+      "onsite": "Walk slowly enough to see what grows on the shaded sides of trunks and rocks. Where the canopy breaks, compare the vegetation under stronger light and look for the view across Loch Creran. Staying on the short established trail gives time for texture and changes in habitat, which are easy to miss when hurrying straight to a viewpoint.",
+      "pairing": "Pair the reserve with Sutherland’s Grove if you want two woodland experiences in one day. Allow a road transfer between the A828 forest entrance and the reserve’s separate north-shore approach.",
+      "practicalQuestion": "Can I still see the reserve’s character if the loch is hidden by cloud?",
+      "practicalAnswer": "Yes. Oak bark, moss, lichen and the shifts in moisture are close-range sights. Stay on the trail and take your time with details."
     },
     "zh": {
       "name": "格拉斯德拉姆林地国家自然保护区",
@@ -1777,8 +2051,13 @@
       "stay": "住巴卡尔丁或阿平，可为这段较安静的湖北岸留出一个上午或下午。",
       "type": "国家自然保护区",
       "highlight": "橡树林最鲜明的特色，藏在树皮与岩面上的苔藓和地衣里。",
-      "finish": "循保护区指示回到道路。如要接着走萨瑟兰林地，另驾车前往其A828入口。"
-    }
+      "finish": "循保护区指示回到道路。如要接着走萨瑟兰林地，另驾车前往其A828入口。",
+      "onsite": "沿步道放慢脚步，看看树干和岩石背阴的一面长了什么。走到林冠打开处，再对照光线较强处的植被，从树隙找克雷兰湖。沿现有短线慢走，可以细看纹理和生境变化，不必一路赶往观景点。",
+      "pairing": "想一天看两种林地体验，可接着去萨瑟兰林地。A828旁的林区入口和保护区湖北岸入口分开，需另留一段公路接驳。",
+      "practicalQuestion": "云太低看不到湖，还能看出保护区特色吗？",
+      "practicalAnswer": "能。橡树皮、苔藓、地衣和林中湿度变化都是近距离看点，沿步道慢看即可。"
+    },
+    "companion": "sutherlands-grove"
   },
   {
     "slug": "glen-nant",
@@ -1809,7 +2088,11 @@
       "stay": "Base yourself in Taynuilt to combine the wood’s charcoal story with a visit to Bonawe Furnace.",
       "type": "Woodland reserve and marked trails",
       "highlight": "Interpretation panels connect the oakwood to the charcoal trade behind local ironmaking.",
-      "finish": "Return to the B845 trailhead and use Taynuilt as the transfer point for Bonawe Furnace or onward travel."
+      "finish": "Return to the B845 trailhead and use Taynuilt as the transfer point for Bonawe Furnace or onward travel.",
+      "onsite": "On the signed route, look at the mix of older oak and younger woodland before stopping at a charcoal interpretation point. Try to match the account of gathering and processing wood with the terrain around the path. From there it is easier to picture the fuel continuing downhill towards the kind of storage spaces seen at Bonawe.",
+      "pairing": "Put Bonawe first if it has a fixed closing time, then continue from Taynuilt to the Glen Nant trailhead. At the forest route board, choose the circuit your group can finish in daylight.",
+      "practicalQuestion": "What detail brings the charcoal story to life on a short walk?",
+      "practicalAnswer": "Stop at a signed charcoal interpretation point and compare its account with the woodland slope and track you are standing on."
     },
     "zh": {
       "name": "格伦南特国家自然保护区",
@@ -1834,8 +2117,13 @@
       "stay": "住泰努尔特，方便把林地木炭历史与博纳韦炼铁炉放在同一天。",
       "type": "林地保护区与标示步道",
       "highlight": "路旁解说把橡树林与过去炼铁所依赖的木炭贸易联系起来。",
-      "finish": "回到B845入口，再经泰努尔特接去博纳韦炼铁炉或下一站。"
-    }
+      "finish": "回到B845入口，再经泰努尔特接去博纳韦炼铁炉或下一站。",
+      "onsite": "沿路标先观察老橡树与较年轻林木并存的格局，再在烧炭解说点停一停。对照周围坡地想象过去收集、加工木材的路线，就更容易理解燃料如何从林坡运往像博纳韦那样的储料建筑。",
+      "pairing": "若炼铁炉有固定闭场时间，先看博纳韦，再从泰努尔特去格伦南特入口。到林区路线牌后，选同行者能在白天走完的环线。",
+      "practicalQuestion": "短走一段，哪个细节最能说明这里的木炭历史？",
+      "practicalAnswer": "在有标示的烧炭解说点停留，把说明里的作业过程与脚下林坡、通行小路对照着看。"
+    },
+    "companion": "bonawe-iron-furnace"
   },
   {
     "slug": "duart-castle",
@@ -1866,7 +2154,11 @@
       "stay": "Stay in Craignure if you want to visit between Mull stops; use Oban if Duart is your only island visit and your ferry fits.",
       "type": "Clan castle and headland",
       "highlight": "The castle above the Sound of Mull is visible both from the ferry approach and the grounds.",
-      "finish": "Leave the grounds in time for the separate road leg to Craignure and ferry check-in."
+      "finish": "Leave the grounds in time for the separate road leg to Craignure and ferry check-in.",
+      "onsite": "On arrival, take an outside view that shows the walls directly above the rocky point. Then turn towards the channels and imagine approaching by boat, when the castle itself is seen before individual architectural details. If you go inside, use the seaward openings to compare the narrower sightlines from the building with the open view from the grounds.",
+      "pairing": "Plan Duart around the Craignure arrival and its road transfer. Keep Iona as a separate day or use an overnight on Mull; it needs an additional cross-island journey and passenger crossing.",
+      "practicalQuestion": "Should I make the grounds or the rooms the priority?",
+      "practicalAnswer": "If you have a ticket slot, use it first. Otherwise start with the headland and sea view, then fit the interior around opening time and your onward transport."
     },
     "zh": {
       "name": "杜阿特城堡",
@@ -1891,8 +2183,13 @@
       "stay": "打算串游马尔岛可住克雷格纽尔；只看古堡且船班衔接顺利也可住奥本。",
       "type": "家族古堡与岬角",
       "highlight": "从渡船进港路线和城堡园地，都能欣赏塔楼与马尔海峡的关系。",
-      "finish": "离开园地时要给去克雷格纽尔的陆路接驳和登船手续留时间。"
-    }
+      "finish": "离开园地时要给去克雷格纽尔的陆路接驳和登船手续留时间。",
+      "onsite": "到场先从外侧拍一张石墙直落岩角的全景。再转向水道，想象乘船靠近时先看到完整古堡、之后才辨认结构细部。开放入内时，可从面海开口往外看，把较窄的窗景和园地上的开阔视野作对照。",
+      "pairing": "杜阿特要配合克雷格纽尔船班与后续陆路。爱奥那岛宜另排一天，或在马尔岛过夜衔接，它还需要横穿马尔岛及一段客渡。",
+      "practicalQuestion": "时间紧时应先看园地还是城堡房间？",
+      "practicalAnswer": "持有定时门票就先按场次入内。否则先看岬角海景，再按开放时段和回程接驳决定是否参观室内。"
+    },
+    "companion": "iona-abbey"
   },
   {
     "slug": "iona-abbey",
@@ -1923,7 +2220,11 @@
       "stay": "Stay on Iona or at Fionnphort for an unhurried visit. A day trip from Oban takes more coordination between ferry and land legs.",
       "type": "Abbey, cloister and nunnery",
       "highlight": "The village approach links a ruined nunnery with the standing abbey complex and carved crosses.",
-      "finish": "Start back to the pier before your last workable passenger boat, allowing time for the Mull land transfer afterward."
+      "finish": "Start back to the pier before your last workable passenger boat, allowing time for the Mull land transfer afterward.",
+      "onsite": "Start at the nunnery’s open remains and follow the village approach to the abbey. Look at the carved crosses outside before entering the more enclosed spaces of the church and cloister. This sequence makes it easier to distinguish a working religious landscape from a visit to a single church building. Leave enough unhurried time to walk back to the small passenger pier.",
+      "pairing": "For a west-coast history itinerary, visit Duart on a different Mull day. The Iona abbey visit already involves Fionnphort and a passenger crossing, so a later castle stop easily squeezes the return journey.",
+      "practicalQuestion": "I have a short gap between boats. What should I see first?",
+      "practicalAnswer": "Use the walk past the nunnery to the abbey exterior as the foundation. Enter the abbey only when your ticket slot and return ferry leave enough time for the walk back."
     },
     "zh": {
       "name": "爱奥那修道院与女修道院",
@@ -1948,8 +2249,13 @@
       "stay": "想慢游可住爱奥那或芬福特；从奥本当天往返，需要同时对好两段渡船与马尔岛陆路时间。",
       "type": "修道院、回廊与女修道院",
       "highlight": "村中步行路把露天女修道院遗址、保存较完整的修道院与石十字架串在一起。",
-      "finish": "按最迟可衔接的客渡提前返回码头，上马尔岛后还需另留陆路接驳时间。"
-    }
+      "finish": "按最迟可衔接的客渡提前返回码头，上马尔岛后还需另留陆路接驳时间。",
+      "onsite": "先看女修道院露天遗存，再穿过村庄走到修道院。入内前读一读石十字架，随后对照教堂和回廊更围合的空间。按这个次序走，能把它看成由多处建筑和步行路线组成的宗教景观，而非只进一座教堂。最后留足时间慢走回客渡码头。",
+      "pairing": "安排苏格兰西海岸历史路线时，可把杜阿特放到马尔岛另一日。爱奥那行程已经含芬福特和客渡，再加古堡容易挤掉回程接驳余量。",
+      "practicalQuestion": "两班船之间时间不多，先看哪一处？",
+      "practicalAnswer": "先从女修道院遗址走到修道院外部。入内前同时核对门票场次和回程船班，务必给步行返回码头留时间。"
+    },
+    "companion": "duart-castle"
   },
   {
     "slug": "tralee-beach",
@@ -1980,7 +2286,11 @@
       "stay": "Stay at Benderloch for the beach and the hill trails, or in Oban if you want more dinner and transport options.",
       "type": "Sand and shingle beach",
       "highlight": "A relatively flat approach makes the beach a lower-effort alternative to the forest climb above Benderloch.",
-      "finish": "Back in Benderloch, continue to the Beinn Lora car park only if you are adding the separate hill walk."
+      "finish": "Back in Benderloch, continue to the Beinn Lora car park only if you are adding the separate hill walk.",
+      "onsite": "At the end of the road approach, pause on the upper shore before walking onto sand and shingle. The curve closes the view at either end and makes a short out-and-back feel complete. Look for the change in the surface as you move towards the water, then turn inland to see the forest slopes that rise directly behind the village.",
+      "pairing": "For a shore-and-hill outing, do the marked Beinn Lora climb first if conditions are clear and save the beach for the lower-effort second half. Visitors avoiding a steep trail can make Tralee the main stop.",
+      "practicalQuestion": "Where does the beach walk differ from the C301 approach?",
+      "practicalAnswer": "C301 gets you from Benderloch to Tralee on the public road. Once at the coast, choose a separate upper-beach walk and return to the road to leave."
     },
     "zh": {
       "name": "特拉利海滩",
@@ -2005,8 +2315,13 @@
       "stay": "想同时走沙滩和山坡林径，可住本德洛赫；偏重晚餐与接驳选择可住奥本。",
       "type": "沙砾混合海滩",
       "highlight": "进路相对平坦，可与本德洛赫上方的陡坡林道形成轻松与费力两种选择。",
-      "finish": "回本德洛赫后，如另安排贝因洛拉登高，再往林区停车场走。"
-    }
+      "finish": "回本德洛赫后，如另安排贝因洛拉登高，再往林区停车场走。",
+      "onsite": "走到公路进路尽头，先在沙滩上缘停一下，再转入沙砾岸。两端岬角收住视野，走一小段往返就能看得完整。靠近水时留意脚下从碎石到沙面的变化，再转过身看村后升起的林坡。",
+      "pairing": "想把岸线和山景排在同一天，天气清楚时可先走贝因洛拉标示爬坡线，再下到海滩轻松收尾。同行者想避开陡坡，特拉利本身也适合作主要一站。",
+      "practicalQuestion": "沙滩步行和C301进路有什么区别？",
+      "practicalAnswer": "C301是从本德洛赫沿公共道路到特拉利的进路。抵达海岸后另选一段沙滩上沿走，再经公路进路返回。"
+    },
+    "companion": "beinn-lora"
   },
   {
     "slug": "beinn-lora",
@@ -2037,7 +2352,11 @@
       "stay": "Benderloch lets you start close to the trailhead; Connel makes it easy to include the bridge or a tide-timed Falls of Lora stop.",
       "type": "Waymarked forest trails and viewpoint",
       "highlight": "Two marked uphill circuits offer different lengths without requiring the unmarked summit path.",
-      "finish": "At the trailhead, go back to Benderloch for the bus or drive north separately to Sutherland’s Grove."
+      "finish": "At the trailhead, go back to Benderloch for the bus or drive north separately to Sutherland’s Grove.",
+      "onsite": "At the car-park board, choose your circuit before climbing. The 1.8 km Coastal Climb still gains height quickly, while the longer Eagle’s Eyrie circuit gives more time above the coast and opens a wider island view. At your chosen lookout, pick out Tralee Bay and Lismore before continuing on the signed forest route.",
+      "pairing": "After the hill, move to Tralee for the view from sea level. Keep the two starts pinned separately so no one mistakes the beach road for the forest car park.",
+      "practicalQuestion": "Is the short trail suitable for everyone because it is under two kilometres?",
+      "practicalAnswer": "Distance alone is misleading here. Forestry and Land Scotland grades the short route strenuous because of its steep and sometimes loose ground. Choose the beach if your group prefers a flatter walk."
     },
     "zh": {
       "name": "贝因洛拉森林步道",
@@ -2062,8 +2381,13 @@
       "stay": "住本德洛赫，清早就能到步道入口；住康奈尔则便于加看大桥或按潮汐观赏洛拉急流。",
       "type": "标示森林步道与观景点",
       "highlight": "两条有路标的上坡环线长度不同，走完都无需进入无标示的登顶路线。",
-      "finish": "回到步道入口后，可返村搭巴士，或单独驾车向北去萨瑟兰林地。"
-    }
+      "finish": "回到步道入口后，可返村搭巴士，或单独驾车向北去萨瑟兰林地。",
+      "onsite": "在停车场路线牌前先挑定环线再上坡。1.8公里海岸爬坡线虽短却很快爬升，较长的鹰巢环线在高处停留更从容，也能看更远的离岛。到观景点辨认特拉利湾与利斯莫尔岛后，再沿标示林径走完。",
+      "pairing": "登高后可转去特拉利，从海平面再看同一片海湾。把两个起点分别标在地图上，同行者就不会把海滩公路入口当成森林停车场。",
+      "practicalQuestion": "不到两公里的短线适合所有人吗？",
+      "practicalAnswer": "这里不能只看长度。林业与土地署因坡陡、部分路面松散，把短线也列为较费力。同行者想走平缓路线时可改去海滩。"
+    },
+    "companion": "tralee-beach"
   },
   {
     "slug": "sutherlands-grove",
@@ -2094,7 +2418,11 @@
       "stay": "Barcaldine and Benderloch make the forest easy to reach in the morning, while Port Appin suits a combined forest and coast trip.",
       "type": "Forest walks and gorge",
       "highlight": "Tall Douglas firs and water views give even the short Giant Fir Trail a distinct character.",
-      "finish": "Return to the A828 car park and continue towards Port Appin only after leaving the forest access road."
+      "finish": "Return to the A828 car park and continue towards Port Appin only after leaving the forest access road.",
+      "onsite": "Use the Giant Fir Trail as a first pass through the tall trees before deciding whether to add a gorge route. Look up along the straight trunks, then down towards the burn from an established crossing. The changes in sound, light and slope distinguish the streamside walk from the deeper gorge, so you can choose how far to continue without losing the character of the site.",
+      "pairing": "A short forest stop works well on the A828 drive. Pair it with Glasdrum Wood on a longer woodland day and make sure your second stop uses the Loch Creran north-shore approach.",
+      "practicalQuestion": "Which stop on the short walk captures both water and trees?",
+      "practicalAnswer": "Choose a signed, open stream crossing where the trunks remain visible above the banks. Use the existing path and avoid stepping down into wet rocks for the view."
     },
     "zh": {
       "name": "萨瑟兰林地",
@@ -2119,7 +2447,12 @@
       "stay": "住巴卡尔丁或本德洛赫便于早上进林，想把步道和海岸串起来也可住阿平港。",
       "type": "森林步道与峡谷",
       "highlight": "高耸花旗松与溪景使较短的巨杉小径也有鲜明特色。",
-      "finish": "回A828旁停车场，驶出林区进路后再向北往阿平港。"
-    }
+      "finish": "回A828旁停车场，驶出林区进路后再向北往阿平港。",
+      "onsite": "先沿巨杉小径走进高树林，再决定要不要加走峡谷。抬头看笔直树干，到现成小桥时再低头观察溪流。溪畔与深谷的水声、光线和坡度各有变化，即使只走短线，也能看出林区特色。",
+      "pairing": "沿A828经过时，可把这里安排为一站林间短走。若专门做林地主题的一天，可加格拉斯德拉姆，第二站要改走克雷兰湖北岸的独立入口。",
+      "practicalQuestion": "走短线时，在哪里能同时看到溪水和高树？",
+      "practicalAnswer": "在开放且有标示的过溪位置找角度，把溪岸上方的树干收进画面。沿现有小路走就够，别为了机位踩进湿岩。"
+    },
+    "companion": "glasdrum-wood"
   }
 ]

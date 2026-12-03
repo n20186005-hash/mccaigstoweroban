@@ -43,8 +43,10 @@ export default async function NearbyDetail({ params }: Props) {
     ...ui.questions.map((q, i) => ({ q, a: answers[i] })),
     { q: ui.noticeQuestion, a: copy.notice },
     { q: ui.stayQuestion, a: copy.stay },
+    { q: copy.practicalQuestion, a: copy.practicalAnswer },
   ];
   const related = nearbyPlaces.filter((place) => place.slug !== record.slug && place[locale].region === copy.region).slice(0, 4);
+  const companion = nearbyPlaces.find((place) => place.slug === record.companion);
   const accent = { color: 'var(--accent)' };
   const heading = 'font-display text-2xl sm:text-3xl font-semibold mb-4';
   const basicFacts = [
@@ -142,7 +144,9 @@ export default async function NearbyDetail({ params }: Props) {
         <h3 className="font-display text-lg font-semibold mb-2">{ui.history}</h3>
         <p className="leading-relaxed mb-4">{copy.history}</p>
         <h3 className="font-display text-lg font-semibold mb-2">{ui.core}</h3>
-        <p className="leading-relaxed">{copy.features}</p>
+        <p className="leading-relaxed mb-4">{copy.features}</p>
+        <h3 className="font-display text-lg font-semibold mb-2">{ui.onsite}</h3>
+        <p className="leading-relaxed">{copy.onsite}</p>
       </section>
       <section className="mb-10">
         <h2 className={heading}>{ui.walk}</h2>
@@ -151,6 +155,15 @@ export default async function NearbyDetail({ params }: Props) {
           <li>{copy.walk}</li>
           <li>{copy.finish}</li>
         </ol>
+      </section>
+      <section className="mb-10">
+        <h2 className={heading}>{ui.pairing}</h2>
+        <p className="leading-relaxed">{copy.pairing}</p>
+        {companion && (
+          <a href={`/${locale}/nearby/${companion.slug}`} className="inline-block mt-3 underline" style={accent}>
+            {companion[locale].name} →
+          </a>
+        )}
       </section>
       <section className="mb-10">
         <h2 className={heading}>{ui.notice}</h2>
