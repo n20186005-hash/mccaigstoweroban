@@ -37,8 +37,8 @@ export default async function NearbyDetail({ params }: Props) {
   setRequestLocale(locale);
   const ui = nearbyUi[locale];
   const maps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(record.mapQuery)}`;
-  const answers = [copy.arrival, copy.visit, copy.photoTip, copy.access, ui.seeReviews];
-  const faq = ui.questions.map((q, i) => ({ q, a: answers[i] }));
+  const answers = [copy.arrival, copy.visit, copy.photoTip, copy.access, copy.walk];
+  const faq = [{ q: copy.faqQuestion, a: copy.faqAnswer }, ...ui.questions.map((q, i) => ({ q, a: answers[i] }))];
   const related = nearbyPlaces.filter((place) => place.slug !== record.slug && place[locale].region === copy.region).slice(0, 4);
   const accent = { color: 'var(--accent)' };
   const heading = 'font-display text-2xl sm:text-3xl font-semibold mb-4';
@@ -57,17 +57,31 @@ export default async function NearbyDetail({ params }: Props) {
         <p className="text-sm mb-2" style={accent}>{copy.region}</p>
         <h1 className="font-display text-3xl sm:text-5xl font-bold mb-4">{copy.name}</h1>
         <p className="text-lg leading-relaxed mb-4" style={{ color: 'var(--text-secondary)' }}>{copy.intro}</p>
-        <a href={maps} className="text-sm hover:underline" style={accent}>{copy.address} · {ui.map}</a>
+        <a href={maps} className="text-sm hover:underline" style={accent}>{ui.map(copy.name)} →</a>
       </header>
 
       {record.image && (
         <figure className="mb-10">
-          <img className="w-full max-h-[32rem] object-cover rounded-2xl" src={record.image} alt={copy.name} />
+          <img className="w-full h-56 sm:h-[24rem] object-cover rounded-2xl" src={record.image} alt={copy.name} />
           {record.imageSource && <figcaption className="mt-2 text-xs">
             <a href={record.imageSource} className="hover:underline" style={accent}>{ui.imageSource}</a>
           </figcaption>}
         </figure>
       )}
+
+      <section className="rounded-2xl p-6 sm:p-8 mb-10 border" style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)' }}>
+        <h2 className={heading}>{ui.about(copy.name)}</h2>
+        <p className="font-medium mb-3">
+          {copy.management}
+          {record.managementSource && <> <a href={record.managementSource} className="underline" style={accent}>{ui.seeOperator}</a></>}
+        </p>
+        <p className="leading-relaxed">{copy.history}</p>
+      </section>
+
+      <section className="mb-10">
+        <h2 className={heading}>{ui.tips}</h2>
+        <p className="leading-relaxed">{copy.visit}</p>
+      </section>
 
       <section className="rounded-2xl p-6 mb-10 border" style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)' }}>
         <h2 className={heading}>{ui.facts}</h2>
@@ -83,10 +97,14 @@ export default async function NearbyDetail({ params }: Props) {
         <p>{copy.arrival}</p>
       </section>
       <section className="mb-10">
+        <h2 className={heading}>{ui.features}</h2>
+        <p className="leading-relaxed">{copy.features}</p>
+      </section>
+      <section className="mb-10">
         <h2 className={heading}>{ui.walk}</h2>
-        <ol className="list-decimal pl-6 space-y-2">
-          <li>{copy.visit}</li>
-          <li>{copy.photoTip}</li>
+        <ol className="list-decimal pl-6 space-y-2 leading-relaxed">
+          <li>{copy.arrival}</li>
+          <li>{copy.walk}</li>
         </ol>
       </section>
       <section className="mb-10">
@@ -104,10 +122,15 @@ export default async function NearbyDetail({ params }: Props) {
             <details key={q} className="rounded-xl p-5 border" style={{ background: 'var(--bg-tertiary)', borderColor: 'var(--border-color)' }}>
               <summary className="font-medium cursor-pointer">{q}</summary>
               <p className="mt-3">{a}</p>
-              {i >= 3 && <a href={i === 3 ? record.source : maps} className="underline" style={accent}>{i === 3 ? ui.seeOperator : ui.map}</a>}
+              {i === 4 && <a href={record.source} className="underline" style={accent}>{ui.seeOperator}</a>}
             </details>
           ))}
         </div>
+      </section>
+      <section className="mb-10">
+        <h2 className={heading}>{ui.mapHeading}</h2>
+        <p className="mb-2">{copy.address}</p>
+        <a href={maps} className="underline" style={accent}>{ui.map(copy.name)} →</a>
       </section>
       <section>
         <h2 className={heading}>{ui.related}</h2>

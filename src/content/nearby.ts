@@ -4,6 +4,7 @@ export type NearbyPlace = {
   slug: string;
   mapQuery: string;
   source: string;
+  managementSource?: string;
   image?: string;
   imageSource?: string;
   en: PlaceCopy;
@@ -20,6 +21,12 @@ type PlaceCopy = {
   visit: string;
   photoTip: string;
   access: string;
+  management: string;
+  history: string;
+  features: string;
+  walk: string;
+  faqQuestion: string;
+  faqAnswer: string;
 };
 
 export const nearbyPlaces: NearbyPlace[] = records;
@@ -28,6 +35,9 @@ export const nearbyUi = {
     title: 'Explore Oban and nearby attractions',
     description: 'Find castles, museums, shoreline walks and island trips from Oban. Choose a place for arrival directions, visitor information and a map.',
     all: 'See all nearby attractions',
+    about: (name: string) => `About ${name}`,
+    tips: 'Planning your visit',
+    features: 'What to look for',
     facts: 'Visitor information',
     place: 'Location',
     managed: 'Site operator',
@@ -37,17 +47,21 @@ export const nearbyUi = {
     walk: 'Suggested visit',
     photos: 'Photo spot',
     imageSource: 'Photograph details',
-    map: 'Open this place in Google Maps',
+    map: (name: string) => `Find ${name} on Google Maps`,
+    mapHeading: 'Address and map',
     reviews: 'Visitor reviews',
     seeReviews: 'See ratings and visitor reviews on Google Maps',
     faq: 'Frequently asked questions',
-    questions: ['Where should I start?', 'What should I see first?', 'Where is a good photo spot?', 'Where can I check current access or admission?', 'Where can I find the location and recent visitor reviews?'],
+    questions: ['Where should I start?', 'What should I see first?', 'Where is a good photo spot?', 'Where can I check current access or admission?', 'How should I organise the walk?'],
     related: 'More places in this area',
   },
   zh: {
     title: '探索奥本及周边景点',
     description: '从奥本出发，探访城堡、博物馆、海岸步道和离岛。点开景点即可查看到达路线、游览安排与地图。',
     all: '查看全部周边景点',
+    about: (name: string) => `关于${name}`,
+    tips: '游览建议',
+    features: '特色与观察重点',
     facts: '基础信息',
     place: '地点',
     managed: '管理主体',
@@ -57,11 +71,12 @@ export const nearbyUi = {
     walk: '游览路线',
     photos: '拍照机位',
     imageSource: '照片详情',
-    map: '在 Google 地图打开此景点',
+    map: (name: string) => `在 Google 地图打开${name}`,
+    mapHeading: '地址与地图',
     reviews: '游客评价',
     seeReviews: '在 Google 地图查看评分及游客评价',
     faq: '常见问题',
-    questions: ['从哪里开始走？', '到达后先看什么？', '在哪里拍照合适？', '到哪里查询开放或门票安排？', '哪里能找到地图位置和近期游客评价？'],
+    questions: ['从哪里开始走？', '到达后先看什么？', '在哪里拍照合适？', '到哪里查询开放或门票安排？', '步行顺序怎么安排？'],
     related: '同一区域的其他景点',
   },
 };
