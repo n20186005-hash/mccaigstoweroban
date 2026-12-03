@@ -23,6 +23,14 @@ type PlaceCopy = {
   access: string;
   management: string;
   history: string;
+  tagline: string;
+  type: string;
+  highlight: string;
+  finish: string;
+  hours: string;
+  price: string;
+  notice: string;
+  stay: string;
   features: string;
   walk: string;
   faqQuestion: string;
@@ -36,10 +44,22 @@ export const nearbyUi = {
     description: 'Find castles, museums, shoreline walks and island trips from Oban. Choose a place for arrival directions, visitor information and a map.',
     all: 'See all nearby attractions',
     about: (name: string) => `About ${name}`,
+    explore: 'Explore the site',
     tips: 'Planning your visit',
-    features: 'What to look for',
+    highlights: 'Highlights',
+    hours: 'Opening hours',
+    price: 'Tickets and fees',
+    notice: 'Before you go',
+    stay: 'Where to stay',
+    history: 'History and setting',
+    core: 'What to experience',
+    noticeQuestion: 'What should I prepare before heading out?',
+    stayQuestion: 'Where is a convenient place to stay?',
+    features: 'Discover the site',
     facts: 'Visitor information',
     place: 'Location',
+    type: 'Attraction type',
+    region: 'Area',
     managed: 'Site operator',
     admission: 'Opening and admission',
     seeOperator: 'Visitor information',
@@ -60,10 +80,22 @@ export const nearbyUi = {
     description: '从奥本出发，探访城堡、博物馆、海岸步道和离岛。点开景点即可查看到达路线、游览安排与地图。',
     all: '查看全部周边景点',
     about: (name: string) => `关于${name}`,
+    explore: '探索景点',
     tips: '游览建议',
-    features: '特色与观察重点',
+    highlights: '景区特色',
+    hours: '开放时间',
+    price: '门票与费用',
+    notice: '游览须知',
+    stay: '住宿建议',
+    history: '历史与地点背景',
+    core: '核心体验',
+    noticeQuestion: '出发前需要准备什么？',
+    stayQuestion: '这次行程住哪里方便？',
+    features: '发现魅力',
     facts: '基础信息',
     place: '地点',
+    type: '景点类型',
+    region: '所在区域',
     managed: '管理主体',
     admission: '开放时间与费用',
     seeOperator: '查看游览信息',
