@@ -74,7 +74,7 @@ const enTopics: Record<TopicSlug, TopicContent> = {
       'The best things to do in Oban, Scotland: McCaig’s Tower, Oban Distillery, Dunollie and Dunstaffnage castles, Ganavan beach, boat trips and island day trips — with practical tips for each.',
     h1: 'Things to Do in Oban, Scotland',
     standfirst:
-      'Oban sits on the Firth of Lorn with ferries to Mull, Iona and Kerrera leaving from its harbour. Most visitors use it either as a base for the islands or as a stop on the road to the Highlands — and it is small enough to cover the highlights in one or two days.',
+      'Oban sits on the Firth of Lorn with ferries from the harbour to Mull and Lismore. For Iona, cross Mull to Fionnphort. The Kerrera ferry leaves from Gallanach, south of town. Most visitors use it either as a base for the islands or as a stop on the road to the Highlands — and it is small enough to cover the highlights in one or two days.',
     updated: 'October 2026',
     quickFacts: [
       { label: 'Where', value: 'Oban, Argyll and Bute, on Scotland’s west coast' },
@@ -507,7 +507,7 @@ const zhTopics: Record<TopicSlug, TopicContent> = {
       '苏格兰奥本（Oban）必做的事一次整理：麦凯格塔、奥本酒厂、杜诺利与邓斯塔夫纳奇城堡、加纳文海滩、游船跳岛，附各景点实用提示。',
     h1: '苏格兰奥本（Oban）必做的事',
     standfirst:
-      '奥本位于洛恩湾（Firth of Lorn）畔，港口有渡轮通往马尔岛、爱奥那岛与凯雷拉岛。多数旅客会把它当作跳岛基地或高地的中途站，而这座小镇本身用一到两天就能看完重点。',
+      '奥本位于洛恩湾（Firth of Lorn）畔，港口有渡轮通往马尔岛和利斯莫尔岛。前往爱奥那岛需横穿马尔岛，在芬福特换船；前往凯雷拉岛则从镇南的加拉纳赫渡口上船。多数旅客会把它当作跳岛基地或高地的中途站，而这座小镇本身用一到两天就能看完重点。',
     updated: '2026年10月',
     quickFacts: [
       { label: '位置', value: '苏格兰西海岸，阿盖尔-比特郡奥本' },

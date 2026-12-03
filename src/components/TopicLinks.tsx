@@ -1,5 +1,6 @@
 import { useLocale } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
+import { nearbyUi } from '@/content/nearby';
 import { topicList, topicUi } from '@/content/topics';
 
 export default function TopicLinks() {
@@ -41,6 +42,9 @@ export default function TopicLinks() {
             </a>
           ))}
         </div>
+        <a href={`/${locale}/nearby`} className="inline-block mt-6 text-sm font-medium hover:underline" style={{ color: 'var(--accent)' }}>
+          {nearbyUi[locale].all} →
+        </a>
       </div>
     </section>
   );

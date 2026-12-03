@@ -1,0 +1,988 @@
+[
+  {
+    "slug": "oban-distillery",
+    "mapQuery": "Oban Distillery, Stafford Street, Oban, Scotland",
+    "source": "https://www.malts.com/en/experiences/the-classic-oban-distillery-tour",
+    "image": "/nearby/oban-distillery.webp",
+    "imageSource": "https://www.oban.org.uk/distillery-listings/oban-distillery/",
+    "en": {
+      "name": "Oban Distillery",
+      "region": "Oban",
+      "address": "Stafford Street, Oban",
+      "manager": "Diageo",
+      "intro": "The 1794 distillery sits below the cliffs in the middle of town, within easy reach of the harbour.",
+      "arrival": "Walk from the railway pier along George Street and turn into Stafford Street for the visitor entrance.",
+      "visit": "Book a timed tour for the production areas and check age rules before bringing children.",
+      "photoTip": "After the tour, step back onto Stafford Street for an exterior photograph and return to the harbour for lunch.",
+      "access": "Paid timed tours. The Classic tour requires advance booking and admits children aged 8 and over."
+    },
+    "zh": {
+      "name": "奥本威士忌酒厂",
+      "region": "奥本",
+      "address": "Stafford Street, Oban",
+      "manager": "Diageo",
+      "intro": "这座始于1794年的酒厂坐落在奥本镇中心的崖壁下，离港口不远。",
+      "arrival": "从铁路码头沿乔治街步行，在斯塔福德街转入游客入口。",
+      "visit": "参观生产区域需预约场次，带孩子前先查看年龄规定。",
+      "photoTip": "导览后回到斯塔福德街拍摄酒厂外观，再到港边午餐。",
+      "access": "导览分场次收费。经典导览需提前预约，8岁及以上儿童可参加。"
+    }
+  },
+  {
+    "slug": "dunollie-castle",
+    "mapQuery": "Dunollie Museum, Castle and Grounds, Dunollie, north of Oban, Scotland",
+    "source": "https://dunollie.org/plan-your-visit/",
+    "image": "/nearby/dunollie-castle.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dunollie_Castle_-_geograph.org.uk_-_7889749.jpg",
+    "en": {
+      "name": "Dunollie Museum, Castle and Grounds",
+      "region": "Oban",
+      "address": "Dunollie, north of Oban",
+      "manager": "The MacDougall of Dunollie Preservation Trust",
+      "intro": "The MacDougall stronghold overlooks the north entrance to Oban Bay, with a museum in the 1745 House below.",
+      "arrival": "Follow Corran Esplanade past St Columba’s Cathedral and the war memorial, then continue towards Ganavan to the signed entrance.",
+      "visit": "Start with the museum and gardens, then climb to the ruin if the uphill path suits your group. Check the seasonal ticket calendar.",
+      "photoTip": "Photograph the approach to Oban Bay from the castle grounds and leave time for the descent before returning along the shore.",
+      "access": "Seasonal museum, castle and grounds admission. Check the next opening dates and ticket options before travel."
+    },
+    "zh": {
+      "name": "邓奥利博物馆、城堡与园地",
+      "region": "奥本",
+      "address": "Dunollie, north of Oban",
+      "manager": "The MacDougall of Dunollie Preservation Trust",
+      "intro": "麦克杜格尔家族的古堡俯瞰奥本湾北侧入口，山下的1745年宅邸设有博物馆。",
+      "arrival": "沿科兰海滨步道经过圣科伦巴主教座堂和战争纪念碑，再朝加纳文方向走到标示入口。",
+      "visit": "先逛博物馆和花园，同行者适合走上坡再登古堡。出发前查看当季开放和门票。",
+      "photoTip": "从古堡园地拍摄进入奥本湾的水道，预留下坡时间，再沿海岸返程。",
+      "access": "博物馆、城堡与园地按季开放，出发前查看下一期开馆日期和票种。"
+    }
+  },
+  {
+    "slug": "dunstaffnage-castle",
+    "mapQuery": "Dunstaffnage Castle, Dunbeg, near Oban, Scotland",
+    "source": "https://www.historicenvironment.scot/visit/all/dunstaffnage-castle-and-chapel/plan-your-visit/",
+    "image": "/nearby/dunstaffnage-castle.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dunstaffnage_Castle_-_geograph.org.uk_-_7933659.jpg",
+    "en": {
+      "name": "Dunstaffnage Castle",
+      "region": "Lorn",
+      "address": "Dunbeg, near Oban",
+      "manager": "Historic Environment Scotland",
+      "intro": "A heavy curtain wall rises straight from a rock platform above the mouth of Loch Etive.",
+      "arrival": "Leave the A85 at Dunbeg and follow the signed approach to the castle rather than stopping on the main road.",
+      "visit": "Check the castle ticket and current access before travel. Begin at the foot of the rock to see how the builders used the outcrop.",
+      "photoTip": "Walk to the woodland chapel if its path is open, then frame the castle from below to show the height of the wall.",
+      "access": "Paid castle admission with seasonal opening hours. The operator lists last admission and current access to the site."
+    },
+    "zh": {
+      "name": "邓斯塔夫纳奇城堡",
+      "region": "洛恩",
+      "address": "Dunbeg, near Oban",
+      "manager": "Historic Environment Scotland",
+      "intro": "厚重的城墙从埃蒂夫湖入海口的岩台上拔起。",
+      "arrival": "从A85公路转入邓贝格，沿标示走到城堡入口。",
+      "visit": "出发前查看城堡门票和开放情况。先在岩台下观察城墙如何顺着岩石修筑。",
+      "photoTip": "林间礼拜堂步道开放时可顺道探访，回到岩台下仰拍城墙，最能表现高度。",
+      "access": "城堡按季开放并收取门票。最晚入场时间及当前通行范围见管理方公告。"
+    }
+  },
+  {
+    "slug": "ganavan-sands",
+    "mapQuery": "Ganavan Sands, Ganavan Road, north of Oban, Scotland",
+    "source": "https://www.argyll-bute.gov.uk/roads-and-travel/car-parks-and-parking/car-parks-oban-lorn-and-isles",
+    "image": "/nearby/ganavan-sands.jpg",
+    "imageSource": "https://www.geograph.org.uk/photo/3243438",
+    "en": {
+      "name": "Ganavan Sands",
+      "region": "Oban",
+      "address": "Ganavan Road, north of Oban",
+      "manager": "Argyll and Bute Council",
+      "intro": "This sandy bay north of town looks out across the Firth of Lorn and gives you room for a shore walk after visiting the town centre.",
+      "arrival": "Follow the coast road beyond Dunollie to Ganavan. Check the signs in the beachfront car park if driving.",
+      "visit": "Take a short walk on the sand first and pick a turnaround point on the coastal path. Plan around exposure and the tide.",
+      "photoTip": "At the head of the bay, photograph the sweep of sand with the island horizon behind it.",
+      "access": "Public beach. Check the council’s Ganavan Sands car park listing for parking charges and restrictions."
+    },
+    "zh": {
+      "name": "加纳文沙滩",
+      "region": "奥本",
+      "address": "Ganavan Road, north of Oban",
+      "manager": "Argyll and Bute Council",
+      "intro": "奥本北侧的沙湾面向洛恩湾，逛完市中心可来走一段宽阔的海岸。",
+      "arrival": "沿海岸公路越过邓奥利抵达加纳文。自驾时查看沙滩停车场的告示。",
+      "visit": "先在沙滩走一段，再为海岸步道选个折返点。留意风势和潮位。",
+      "photoTip": "站在沙湾内侧，把弧形沙岸和远处岛屿一起拍进画面。",
+      "access": "公共沙滩。停车费用和限制见议会发布的加纳文沙滩停车场信息。"
+    }
+  },
+  {
+    "slug": "oban-war-peace-museum",
+    "mapQuery": "Oban War & Peace Museum, Corran Esplanade, Oban, Scotland",
+    "source": "https://www.obanmuseum.org.uk/",
+    "image": "/nearby/oban-war-peace-museum.jpg",
+    "imageSource": "https://www.tripadvisor.com/Attraction_Review-g186501-d2300125-Reviews-Oban_War_Peace_Museum-Oban_Argyll_and_Bute_Scotland.html",
+    "en": {
+      "name": "Oban War & Peace Museum",
+      "region": "Oban",
+      "address": "Corran Esplanade, Oban",
+      "manager": "Oban War & Peace Museum",
+      "intro": "Photographs and local objects explain how the harbour town changed in wartime and how people lived around the bay.",
+      "arrival": "Walk north from the station along the waterfront to the museum near the North Pier.",
+      "visit": "Check the museum opening calendar. Start with the wartime photographs and then look for displays about local transport and trades.",
+      "photoTip": "After visiting, compare the historic harbour photographs with the view from the North Pier.",
+      "access": "Free entry; donations welcome. Check museum hours for the day you plan to visit."
+    },
+    "zh": {
+      "name": "奥本战争与和平博物馆",
+      "region": "奥本",
+      "address": "Corran Esplanade, Oban",
+      "manager": "Oban War & Peace Museum",
+      "intro": "旧照片和当地物件讲述了战时港镇的变化，以及湾边居民的日常生活。",
+      "arrival": "从火车站沿海滨往北，走到北码头附近的博物馆。",
+      "visit": "先查看博物馆开放日历。进馆先看战时照片，再找本地交通和行业展品。",
+      "photoTip": "参观后到北码头，对照展览中的旧照片看看今天的港湾。",
+      "access": "免费参观，欢迎捐款。出发前请查看到访当天的开馆安排。"
+    }
+  },
+  {
+    "slug": "st-columbas-cathedral",
+    "mapQuery": "St Columba’s Cathedral, Corran Esplanade, Oban, Scotland",
+    "source": "https://www.rcdai.org.uk/",
+    "image": "/nearby/st-columbas-cathedral.jpg",
+    "imageSource": "https://www.geograph.org.uk/photo/7637821",
+    "en": {
+      "name": "St Columba’s Cathedral",
+      "region": "Oban",
+      "address": "Corran Esplanade, Oban",
+      "manager": "Roman Catholic Diocese of Argyll and the Isles",
+      "intro": "The granite Catholic cathedral looks out over Oban Bay from the northern esplanade.",
+      "arrival": "Follow the seafront north from the North Pier. The cathedral entrance is on Corran Esplanade.",
+      "visit": "Check service times and visit quietly between services. Take time to look at the stone elevations from the esplanade.",
+      "photoTip": "Use the pavement across the road for a full-height exterior view, then continue towards Dunollie.",
+      "access": "For church access, check diocesan service times and plan to visit around worship."
+    },
+    "zh": {
+      "name": "圣科伦巴主教座堂",
+      "region": "奥本",
+      "address": "Corran Esplanade, Oban",
+      "manager": "Roman Catholic Diocese of Argyll and the Isles",
+      "intro": "这座花岗岩天主教主教座堂立在北侧海滨，正对奥本湾。",
+      "arrival": "从北码头沿海滨向北，主教座堂入口在科兰海滨路上。",
+      "visit": "先看礼拜时间，在仪式间隙安静参观。沿海滨看看不同角度的石墙立面。",
+      "photoTip": "从道路对侧的人行道拍下完整外观，再继续走向邓奥利。",
+      "access": "教堂参观请先查看教区礼拜时间，避开正在举行的仪式。"
+    }
+  },
+  {
+    "slug": "st-johns-cathedral",
+    "mapQuery": "St John’s Cathedral, George Street, Oban, Scotland",
+    "source": "https://www.argyll.anglican.org/",
+    "image": "/nearby/st-johns-cathedral.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Episcopal_cathedral_of_St_John_the_Divine%2C_Oban_-_geograph.org.uk_-_6987564.jpg",
+    "en": {
+      "name": "St John’s Cathedral",
+      "region": "Oban",
+      "address": "George Street, Oban",
+      "manager": "Scottish Episcopal Diocese of Argyll and The Isles",
+      "intro": "The Scottish Episcopal cathedral on George Street preserves an unusual meeting of an earlier church and a much larger unfinished building scheme.",
+      "arrival": "Walk up George Street from the harbour shops and use the street entrance.",
+      "visit": "Check the parish schedule before planning an interior visit. Look for the change in scale between the two parts of the building.",
+      "photoTip": "Step back on the pavement for an exterior view, then continue along George Street towards the distillery.",
+      "access": "Check the cathedral’s service and visitor arrangements for your day."
+    },
+    "zh": {
+      "name": "圣约翰主教座堂",
+      "region": "奥本",
+      "address": "George Street, Oban",
+      "manager": "Scottish Episcopal Diocese of Argyll and The Isles",
+      "intro": "乔治街上的苏格兰圣公会主教座堂，保留了早期教堂和后续未完扩建相接的格局。",
+      "arrival": "从港边商铺沿乔治街步行，从临街入口进入。",
+      "visit": "查看堂区安排再规划入内参观，留意建筑两部分的尺度变化。",
+      "photoTip": "在人行道退后取景拍外观，随后沿乔治街前往酒厂。",
+      "access": "出发前查看主教座堂当日的礼拜和参观安排。"
+    }
+  },
+  {
+    "slug": "gylen-castle",
+    "mapQuery": "Gylen Castle, Southern Kerrera, Scotland",
+    "source": "https://www.walkhighlands.co.uk/argyll/kerrera.shtml",
+    "image": "/nearby/gylen-castle.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gylen_Castle%2C_Kerrera_-_geograph.org.uk_-_7637715.jpg",
+    "en": {
+      "name": "Gylen Castle",
+      "region": "Kerrera",
+      "address": "Southern Kerrera",
+      "manager": "",
+      "intro": "This tower house stands on a rocky headland at the south end of Kerrera above the Firth of Lorn.",
+      "arrival": "Take the Kerrera ferry from Gallanach and follow the signed south-island tracks on foot.",
+      "visit": "Allow time for the return ferry and wear shoes suited to uneven paths. Enjoy the ruin from the approach when the rocks are wet.",
+      "photoTip": "Use the approach path for a frame that shows the tower above the coast; keep away from the cliff edge.",
+      "access": "Outdoor ruin reached on foot. The ferry crossing is a separate part of the trip."
+    },
+    "zh": {
+      "name": "吉伦城堡",
+      "region": "凯雷拉岛",
+      "address": "Southern Kerrera",
+      "manager": "",
+      "intro": "这座塔楼式城堡立在凯雷拉岛南端的岩石岬角上，俯瞰洛恩湾。",
+      "arrival": "从加拉纳赫乘渡船到凯雷拉岛，再沿岛南有标示的小路步行。",
+      "visit": "为返程渡船留足时间，穿适合不平路面的鞋。岩石湿滑时，从来路欣赏遗址即可。",
+      "photoTip": "从通往城堡的小路取景，把塔楼与海岸拍在一起，远离崖边。",
+      "access": "露天遗址，从岛上步行前往。渡船班次和船费另查。"
+    }
+  },
+  {
+    "slug": "kerrera",
+    "mapQuery": "Isle of Kerrera, Gallanach ferry landing, near Oban, Scotland",
+    "source": "https://www.calmac.co.uk/route-information/gallanach-kerrera/",
+    "image": "/nearby/kerrera.jpg",
+    "imageSource": "https://www.calmac.co.uk/en-gb/ports/kerrera-port/",
+    "en": {
+      "name": "Isle of Kerrera",
+      "region": "Kerrera",
+      "address": "Gallanach ferry landing, near Oban",
+      "manager": "CalMac (ferry)",
+      "intro": "Kerrera shelters Oban Bay and offers quiet walking tracks, sheltered coves and open views across the Firth of Lorn.",
+      "arrival": "Go to the Gallanach landing south of Oban for the CalMac ferry. Check the current crossing and last sailing before leaving town.",
+      "visit": "Choose a north or south walk before boarding. The southern tracks take you towards Horseshoe Bay and Gylen Castle.",
+      "photoTip": "Photograph the bay from the island tracks on the way back and leave a buffer at the ferry landing.",
+      "access": "Check seasonal ferry fares and departures for Gallanach–Kerrera, including the last return sailing."
+    },
+    "zh": {
+      "name": "凯雷拉岛",
+      "region": "凯雷拉岛",
+      "address": "Gallanach ferry landing, near Oban",
+      "manager": "CalMac（渡船）",
+      "intro": "凯雷拉岛为奥本湾挡住外海，岛上有安静的步行道、避风海湾和开阔的洛恩湾景色。",
+      "arrival": "前往奥本南面的加拉纳赫码头搭乘CalMac渡船，离开镇中心前先查看班次和末班时间。",
+      "visit": "上船前先选好北线或南线。南边步道通往马蹄湾和吉伦城堡方向。",
+      "photoTip": "回程沿岛上小路拍摄海湾，提早回到渡口候船。",
+      "access": "查看加拉纳赫至凯雷拉的当季渡船班次、船费和末班回程时间。"
+    }
+  },
+  {
+    "slug": "lismore",
+    "mapQuery": "Isle of Lismore, Achnacroish or Point ferry landing, Lismore, Scotland",
+    "source": "https://www.isleoflismore.com/",
+    "image": "/nearby/lismore.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Shoreline_at_Rubha_Mor%2C_Lismore_-_geograph.org.uk_-_6333280.jpg",
+    "en": {
+      "name": "Isle of Lismore",
+      "region": "Lismore",
+      "address": "Achnacroish or Point ferry landing, Lismore",
+      "manager": "CalMac and Argyll and Bute Council (ferries)",
+      "intro": "Lismore’s long limestone ridge separates channels of Loch Linnhe, with farms, historic sites and views to the mainland hills.",
+      "arrival": "Use the Oban sailing for Achnacroish or the Port Appin passenger ferry for Point. The two landings are in different parts of the island.",
+      "visit": "Plan a walk or cycle from the landing you actually use and allow time for the road back. Make the heritage centre a separate stop.",
+      "photoTip": "Find a roadside viewpoint with room to stop for views across Loch Linnhe and keep farm gates as you find them.",
+      "access": "Passenger services and vehicle arrangements depend on the ferry route. Check the Oban and Port Appin departures separately."
+    },
+    "zh": {
+      "name": "利斯莫尔岛",
+      "region": "利斯莫尔岛",
+      "address": "Achnacroish or Point ferry landing, Lismore",
+      "manager": "CalMac与阿盖尔-比特议会（渡船）",
+      "intro": "利斯莫尔岛细长的石灰岩山脊分隔林尼湖水道，沿途有农地、遗迹和大陆山景。",
+      "arrival": "从奥本出发抵达阿赫纳克罗伊什，从阿平港乘客渡则抵达波因特，两处码头位于岛上不同位置。",
+      "visit": "按实际抵达的码头安排步行或骑车，留出返程时间。想了解岛史可另留一站给文化遗产中心。",
+      "photoTip": "选有空间停留的路旁位置拍摄林尼湖，经过农场栅门后恢复原状。",
+      "access": "两条渡船线路的客运和车辆安排各有不同，请分别查看奥本及阿平港班次。"
+    }
+  },
+  {
+    "slug": "castle-coeffin",
+    "mapQuery": "Castle Coeffin, West shore of Lismore, near Clachan, Scotland",
+    "source": "https://www.isleoflismore.com/",
+    "image": "/nearby/castle-coeffin.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:CastleCoeffinLismore-ARuinedMacDougallStronghold%28ColinSmith%29Aug1995.jpg",
+    "en": {
+      "name": "Castle Coeffin",
+      "region": "Lismore",
+      "address": "West shore of Lismore, near Clachan",
+      "manager": "",
+      "intro": "The medieval ruin occupies a rocky point above a small bay on Lismore’s western shore.",
+      "arrival": "From the island road near Clachan, take the local walking approach to the west shore. Check your ferry and return route in advance.",
+      "visit": "View the ruined walls from firm ground. Combine the visit with Clachan rather than trying to cover both ends of the island quickly.",
+      "photoTip": "Frame the rocky point and bay together from the approach; avoid stepping into the ruined structure for a photograph.",
+      "access": "Outdoor ruin approached on foot. Allow time for both the cross-island walk and the ferry."
+    },
+    "zh": {
+      "name": "科芬城堡",
+      "region": "利斯莫尔岛",
+      "address": "West shore of Lismore, near Clachan",
+      "manager": "",
+      "intro": "这座中世纪遗址位于利斯莫尔岛西岸，建在小海湾旁的岩石岬角上。",
+      "arrival": "从克拉汉附近的岛上道路转入通往西岸的步行路线，提前看好往返渡船和回程。",
+      "visit": "站在稳固地面欣赏残墙。可把它与克拉汉安排在同一段行程，留时间慢慢走。",
+      "photoTip": "从来路把岩角和海湾一并入镜，在遗址外取景。",
+      "access": "露天遗址，步行前往。请为岛上来回步行和渡船均留出时间。"
+    }
+  },
+  {
+    "slug": "tirefour-broch",
+    "mapQuery": "Tirefour Broch, Tirefour, east coast of Lismore, Scotland",
+    "source": "https://www.isleoflismore.com/",
+    "image": "/nearby/tirefour-broch.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Tirefour_Broch_20100929.jpg",
+    "en": {
+      "name": "Tirefour Broch",
+      "region": "Lismore",
+      "address": "Tirefour, east coast of Lismore",
+      "manager": "",
+      "intro": "The remains of a dry-stone Iron Age broch rise above the eastern side of Lismore, looking over Loch Linnhe.",
+      "arrival": "Plan the walk from Achnacroish using the island roads and the approach to Tirefour. Check the route back to your ferry first.",
+      "visit": "Take time to see the curve and thickness of the surviving wall. Keep to the ground around the stonework.",
+      "photoTip": "From outside the wall, compose a photograph with both the circular masonry and the water beyond.",
+      "access": "Outdoor archaeological site approached across the island on foot."
+    },
+    "zh": {
+      "name": "蒂尔福尔圆形石塔遗址",
+      "region": "利斯莫尔岛",
+      "address": "Tirefour, east coast of Lismore",
+      "manager": "",
+      "intro": "这处铁器时代的干砌石塔遗址位于利斯莫尔岛东侧，俯瞰林尼湖。",
+      "arrival": "从阿赫纳克罗伊什码头沿岛上道路前往蒂尔福尔，先确认返回码头的路线。",
+      "visit": "慢慢看残存石墙的弧线与厚度，沿石墙外围地面行走。",
+      "photoTip": "从墙外取景，让环形石墙和远处水面同时入镜。",
+      "access": "露天考古遗址，从岛上道路转为步行前往。"
+    }
+  },
+  {
+    "slug": "clachan-bridge",
+    "mapQuery": "Clachan Bridge, B844, Clachan Seil, Scotland",
+    "source": "https://www.argyll-bute.gov.uk/news/2026/apr/clachan-bridge",
+    "image": "/nearby/clachan-bridge.webp",
+    "imageSource": "https://www.argyll-bute.gov.uk/news/2026/apr/clachan-bridge",
+    "en": {
+      "name": "Clachan Bridge",
+      "region": "Seil and Slate Islands",
+      "address": "B844, Clachan Seil",
+      "manager": "Argyll and Bute Council (road)",
+      "intro": "The eighteenth-century stone arch crosses the narrow tidal sound that separates Seil from the mainland.",
+      "arrival": "From the A816 south of Oban take the B844 towards Seil. Find a permitted place to stop before approaching on foot.",
+      "visit": "Look at the bridge from a safe bank position, then continue to Ellenabeich. Keep clear of the running traffic on the narrow crossing.",
+      "photoTip": "Photograph the single arch over the channel from the side where a public path allows it.",
+      "access": "Public road crossing. Use the council’s updates for any traffic controls before driving."
+    },
+    "zh": {
+      "name": "克拉汉桥",
+      "region": "塞尔岛与石板群岛",
+      "address": "B844, Clachan Seil",
+      "manager": "阿盖尔-比特议会（公路）",
+      "intro": "这座十八世纪石拱桥跨过潮汐水道，把塞尔岛与苏格兰大陆相连。",
+      "arrival": "从奥本南侧A816转入B844前往塞尔岛，在允许停车处停好后再步行观桥。",
+      "visit": "从岸上安全位置看桥，再前往埃伦纳贝赫。桥面狭窄，注意避开往来车辆。",
+      "photoTip": "在可通行的公共小路上侧拍，把单孔石拱和水道一起拍下。",
+      "access": "公共公路桥。自驾前查看议会发布的交通管制信息。"
+    }
+  },
+  {
+    "slug": "easdale",
+    "mapQuery": "Easdale Island, Easdale ferry from Ellenabeich, Seil, Scotland",
+    "source": "https://www.argyll-bute.gov.uk/roads-and-travel/ferries",
+    "image": "/nearby/easdale.webp",
+    "imageSource": "https://www.wildaboutargyll.co.uk/visit/slate-islands/easdale/",
+    "en": {
+      "name": "Easdale Island",
+      "region": "Seil and Slate Islands",
+      "address": "Easdale ferry from Ellenabeich, Seil",
+      "manager": "Argyll and Bute Council (ferry)",
+      "intro": "Flooded quarries and piles of slate show how mining shaped this small car-free island.",
+      "arrival": "Drive or take the bus to Ellenabeich on Seil, then cross on the small passenger ferry to Easdale Island.",
+      "visit": "Check the return boat before walking around the quarry pools. Stay on the paths and allow for an exposed shoreline.",
+      "photoTip": "Use the harbour side for photographs of slate buildings and boats with Seil behind them.",
+      "access": "Check Easdale passenger ferry fares and sailing times with the council; the crossing is separate from any museum visit."
+    },
+    "zh": {
+      "name": "伊斯代尔岛",
+      "region": "塞尔岛与石板群岛",
+      "address": "Easdale ferry from Ellenabeich, Seil",
+      "manager": "阿盖尔-比特议会（渡船）",
+      "intro": "积水矿坑与层叠石板，记录了采石业怎样塑造这座无车小岛。",
+      "arrival": "乘车到塞尔岛上的埃伦纳贝赫，再换乘小型客渡到伊斯代尔岛。",
+      "visit": "绕矿坑水池步行前先看返程船班。沿步道走，海岸开阔，留意风势。",
+      "photoTip": "从港边拍石板房和小船，把对岸的塞尔岛纳入背景。",
+      "access": "向议会查询伊斯代尔客渡的班次和船费。登岛与参观博物馆分开安排。"
+    }
+  },
+  {
+    "slug": "ellenabeich",
+    "mapQuery": "Ellenabeich, Ellenabeich, Isle of Seil, Scotland",
+    "source": "https://www.walkhighlands.co.uk/argyll/ellenabeich.shtml",
+    "image": "/nearby/ellenabeich.webp",
+    "imageSource": "https://scotphoto.com/product/dsc_8936-easdale-island-ferry-departs-ellenabeich/",
+    "en": {
+      "name": "Ellenabeich",
+      "region": "Seil and Slate Islands",
+      "address": "Ellenabeich, Isle of Seil",
+      "manager": "",
+      "intro": "Rows of white cottages at the end of the Seil road mark one of the former slate-quarrying villages.",
+      "arrival": "Cross Clachan Bridge and follow the B844 to the village at the end of the road.",
+      "visit": "Walk the village and harbour first. If you cross to Easdale, check the return timetable separately.",
+      "photoTip": "Photograph the cottage rows from the public lane, then walk towards the harbour for views across the channel.",
+      "access": "The village is a public stop. Check the passenger ferry timetable separately if you add Easdale Island."
+    },
+    "zh": {
+      "name": "埃伦纳贝赫村",
+      "region": "塞尔岛与石板群岛",
+      "address": "Ellenabeich, Isle of Seil",
+      "manager": "",
+      "intro": "塞尔岛公路尽头成排的白色小屋，标记着这座昔日的石板采矿村。",
+      "arrival": "过克拉汉桥后沿B844走到公路尽头的村庄。",
+      "visit": "先逛村庄和码头。如需坐船去伊斯代尔岛，另查回程船班。",
+      "photoTip": "从公共街巷拍下成排小屋，再走到港边看对岸。",
+      "access": "村庄可沿公共路线游览。如加游伊斯代尔岛，请另查客渡时刻。"
+    }
+  },
+  {
+    "slug": "luing",
+    "mapQuery": "Isle of Luing, Cuan ferry landing, Luing, Scotland",
+    "source": "https://www.argyll-bute.gov.uk/roads-and-travel/ferries",
+    "image": "/nearby/luing.jpg",
+    "imageSource": "https://isleofluing.org/about-isle-luing",
+    "en": {
+      "name": "Isle of Luing",
+      "region": "Seil and Slate Islands",
+      "address": "Cuan ferry landing, Luing",
+      "manager": "Argyll and Bute Council (ferry)",
+      "intro": "The slate island of Luing has distinctive quarry villages, with Atlantic views from the western shore at Cullipool.",
+      "arrival": "Drive across Seil to Cuan and take the short Luing ferry; check the council’s current vehicle and passenger information.",
+      "visit": "Choose Cullipool as your first stop and check the Atlantic Islands Centre before planning a visit inside.",
+      "photoTip": "Look back towards the other Slate Islands from the village shore without entering quarry workings.",
+      "access": "See the council’s Cuan–Luing timetable and vehicle information. Check the Atlantic Islands Centre separately for indoor visits."
+    },
+    "zh": {
+      "name": "卢因岛",
+      "region": "塞尔岛与石板群岛",
+      "address": "Cuan ferry landing, Luing",
+      "manager": "阿盖尔-比特议会（渡船）",
+      "intro": "石板群岛中的卢因岛保留着旧采石村，西岸卡利普尔面向大西洋。",
+      "arrival": "驾车穿过塞尔岛到库安渡口，搭短程渡船前往卢因岛，先查议会发布的车辆和乘客信息。",
+      "visit": "可先去卡利普尔，想参观大西洋群岛中心则先看是否开放。",
+      "photoTip": "从村庄海岸回望石板群岛的其他岛屿，沿公共路线取景。",
+      "access": "查看议会公布的库安至卢因岛渡船时刻和车辆信息。室内参观另查大西洋群岛中心。"
+    }
+  },
+  {
+    "slug": "castle-stalker",
+    "mapQuery": "Castle Stalker, Loch Laich, Appin, Scotland",
+    "source": "https://www.castlestalker.com/wp/calendar/",
+    "image": "/nearby/castle-stalker.webp",
+    "imageSource": "https://fstoppers.com/media/386352",
+    "en": {
+      "name": "Castle Stalker",
+      "region": "Appin",
+      "address": "Loch Laich, Appin",
+      "manager": "Castle Stalker (private tours)",
+      "intro": "A compact tower stands on a tidal islet at the mouth of Loch Laich, backed by the hills of Morvern.",
+      "arrival": "Take the A828 north of Oban to Appin and choose a signed mainland viewpoint, or use the directions from your booked tour.",
+      "visit": "Decide whether you want the shore view or a pre-booked interior visit. Follow the operator’s boat arrangements for island access.",
+      "photoTip": "Use a longer lens from shore to put the tower and the distant hills together.",
+      "access": "Book a scheduled boat and castle tour for island entry. The mainland view is a separate stop."
+    },
+    "zh": {
+      "name": "斯托克城堡",
+      "region": "阿平",
+      "address": "Loch Laich, Appin",
+      "manager": "斯托克城堡（预约导览）",
+      "intro": "一座紧凑的塔楼立在拉赫湖口的潮汐小岛上，背后是莫文群山。",
+      "arrival": "从奥本沿A828向北到阿平，可去有标示的大陆观景点，有预约则按导览指引集合。",
+      "visit": "岸上看景和预约入内是两种玩法，上岛按经营方的船只安排前往。",
+      "photoTip": "从岸边用长焦把塔楼与远处山脊压进同一画面。",
+      "access": "上岛参观需预约城堡导览和配套船只，岸上观景可单独安排。"
+    }
+  },
+  {
+    "slug": "falls-of-lora",
+    "mapQuery": "Falls of Lora, Connel Bridge, Connel, Scotland",
+    "source": "https://www.fallsoflora.info/",
+    "image": "/nearby/falls-of-lora.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Falls_of_Lora_-_geograph.org.uk_-_1192510.jpg",
+    "en": {
+      "name": "Falls of Lora",
+      "region": "Lorn",
+      "address": "Connel Bridge, Connel",
+      "manager": "",
+      "intro": "The current through the narrows at Connel forms standing waves and eddies as water flows between Loch Etive and the sea.",
+      "arrival": "Follow the A85 to Connel and view from a safe public position on the shore near the bridge.",
+      "visit": "Use the local tidal prediction to time your visit. The flow changes with the tide, so the strongest display is not continuous.",
+      "photoTip": "Frame the ripples and bridge from dry land, with a faster shutter speed for the standing waves.",
+      "access": "Shore viewing is timed to the tide. Use a local prediction for the expected flow at Connel."
+    },
+    "zh": {
+      "name": "洛拉潮汐急流",
+      "region": "洛恩",
+      "address": "Connel Bridge, Connel",
+      "manager": "",
+      "intro": "水流进出埃蒂夫湖时，在康奈尔狭口形成驻波和漩涡。",
+      "arrival": "沿A85到康奈尔，在桥附近岸边可安全停留的公共位置观察。",
+      "visit": "按当地潮汐预测选时间。流势随潮汐变化，急流最明显的时段有限。",
+      "photoTip": "站在干燥岸边把桥和急流一同入镜，用较快快门定格驻波。",
+      "access": "岸上观景按潮汐排时间，出发前查看康奈尔当地的流况预测。"
+    }
+  },
+  {
+    "slug": "connel-bridge",
+    "mapQuery": "Connel Bridge, A828, Connel to North Connel, Scotland",
+    "source": "https://www.transport.gov.scot/",
+    "image": "/nearby/connel-bridge.jpg",
+    "imageSource": "https://www.geograph.org.uk/photo/3398049",
+    "en": {
+      "name": "Connel Bridge",
+      "region": "Lorn",
+      "address": "A828, Connel to North Connel",
+      "manager": "Transport Scotland (trunk road)",
+      "intro": "This steel cantilever bridge began as a railway crossing and now carries the road over the narrows of Loch Etive.",
+      "arrival": "From Oban take the A85 to Connel. For bridge views, use a safe shore location rather than stopping in the traffic lane.",
+      "visit": "Start with a side view to see the projecting trusses. A separate visit timed to the tide can add the Falls of Lora.",
+      "photoTip": "Photograph from the bank to fit the complete span, approaches and the narrows into one view.",
+      "access": "Public trunk-road crossing. Use a shore viewpoint to stop for photographs."
+    },
+    "zh": {
+      "name": "康奈尔桥",
+      "region": "洛恩",
+      "address": "A828, Connel to North Connel",
+      "manager": "苏格兰交通局（干线公路）",
+      "intro": "这座钢制悬臂桥起初是铁路桥，如今承载横跨埃蒂夫湖狭口的公路。",
+      "arrival": "从奥本沿A85到康奈尔。想看桥请到岸边安全位置，勿在行车道停留。",
+      "visit": "先从侧面看伸出的钢桁架。若想看洛拉急流，可另外按潮汐安排时间。",
+      "photoTip": "从岸边拍摄，把主跨、桥头和狭窄水道放入同一画面。",
+      "access": "公共干线公路桥。拍摄时请在岸上观景位置停留。"
+    }
+  },
+  {
+    "slug": "bonawe-iron-furnace",
+    "mapQuery": "Bonawe Historic Iron Furnace, Taynuilt, near Loch Etive, Scotland",
+    "source": "https://www.historicenvironment.scot/visit/all/bonawe-historic-iron-furnace/plan-your-visit/",
+    "image": "/nearby/bonawe-iron-furnace.webp",
+    "imageSource": "https://iancylkowski.com/posts/bonawe-iron-furnace-glen-orchy-argyll-bute-scotland-autumn/",
+    "en": {
+      "name": "Bonawe Historic Iron Furnace",
+      "region": "Lorn",
+      "address": "Taynuilt, near Loch Etive",
+      "manager": "Historic Environment Scotland",
+      "intro": "The eighteenth-century furnace complex includes stone buildings that help explain charcoal ironmaking in the Highlands.",
+      "arrival": "Leave the A85 at Taynuilt and follow the brown signs towards the site. The village also has a railway station.",
+      "visit": "Check seasonal opening and ticket arrangements. Read the interpretation around the furnace before exploring the storage buildings.",
+      "photoTip": "Use the open space around the buildings to show the relationship between the furnace and the charcoal stores.",
+      "access": "Paid seasonal access. Historic Environment Scotland publishes dates, times and current ticket categories."
+    },
+    "zh": {
+      "name": "博纳韦历史炼铁炉",
+      "region": "洛恩",
+      "address": "Taynuilt, near Loch Etive",
+      "manager": "Historic Environment Scotland",
+      "intro": "十八世纪炼铁场留下多座石建筑，让人看懂高地曾经怎样用木炭炼铁。",
+      "arrival": "从A85转入泰努尔特，沿棕色旅游指示牌前往遗址。村里也有火车站。",
+      "visit": "先看当季开放和购票安排。到场先读炼炉旁的介绍，再看储料建筑。",
+      "photoTip": "在建筑间开阔处取景，拍下炼炉和木炭库之间的布局。",
+      "access": "遗址按季开放并收费。开放日期、时段及当期票种见苏格兰历史环境局公告。"
+    }
+  },
+  {
+    "slug": "ardchattan-priory",
+    "mapQuery": "Ardchattan Priory, North shore of Loch Etive, near Bonawe, Scotland",
+    "source": "https://www.historicenvironment.scot/visit/all/ardchattan-priory/plan-your-visit/",
+    "image": "/nearby/ardchattan-priory.webp",
+    "imageSource": "https://www.thecastlesofscotland.co.uk/the-best-castles/feature-articles/ardchattan/",
+    "en": {
+      "name": "Ardchattan Priory",
+      "region": "Lorn",
+      "address": "North shore of Loch Etive, near Bonawe",
+      "manager": "Historic Environment Scotland (priory)",
+      "intro": "The medieval priory ruins stand on the quieter north shore of Loch Etive beside the later house and garden.",
+      "arrival": "Approach from North Connel on the north-shore road towards Bonawe. Allow extra time on the narrower local road.",
+      "visit": "Check access to the priory separately from the garden. At the ruins, look for surviving carved stones and the plan of the church.",
+      "photoTip": "From the permitted approach, use the wall openings to frame the lochside setting.",
+      "access": "The priory is open year-round and free to visit. Garden access has its own arrangements."
+    },
+    "zh": {
+      "name": "阿德哈坦修道院遗址",
+      "region": "洛恩",
+      "address": "North shore of Loch Etive, near Bonawe",
+      "manager": "苏格兰历史环境局（修道院）",
+      "intro": "中世纪修道院遗址坐落在较安静的埃蒂夫湖北岸，旁边是后建的宅邸与花园。",
+      "arrival": "从北康奈尔沿北岸道路往博纳韦方向走，狭窄路段预留时间。",
+      "visit": "修道院与花园分别查询开放安排。到遗址后留意现存雕石和旧教堂平面。",
+      "photoTip": "在允许通行的位置，借残墙开口框取湖畔景色。",
+      "access": "修道院遗址全年开放，免费参观。旁边花园另有入园安排。"
+    }
+  },
+  {
+    "slug": "st-conans-kirk",
+    "mapQuery": "St Conan’s Kirk, A85, Lochawe, Scotland",
+    "source": "https://stconanskirk.org.uk/visit-the-kirk/find-us/",
+    "image": "/nearby/st-conans-kirk.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:St_Conan%27s_Kirk_View_From_Road.jpg",
+    "en": {
+      "name": "St Conan’s Kirk",
+      "region": "Loch Awe",
+      "address": "A85, Lochawe",
+      "manager": "Friends of St Conan’s Kirk",
+      "intro": "A richly detailed church above Loch Awe mixes architectural styles in a compact lochside site.",
+      "arrival": "Follow the A85 to Lochawe and use signed parking or walk from Loch Awe station when trains suit your plans.",
+      "visit": "Check the kirk’s opening information and take time for the cloister and carved details as well as the interior.",
+      "photoTip": "From the permitted terraces, look for a view that includes the stonework and the loch beyond.",
+      "access": "Free entry, usually open throughout the year. Donations are welcome."
+    },
+    "zh": {
+      "name": "圣科南教堂",
+      "region": "奥湖",
+      "address": "A85, Lochawe",
+      "manager": "Friends of St Conan’s Kirk",
+      "intro": "奥湖边的这座教堂细节丰富，在紧凑的场地里融合多种建筑风格。",
+      "arrival": "沿A85到奥湖村，可按指示停车，也可选合适车次到奥湖站后步行。",
+      "visit": "先看教堂开放安排，除室内外也留时间细看回廊与雕刻。",
+      "photoTip": "从可通行的露台取景，把石砌建筑与背后的湖水同时纳入画面。",
+      "access": "免费参观，通常全年开放，欢迎捐款。"
+    }
+  },
+  {
+    "slug": "kilchurn-castle",
+    "mapQuery": "Kilchurn Castle, North-east end of Loch Awe, near Dalmally, Scotland",
+    "source": "https://www.historicenvironment.scot/visit/all/kilchurn-castle/plan-your-visit/",
+    "image": "/nearby/kilchurn-castle.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kilchurn_Castle_C15th%2C_Loch_Awe_-_geograph.org.uk_-_7618041.jpg",
+    "en": {
+      "name": "Kilchurn Castle",
+      "region": "Loch Awe",
+      "address": "North-east end of Loch Awe, near Dalmally",
+      "manager": "Historic Environment Scotland",
+      "intro": "The Campbell castle stands on a low point at the head of Loch Awe beneath the hills of Argyll.",
+      "arrival": "Use the operator’s directions for the signed approach near Dalmally. Follow any notices about flooded paths or the structure.",
+      "visit": "Check site access before setting out and allow for a shore-view visit if the ruin itself is closed.",
+      "photoTip": "Use the public viewpoint across the loch for the classic composition of castle, water and hills.",
+      "access": "Check the published status of the ruin and its approach before leaving. Shore views are a separate option."
+    },
+    "zh": {
+      "name": "基尔亨城堡",
+      "region": "奥湖",
+      "address": "North-east end of Loch Awe, near Dalmally",
+      "manager": "Historic Environment Scotland",
+      "intro": "坎贝尔家族的城堡立在奥湖尽头的低地上，背靠阿盖尔群山。",
+      "arrival": "按管理方路线从达尔马利附近进入有标示的接近路线，留意道路积水和建筑通行告示。",
+      "visit": "出发前查看遗址开放情况，城堡关闭时可安排岸边观景。",
+      "photoTip": "在湖对岸公共观景处拍摄，把城堡、湖面和山脊纳入经典构图。",
+      "access": "出发前查看城堡及步行入口的开放公告，也可安排对岸观景。"
+    }
+  },
+  {
+    "slug": "cruachan-power-station",
+    "mapQuery": "Cruachan Power Station Visitor Centre, A85, near Falls of Cruachan, Scotland",
+    "source": "https://www.drax.com/uk/contact-us/",
+    "image": "/nearby/cruachan-power-station.jpg",
+    "imageSource": "https://www.oban.org.uk/see-do/attractions/",
+    "en": {
+      "name": "Cruachan Power Station Visitor Centre",
+      "region": "Loch Awe",
+      "address": "A85, near Falls of Cruachan",
+      "manager": "Drax",
+      "intro": "Cruachan generates power inside the mountain above Loch Awe using water stored high on Ben Cruachan.",
+      "arrival": "Follow the A85 to the signed visitor centre on Loch Awe. Check the operator’s information before planning to use the nearby rail halt.",
+      "visit": "While the underground tour is suspended, check the visitor centre arrangement before making it your main stop. Plan mountain walks separately.",
+      "photoTip": "From an authorised public viewpoint, take a wide shot across the loch to put the mountain in context.",
+      "access": "Underground guided tours are suspended during the upgrade. Check Drax’s visitor information for the visitor centre before travelling."
+    },
+    "zh": {
+      "name": "克鲁亨抽水蓄能电站游客中心",
+      "region": "奥湖",
+      "address": "A85, near Falls of Cruachan",
+      "manager": "Drax",
+      "intro": "克鲁亨电站建在奥湖旁的山体内，利用本克鲁亨山上水库蓄水发电。",
+      "arrival": "沿A85到奥湖岸边有标示的游客中心。打算乘火车时，先核对附近停靠站的使用信息。",
+      "visit": "地下导览暂停期间，先查游客中心安排，再决定是否专程前往。登山行程请另行规划。",
+      "photoTip": "在允许停留的公共观景处拍一张湖面与山体同框的广角照。",
+      "access": "电站升级期间暂停地下导览。出发前通过德拉克斯的访客信息确认游客中心接待安排。"
+    }
+  },
+  {
+    "slug": "kilmartin-museum",
+    "mapQuery": "Kilmartin Museum, Kilmartin village, A816, Scotland",
+    "source": "https://www.kilmartin.org/visit-us",
+    "image": "/nearby/kilmartin-museum.webp",
+    "imageSource": "https://www.kilmartin.org/our-team",
+    "en": {
+      "name": "Kilmartin Museum",
+      "region": "Mid Argyll",
+      "address": "Kilmartin village, A816",
+      "manager": "Kilmartin Museum",
+      "intro": "The village museum explains the glen’s prehistoric monuments through the objects found around them.",
+      "arrival": "Follow the A816 south from Oban to Kilmartin and use the museum’s published arrival instructions.",
+      "visit": "Check opening and admission, then visit before walking to the cairns so you can recognise the features in the field.",
+      "photoTip": "Photograph outdoor village views and check museum signs for photography rules inside.",
+      "access": "Paid museum admission. The opening schedule changes through the year and the museum lists its last admission time."
+    },
+    "zh": {
+      "name": "基尔马丁博物馆",
+      "region": "中阿盖尔",
+      "address": "Kilmartin village, A816",
+      "manager": "Kilmartin Museum",
+      "intro": "村里的博物馆通过当地出土物，介绍谷地里的史前遗迹。",
+      "arrival": "从奥本沿A816向南到基尔马丁，按博物馆发布的到达指引前往。",
+      "visit": "先看开放与门票安排，再逛博物馆、走墓冢步道，现场更容易辨认遗迹。",
+      "photoTip": "可在室外拍村景，馆内按拍摄告示行事。",
+      "access": "博物馆入馆收费，开放时段随季节变化，最晚入馆时间见馆方公告。"
+    }
+  },
+  {
+    "slug": "kilmartin-glen",
+    "mapQuery": "Kilmartin Glen, Kilmartin, A816, Scotland",
+    "source": "https://www.kilmartin.org/",
+    "image": "/nearby/kilmartin-glen.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Kilmartin_glen_2006.jpg",
+    "en": {
+      "name": "Kilmartin Glen",
+      "region": "Mid Argyll",
+      "address": "Kilmartin, A816",
+      "manager": "",
+      "intro": "Burial cairns, standing stones and rock carvings occupy different parts of this valley south of Oban.",
+      "arrival": "Use Kilmartin village as a starting point and follow the signed path towards the linear cairn cemetery.",
+      "visit": "Choose a few monuments and allow time between them. Some approaches cross working farmland, so follow the marked routes and close gates.",
+      "photoTip": "Take a wide field-level view to show how the cairns line up across the valley.",
+      "access": "The outdoor monuments form a separate visit from the ticketed village museum. Use the museum’s route information to plan your walk."
+    },
+    "zh": {
+      "name": "基尔马丁谷史前遗址群",
+      "region": "中阿盖尔",
+      "address": "Kilmartin, A816",
+      "manager": "",
+      "intro": "奥本以南这处谷地，各处散布着墓冢、立石和岩刻。",
+      "arrival": "可从基尔马丁村出发，沿指示步道前往成列分布的墓冢群。",
+      "visit": "选几处重点遗迹，预留点与点之间的步行时间。穿越农地时沿标示路线，过门后关好。",
+      "photoTip": "在田野步道上拍广角，呈现墓冢在谷地里的排列。",
+      "access": "谷地露天遗迹与村内收费博物馆分别游览，可参考馆方路线规划步行。"
+    }
+  },
+  {
+    "slug": "dunadd",
+    "mapQuery": "Dunadd Fort, Near Slockavullin, Kilmartin Glen, Scotland",
+    "source": "https://www.historicenvironment.scot/visit/all/kilmartin-glen-dunadd-fort/plan-your-visit/",
+    "image": "/nearby/dunadd.webp",
+    "imageSource": "https://scotphoto.com/product/dsc_0340-new-dunadd-fort-footprint-argyll/",
+    "en": {
+      "name": "Dunadd Fort",
+      "region": "Mid Argyll",
+      "address": "Near Slockavullin, Kilmartin Glen",
+      "manager": "Historic Environment Scotland",
+      "intro": "The rocky hill above the Moine Mhòr has long been associated with the early Gaelic kingdom of Dál Riata.",
+      "arrival": "Follow the signed turn from the A816 towards Slockavullin and walk from the designated approach at the foot of the hill.",
+      "visit": "Climb only as far as the rocky path suits your group. Look for the footprint carving near the top and allow time for the descent.",
+      "photoTip": "On the upper path, use the open view over the moss and valley for a wide landscape frame.",
+      "access": "Free to visit and open throughout the year. Choose daylight for the rocky ascent and descent."
+    },
+    "zh": {
+      "name": "杜纳德山堡",
+      "region": "中阿盖尔",
+      "address": "Near Slockavullin, Kilmartin Glen",
+      "manager": "Historic Environment Scotland",
+      "intro": "这座俯瞰莫因莫尔湿地的岩丘，与早期盖尔王国达尔里阿塔关系密切。",
+      "arrival": "从A816按标示转往斯洛卡武林，由岩丘脚下指定路线起步。",
+      "visit": "沿岩石步道量力而行。接近山顶时留意足印石刻，并预留下坡时间。",
+      "photoTip": "从上段步道取景，拍下开阔的湿地和谷地。",
+      "access": "全年开放，免费参观。岩石坡道适合在白天走。"
+    }
+  },
+  {
+    "slug": "carnasserie-castle",
+    "mapQuery": "Carnasserie Castle, North of Kilmartin, off the A816, Scotland",
+    "source": "https://www.historicenvironment.scot/visit/all/carnasserie-castle/plan-your-visit/",
+    "image": "/nearby/carnasserie-castle.jpg",
+    "imageSource": "https://www.luxuryscotland.co.uk/inspiration/the-luxury-scotland-guide-to-scotlands-essential-castles/",
+    "en": {
+      "name": "Carnasserie Castle",
+      "region": "Mid Argyll",
+      "address": "North of Kilmartin, off the A816",
+      "manager": "Historic Environment Scotland",
+      "intro": "This late sixteenth-century residence was built for John Carswell and looks out over the northern end of Kilmartin Glen.",
+      "arrival": "Approach from the signed turn on the A816 north of Kilmartin and walk uphill from the parking area.",
+      "visit": "Check current access and visit the exterior first. Look for the scale of the former residence and its surviving carved details.",
+      "photoTip": "Use the uphill approach to show the tower and its hillside together.",
+      "access": "Free to visit. Check the operator’s current access information for the ruin."
+    },
+    "zh": {
+      "name": "卡纳萨里城堡",
+      "region": "中阿盖尔",
+      "address": "North of Kilmartin, off the A816",
+      "manager": "Historic Environment Scotland",
+      "intro": "这座十六世纪末宅堡为约翰·卡斯韦尔而建，俯瞰基尔马丁谷北端。",
+      "arrival": "在基尔马丁以北从A816按标示转入，从停车区步行上坡。",
+      "visit": "先查当前开放范围，到场从外观看起，留意旧宅的体量与现存雕刻细节。",
+      "photoTip": "在上坡途中回望取景，把塔楼和所在山坡一起拍下。",
+      "access": "免费参观，遗址当前通行范围见管理方公告。"
+    }
+  },
+  {
+    "slug": "arduaine-garden",
+    "mapQuery": "Arduaine Garden, Arduaine, A816 south of Oban, Scotland",
+    "source": "https://www.nts.org.uk/visit/places/arduaine-garden/planning-your-visit",
+    "image": "/nearby/arduaine-garden.jpg",
+    "imageSource": "https://www.nts.org.uk/visit/places/arduaine-garden",
+    "en": {
+      "name": "Arduaine Garden",
+      "region": "Mid Argyll",
+      "address": "Arduaine, A816 south of Oban",
+      "manager": "National Trust for Scotland",
+      "intro": "Sheltered planting and coastal viewpoints share a hillside above the Sound of Jura.",
+      "arrival": "Follow the A816 south from Oban and turn at the signed garden approach at Arduaine.",
+      "visit": "Check the Trust’s current hours and admission. Start in the sheltered garden and then follow open paths to the coastal viewpoint.",
+      "photoTip": "Bring a close-focus lens for flowers and save a wide frame for the view over the Sound of Jura.",
+      "access": "Garden admission applies. National Trust for Scotland members enter free; hours are on the garden’s visit page."
+    },
+    "zh": {
+      "name": "阿杜安花园",
+      "region": "中阿盖尔",
+      "address": "Arduaine, A816 south of Oban",
+      "manager": "National Trust for Scotland",
+      "intro": "花园利用山坡避风处种植，沿路也能俯瞰朱拉海峡。",
+      "arrival": "从奥本沿A816向南，在阿杜安按花园标示转入。",
+      "visit": "先看信托机构发布的开放与门票。先走避风花园，再沿开放步道到海岸观景点。",
+      "photoTip": "可用近摄拍花，把广角留给朱拉海峡的开阔景色。",
+      "access": "花园收取门票，苏格兰国民信托会员免费，开放时段见花园游览页。"
+    }
+  },
+  {
+    "slug": "crarae-garden",
+    "mapQuery": "Crarae Garden, Crarae, A83 near Minard, Scotland",
+    "source": "https://www.nts.org.uk/visit/places/crarae-garden",
+    "image": "/nearby/crarae-garden.jpg",
+    "imageSource": "https://www.nts.org.uk/stories/15-gardens-to-visit-this-summer",
+    "en": {
+      "name": "Crarae Garden",
+      "region": "Loch Fyne",
+      "address": "Crarae, A83 near Minard",
+      "manager": "National Trust for Scotland",
+      "intro": "A burn cuts through this woodland garden above Loch Fyne, with plantings that evoke a Himalayan gorge.",
+      "arrival": "Approach on the A83 near Minard on Loch Fyne and use the signed garden entrance.",
+      "visit": "Check current admission, then follow the glen paths at a pace that suits the slope and bridges.",
+      "photoTip": "Use a bridge for a view down the burn, keeping the path clear for other visitors.",
+      "access": "Check National Trust for Scotland’s seasonal calendar, admission and last entry times before leaving for Loch Fyne."
+    },
+    "zh": {
+      "name": "克拉雷花园",
+      "region": "法恩湖",
+      "address": "Crarae, A83 near Minard",
+      "manager": "National Trust for Scotland",
+      "intro": "溪流切过法恩湖上方的林地花园，两侧植栽呈现喜马拉雅山谷景观。",
+      "arrival": "沿法恩湖旁的A83到米纳德附近，走有标示的花园入口。",
+      "visit": "先查看当日入园信息，再按同行者适合的节奏走谷中坡道和小桥。",
+      "photoTip": "从桥上顺溪流取景，给其他游客留出通行空间。",
+      "access": "前往法恩湖前请查看苏格兰国民信托的当季开放日历、门票和最晚入园时间。"
+    }
+  },
+  {
+    "slug": "glasdrum-wood",
+    "mapQuery": "Glasdrum Wood National Nature Reserve, North shore of Loch Creran, Scotland",
+    "source": "https://www.nature.scot/enjoying-outdoors/scotlands-national-nature-reserves/glasdrum-wood-national-nature-reserve",
+    "image": "/nearby/glasdrum-wood.jpg",
+    "imageSource": "https://www.nature.scot/doc/glasdrum-wood-national-nature-reserve-draft-management-plan-2024-2034",
+    "en": {
+      "name": "Glasdrum Wood National Nature Reserve",
+      "region": "Appin",
+      "address": "North shore of Loch Creran",
+      "manager": "NatureScot",
+      "intro": "Ancient woodland climbs the slope above Loch Creran and supports moisture-loving mosses and lichens.",
+      "arrival": "Leave the A828 for the north Loch Creran road and follow the signed reserve approach.",
+      "visit": "Walk the reserve path slowly and look closely at tree trunks and damp rocks. Wear shoes with grip for the woodland slope.",
+      "photoTip": "Photograph textures from the path and keep feet and tripods away from the ground vegetation.",
+      "access": "Outdoor woodland trail. Check NatureScot’s visitor information for current access."
+    },
+    "zh": {
+      "name": "格拉斯德拉姆林地国家自然保护区",
+      "region": "阿平",
+      "address": "North shore of Loch Creran",
+      "manager": "NatureScot",
+      "intro": "古老林地沿克雷兰湖北侧山坡延伸，湿润环境滋养苔藓和地衣。",
+      "arrival": "离开A828转入克雷兰湖北岸道路，按标示到保护区入口。",
+      "visit": "沿保护区步道慢走，细看树干和湿岩，穿抓地力好的鞋走林中坡道。",
+      "photoTip": "在步道上拍摄苔藓纹理，脚和三脚架都留在路面上。",
+      "access": "露天林地步道，当前通行安排见苏格兰自然遗产机构的游览信息。"
+    }
+  },
+  {
+    "slug": "glen-nant",
+    "mapQuery": "Glen Nant National Nature Reserve, B845 south of Taynuilt, Scotland",
+    "source": "https://forestryandland.gov.scot/visit/destinations/glen-nant",
+    "image": "/nearby/glen-nant.jpg",
+    "imageSource": "https://www.thescottishgift.com/pages/glen-nant-nature-reserve",
+    "en": {
+      "name": "Glen Nant National Nature Reserve",
+      "region": "Lorn",
+      "address": "B845 south of Taynuilt",
+      "manager": "Forestry and Land Scotland",
+      "intro": "The oakwoods south of Taynuilt connect a present-day woodland walk with the area’s charcoal-making past.",
+      "arrival": "Take the B845 south from Taynuilt and use the signed woodland trailhead.",
+      "visit": "Pick a waymarked trail to suit your time, and look for charcoal-making interpretation along the route.",
+      "photoTip": "Use diffuse light for oak trunks and mosses, especially after rain when the surfaces stand out.",
+      "access": "Outdoor forest trails. Check the trailhead and route updates before setting out from Taynuilt."
+    },
+    "zh": {
+      "name": "格伦南特国家自然保护区",
+      "region": "洛恩",
+      "address": "B845 south of Taynuilt",
+      "manager": "Forestry and Land Scotland",
+      "intro": "泰努尔特以南的橡树林步道，把今日的林间散步与昔日烧制木炭的历史连起来。",
+      "arrival": "从泰努尔特沿B845向南，到有标示的林地步道入口。",
+      "visit": "按时间选择有路标的步道，留意沿途讲解木炭生产历史的标牌。",
+      "photoTip": "阴天或雨后适合拍橡树干和苔藓，柔光下纹理更清楚。",
+      "access": "露天林间步道。从泰努尔特出发前查看步道入口和路线动态。"
+    }
+  },
+  {
+    "slug": "duart-castle",
+    "mapQuery": "Duart Castle, Duart Point, Isle of Mull, Scotland",
+    "source": "https://duartcastle.com/visit/opening-times/",
+    "image": "/nearby/duart-castle.webp",
+    "imageSource": "https://www.travelhx.com/en-us/enhance-your-cruise/catalog/e-tob2-duart-castle/",
+    "en": {
+      "name": "Duart Castle",
+      "region": "Mull and Iona",
+      "address": "Duart Point, Isle of Mull",
+      "manager": "Duart Castle (Clan Maclean)",
+      "intro": "The Maclean stronghold stands above the Sound of Mull on a rocky point, visible from the Oban ferry approach.",
+      "arrival": "Take the ferry to Craignure, then make a separate plan for the road to Duart Point. Check current onward options before boarding.",
+      "visit": "Check the seasonal castle opening and tickets. Start with the headland view and then visit the rooms if open.",
+      "photoTip": "From the permitted grounds, use the sea as a backdrop for the walls above the point.",
+      "access": "The castle opens seasonally and charges admission. Check the next opening dates before booking your ferry."
+    },
+    "zh": {
+      "name": "杜阿特城堡",
+      "region": "马尔岛与爱奥那岛",
+      "address": "Duart Point, Isle of Mull",
+      "manager": "杜阿特城堡（麦克莱恩家族）",
+      "intro": "麦克莱恩家族的古堡建在马尔海峡旁的岩石岬角上，从奥本开来的渡船上就能望见。",
+      "arrival": "先乘船到克雷格纽尔，再安排前往杜阿特角的陆路交通，上船前查好接驳。",
+      "visit": "先看当季开放和门票。可先在岬角看城堡外观，室内开放时再进去参观。",
+      "photoTip": "在开放园地取景，以海面衬托岬角上的城墙。",
+      "access": "城堡按季售票开放，购买渡船票前先查看下一期开馆日期。"
+    }
+  },
+  {
+    "slug": "iona-abbey",
+    "mapQuery": "Iona Abbey and Nunnery, Baile Mòr, Isle of Iona, Scotland",
+    "source": "https://www.historicenvironment.scot/visit/all/iona-abbey-and-nunnery/plan-your-visit/",
+    "image": "/nearby/iona-abbey.jpg",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Iona_Abbey_%2845322644484%29.jpg",
+    "en": {
+      "name": "Iona Abbey and Nunnery",
+      "region": "Mull and Iona",
+      "address": "Baile Mòr, Isle of Iona",
+      "manager": "Historic Environment Scotland",
+      "intro": "Iona’s abbey developed on a site associated with St Columba, close to the island’s medieval nunnery and carved crosses.",
+      "arrival": "From Oban take the ferry to Mull, cross to Fionnphort, and take the foot ferry to Iona. Walk from Baile Mòr pier to the abbey.",
+      "visit": "Check admission and leave time around the two ferry connections. Walk past the nunnery to the abbey church and cloister.",
+      "photoTip": "Use the approach path to frame the abbey and its crosses, and keep photography quiet around services.",
+      "access": "Paid abbey admission with seasonal hours. CalMac ferry fares and departures are separate from abbey entry."
+    },
+    "zh": {
+      "name": "爱奥那修道院与女修道院",
+      "region": "马尔岛与爱奥那岛",
+      "address": "Baile Mòr, Isle of Iona",
+      "manager": "Historic Environment Scotland",
+      "intro": "爱奥那修道院所在地点与圣科伦巴有关，邻近中世纪女修道院遗址和雕刻石十字架。",
+      "arrival": "从奥本乘船到马尔岛，横穿岛上到芬福特，换乘客渡抵达爱奥那，从贝尔莫尔码头步行到修道院。",
+      "visit": "查好门票，为两段渡船接驳留出余量。经过女修道院遗址，再看修道院教堂与回廊。",
+      "photoTip": "从步道取景，把修道院和石十字架纳入画面，礼拜期间保持安静。",
+      "access": "修道院按季开放并售票，渡船班次和船费需另查。"
+    }
+  }
+]

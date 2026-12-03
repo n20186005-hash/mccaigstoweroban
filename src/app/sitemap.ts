@@ -1,29 +1,20 @@
 import type { MetadataRoute } from 'next';
 import { routing, TOPIC_SLUGS } from '@/i18n/routing';
-import { SITE_URL, HREFLANG } from '@/lib/site';
-
-const LEGAL_SLUGS = ['privacy-policy', 'terms-of-service'] as const;
+import { nearbyPlaces } from '@/content/nearby';
+import { buildAlternates } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPaths = ['/', ...TOPIC_SLUGS.map((s) => `/${s}`), ...LEGAL_SLUGS.map((s) => `/${s}`)];
+  const paths = [
+    '/',
+    ...TOPIC_SLUGS.map((slug) => `/${slug}`),
+    '/privacy-policy',
+    '/terms-of-service',
+    '/nearby',
+    ...nearbyPlaces.map(({ slug }) => `/nearby/${slug}`),
+  ];
 
-  const entries: MetadataRoute.Sitemap = [];
-
-  for (const path of staticPaths) {
-    const languages: Record<string, string> = {};
-    (Object.keys(HREFLANG) as Array<keyof typeof HREFLANG>).forEach((locale) => {
-      languages[HREFLANG[locale]] = `${SITE_URL}/${locale}${path === '/' ? '' : path}`;
-    });
-    languages['x-default'] = `${SITE_URL}/en${path === '/' ? '' : path}`;
-
-    entries.push({
-      url: `${SITE_URL}/en${path === '/' ? '' : path}`,
-      lastModified: '2026-10-08',
-      changeFrequency: path === '/' ? 'monthly' : 'yearly',
-      priority: path === '/' ? 1 : 0.8,
-      alternates: { languages },
-    });
-  }
-
-  return entries;
+  return paths.flatMap((path) => routing.locales.map((locale) => {
+    const { canonical, languages } = buildAlternates(locale, path);
+    return { url: canonical, alternates: { languages } };
+  }));
 }
