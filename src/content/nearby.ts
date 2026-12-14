@@ -14,6 +14,11 @@ export type NearbyPlace = {
 
 type PlaceCopy = {
   name: string;
+  activity: string;
+  experience: string;
+  duration: string;
+  bestTime: string;
+  choice: string;
   region: string;
   address: string;
   manager: string;

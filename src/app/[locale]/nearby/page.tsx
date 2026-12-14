@@ -1,3 +1,4 @@
+import Header from '@/components/Header';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
@@ -35,6 +36,7 @@ export default async function NearbyIndex({ params }: Props) {
 
   return (
     <article>
+      <Header solid />
       <h1 className="font-display text-3xl sm:text-5xl font-bold mb-4">{ui.title}</h1>
       <p className="mb-10" style={{ color: 'var(--text-secondary)' }}>{ui.description}</p>
       {[...regions].map(([region, places]) => (

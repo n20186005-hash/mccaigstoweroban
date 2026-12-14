@@ -5,7 +5,7 @@ import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header({ solid = false }: { solid?: boolean }) {
+export default function Header({ solid = false, placeName }: { placeName?: string; solid?: boolean }) {
   const t = useTranslations('header');
   const [scrolled, setScrolled] = useState(false);
 
@@ -17,7 +17,7 @@ export default function Header({ solid = false }: { solid?: boolean }) {
 
   const showBackground = solid || scrolled;
   const locale = useLocale();
-  const logoHref = `/${locale}`;
+  const logoHref = placeName ? "#guide" : `/${locale}`;
 
   return (
     <header
@@ -29,24 +29,24 @@ export default function Header({ solid = false }: { solid?: boolean }) {
       }}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-        <a href={logoHref} className="font-display text-lg font-semibold tracking-tight" style={{ color: showBackground ? 'var(--text-primary)' : '#fff' }}>
-          McCaig's Tower & Battery Hill
+        <a href={logoHref} className={placeName ? "font-display text-sm sm:text-lg leading-tight font-semibold pr-2" : "font-display text-lg font-semibold tracking-tight"} style={{ color: showBackground ? 'var(--text-primary)' : '#fff' }}>
+          {placeName || "McCaig's Tower & Battery Hill"}
         </a>
 
         <nav className="hidden md:flex items-center gap-6">
-          {(['gallery', 'reviews', 'map'] as const).map((section) => (
+          {(placeName ? ['visit', 'faq', 'map'] : ['gallery', 'reviews', 'map']).map((section) => (
             <a
               key={section}
-              href={`/${locale}/#${section}`}
+              href={placeName ? '#' + section : `/${locale}/#${section}`}
               className="text-sm font-medium transition-colors"
               style={{ color: showBackground ? 'var(--text-secondary)' : 'rgba(255,255,255,0.85)' }}
             >
-              {t(section)}
+              {placeName ? (locale === 'zh' ? {visit:'玩法',faq:'常见问题',map:'地图'} : {visit:'Things to do',faq:'FAQ',map:'Map'})[section as 'visit'|'faq'|'map'] : t(section)}
             </a>
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <ThemeToggle />
           <LanguageToggle />
         </div>
