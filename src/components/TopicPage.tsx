@@ -154,6 +154,17 @@ export default function TopicPage({ slug }: Props) {
             </dl>
           </div>
 
+          {locale === 'en' && slug === 'mccaigs-tower-walk' && (
+            <section className="rounded-2xl p-6 mb-12" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
+              <h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>Optional private guided walk</h2>
+              <p className="leading-relaxed mb-3" style={{ color: 'var(--text-secondary)' }}>
+                Prefer a guide? This private Oban walking tour includes a stop of about 20 minutes at McCaig’s Tower. Meet at North Pier Harbour Master’s Office. The tour has a separate guide fee; it is not an admission ticket. The tower remains free to visit independently.
+              </p>
+              <p className="text-sm mb-4" style={{ color: 'var(--text-secondary)' }}>Affiliate link: we may earn a commission if you book. Booking and payment are handled separately by Viator; its privacy policy applies.</p>
+              <a href="https://www.viator.com/tours/Oban/Best-of-Oban-2-5-Hour-Guided-Driving-Tour/d4255-101332P4?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=mccaigstoweroban-guided-walk" target="_blank" rel="sponsored noopener noreferrer" className="inline-flex items-center justify-center min-h-12 px-6 py-3 rounded-full font-semibold text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" style={{ background: '#075d50' }}>View guided walk on Viator →</a>
+            </section>
+          )}
+
           {topic.sections.map((section) => (
             <section key={section.id} id={section.id} className="mb-12">
               <h2
