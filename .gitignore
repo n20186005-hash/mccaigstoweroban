@@ -41,3 +41,7 @@ next-env.d.ts
 
 # OS
 Thumbs.db
+
+# Cloudflare local build artifacts
+.open-next/
+.wrangler/

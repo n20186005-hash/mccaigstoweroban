@@ -4,11 +4,15 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "opennextjs-cloudflare build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "build:next": "next build",
+    "preview": "opennextjs-cloudflare preview"
   },
   "dependencies": {
+    "@opennextjs/aws": "4.3.0",
+    "@opennextjs/cloudflare": "1.21.0",
     "next": "^15.1.0",
     "next-intl": "^4.1.0",
     "react": "^19.0.0",
@@ -20,7 +24,8 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0",
-    "typescript": "^5.7.0"
+    "typescript": "^5.7.0",
+    "wrangler": "4.173.1"
   },
   "overrides": {
     "next": {
