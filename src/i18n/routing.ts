@@ -14,6 +14,7 @@ export const routing = defineRouting({
     '/terms-of-service': '/terms-of-service',
     '/cookie-settings': '/cookie-settings',
     '/nearby': '/nearby',
+    '/oban-travel-map': '/oban-travel-map',
     '/nearby/[place]': '/nearby/[place]',
     '/things-to-do-in-oban': '/things-to-do-in-oban',
     '/mccaigs-tower-walk': '/mccaigs-tower-walk',

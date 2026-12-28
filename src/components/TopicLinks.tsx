@@ -1,6 +1,7 @@
 import { useLocale } from 'next-intl';
 import type { Locale } from '@/i18n/routing';
 import { nearbyPlaces, nearbyUi } from '@/content/nearby';
+import { travelMapPath } from '@/content/travel-map';
 import { topicList, topicUi } from '@/content/topics';
 
 export default function TopicLinks() {
@@ -25,6 +26,13 @@ export default function TopicLinks() {
           <p className="mb-8 text-sm" style={{ color: 'var(--text-muted)' }}>
             {ui.learnMore}
           </p>
+          <a
+            href={`/${locale}${travelMapPath}`}
+            className="mb-4 inline-flex min-h-12 items-center rounded-md py-2 font-medium underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2"
+            style={{ color: 'var(--text-primary)' }}
+          >
+            {locale === 'zh' ? '奥本旅行地图与 5 条主题路线' : 'Oban travel map and five routes'}
+          </a>
           <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
